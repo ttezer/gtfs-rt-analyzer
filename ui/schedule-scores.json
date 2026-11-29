@@ -2,7 +2,7 @@
   "source": "gtfs-analyzer",
   "source_url": "https://github.com/ttezer/gtfs-analyzer",
   "engine_version": "0.12.0",
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-11-29",
   "scores": [
     {
       "static_reference": "jbda-chitacity-chita-aiaibus",
@@ -139,38 +139,38 @@
     {
       "static_reference": "jbda-kuma-bus-kuma-bus",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-kuma-bus-kuma-bus/latest.zip",
-      "etag": "\"17d1da80b2321a4fa769efd3deec663d\"",
-      "last_modified": "Sun, 22 Nov 2026 01:07:54 GMT",
-      "content_length": 739245,
-      "sha256": "ee3e391cf00bee5f5516547e7ee55d101f5f3061baf948006acb4f79094b3173",
+      "etag": "\"77ca863b174fb3b1cd5d2c4550408d9f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:09:51 GMT",
+      "content_length": 1306097,
+      "sha256": "d16fa52ae10afe667fe3e55036595ff8124a7e242e1c9b1ad242cf9cec8b41c6",
       "publish_score": 92.6,
-      "overall_score": 87.4,
+      "overall_score": 85.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:12.611Z"
+      "analyzed_at": "2026-11-29T23:00:24.209Z"
     },
     {
       "static_reference": "jbda-kumamoto-toshibus-kumamoto-toshibus",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-kumamoto-toshibus-kumamoto-toshibus/latest.zip",
-      "etag": "\"f12ee1637613791db2147c21447b6904\"",
-      "last_modified": "Sun, 22 Nov 2026 00:02:09 GMT",
-      "content_length": 964440,
-      "sha256": "4bcde21d2da22974070c3fb22d938459181d228feadb000262f6bd7e83aa31f8",
+      "etag": "\"39329efdbcee31d73156b6a5c15be9d7\"",
+      "last_modified": "Sun, 29 Nov 2026 00:46:31 GMT",
+      "content_length": 1776236,
+      "sha256": "8f03a9c6943495970a1ece9ca685a6e0f7ad71dd13235d560e0fec26550d4fbe",
       "publish_score": 92.6,
-      "overall_score": 86.4,
+      "overall_score": 84.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:13.870Z"
+      "analyzed_at": "2026-11-29T23:00:26.578Z"
     },
     {
       "static_reference": "jbda-kumamotodentetsu-kumamotodentetsu-bus",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-kumamotodentetsu-kumamotodentetsu-bus/latest.zip",
-      "etag": "\"e61386c0bb6c511359b30f4824e9baf1\"",
-      "last_modified": "Sun, 22 Nov 2026 01:14:17 GMT",
-      "content_length": 2663903,
-      "sha256": "1c6a93fd70506b9abc0399d46ff2d05c0bae3fa4e0c7b7779d776af9c3886aba",
+      "etag": "\"d4cdce3c9f0ac1ce24bb62e51e4c811e\"",
+      "last_modified": "Sun, 29 Nov 2026 02:09:38 GMT",
+      "content_length": 987779,
+      "sha256": "d8a6662150f2958d5b6fecb3389c0999df6720445de7220622641f2c0c7339b7",
       "publish_score": 92.6,
-      "overall_score": 85.4,
+      "overall_score": 86.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:16.977Z"
+      "analyzed_at": "2026-11-29T23:00:28.147Z"
     },
     {
       "static_reference": "jbda-kurobecity-ishida-aimoto",
@@ -223,98 +223,98 @@
     {
       "static_reference": "jbda-mie-kotsu-sancochusei",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancochusei/latest.zip",
-      "etag": "\"852c03bc9872d9afa456ce772555a804\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:24 GMT",
-      "content_length": 811487,
-      "sha256": "a03aefcc70661041fb96f70cf6b26fb2b43426581d7ab605648c4789e9fe8343",
+      "etag": "\"412841f76601272e895ea172710ba1af\"",
+      "last_modified": "Sun, 29 Nov 2026 01:58:54 GMT",
+      "content_length": 811486,
+      "sha256": "711ff297ecad6a7ac1881eea9f59400fc9b7c21b607cf605c55c2c8b28857eeb",
       "publish_score": 89.3,
       "overall_score": 84.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:18.814Z"
+      "analyzed_at": "2026-11-29T23:00:31.043Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancoiga",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoiga/latest.zip",
-      "etag": "\"107ae787c9ae5340ecfdd5b0da8f16eb\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:10 GMT",
+      "etag": "\"c1003896fe9d6d8faf059ceb0b0883a5\"",
+      "last_modified": "Sun, 29 Nov 2026 00:52:25 GMT",
       "content_length": 297668,
-      "sha256": "86db2ea7bb79e0e1718bca95a872f723ab6877ab0fe29570221c94e02ecd562b",
+      "sha256": "0306ccc238eb9f88b4b7ba29ecaac7aabfe23cdc61046067f7b2a8e94e6cac71",
       "publish_score": 89.3,
       "overall_score": 84.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:19.454Z"
+      "analyzed_at": "2026-11-29T23:00:32.470Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancoinanki",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoinanki/latest.zip",
-      "etag": "\"5235f09b9843a5754b2819f615d6386a\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:15 GMT",
-      "content_length": 218471,
-      "sha256": "57e157a7a496a44460123d7b778688371f93ae12673ee8e6322288256dfe642b",
+      "etag": "\"3553762706aadb022102258729e9e8d3\"",
+      "last_modified": "Sun, 29 Nov 2026 02:12:36 GMT",
+      "content_length": 218481,
+      "sha256": "51912b16e02393b3fa0a93a5655faeeeb3438a93b1061ca2f14090cd95dd8e4a",
       "publish_score": 89.3,
       "overall_score": 87.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:19.976Z"
+      "analyzed_at": "2026-11-29T23:00:33.011Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancoise",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoise/latest.zip",
-      "etag": "\"f214e2de637d09c8aa24976c8aaeca8d\"",
-      "last_modified": "Sun, 22 Nov 2026 01:27:08 GMT",
-      "content_length": 329938,
-      "sha256": "5a6f5ac8d246c0488a2ca7b1d8537e73415ec38a3a52dd6974fa7d2cc45180b8",
+      "etag": "\"2dfdbed4f1f7fffcd817aeb57e98b6a1\"",
+      "last_modified": "Sun, 29 Nov 2026 01:36:53 GMT",
+      "content_length": 329940,
+      "sha256": "e03f8e59a4f78efa1d9e23f1f1a959ccd6df3b8745fcb1b01f7f2b08525f6561",
       "publish_score": 89.3,
       "overall_score": 86.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:20.573Z"
+      "analyzed_at": "2026-11-29T23:00:33.945Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancokuwana",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancokuwana/latest.zip",
-      "etag": "\"f830a276b75c59945b1547f73f48c6cc\"",
-      "last_modified": "Sun, 22 Nov 2026 00:28:04 GMT",
-      "content_length": 632169,
-      "sha256": "3895fb0547412f00198f954fb0140766ffcb2d93e6d468a5bb12bb998805d8ef",
+      "etag": "\"769b3c69ecdb17dddd56ef19b6f430f3\"",
+      "last_modified": "Sun, 29 Nov 2026 01:41:46 GMT",
+      "content_length": 632168,
+      "sha256": "844b77a01081704ef72f3ae9349cf1bf75bd4c4abf6f581d06a97ec585b53d4d",
       "publish_score": 89.3,
       "overall_score": 86.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:21.331Z"
+      "analyzed_at": "2026-11-29T23:00:35.097Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancomatsusaka",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancomatsusaka/latest.zip",
-      "etag": "\"a595f43b88bb4a3736e46ff8e6ad1ca8\"",
-      "last_modified": "Sun, 22 Nov 2026 01:37:27 GMT",
+      "etag": "\"08eee49a44ab7ca1521bd5d167f56825\"",
+      "last_modified": "Sun, 29 Nov 2026 01:47:58 GMT",
       "content_length": 255837,
-      "sha256": "e32e8ccbd786fac5ebadd151778e127b6193733c6ef27cfe9816845757375085",
+      "sha256": "58dcaa9f2bef07d6e427fab27af2f873381c210ab844b5e908ba400cd430143c",
       "publish_score": 89.3,
       "overall_score": 87.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:22.045Z"
+      "analyzed_at": "2026-11-29T23:00:35.729Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancoshima",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoshima/latest.zip",
-      "etag": "\"4e50ed10c26f56677c2c5defc418af27\"",
-      "last_modified": "Sun, 22 Nov 2026 00:00:41 GMT",
+      "etag": "\"f0a09e06ca0685c8a380bd2bc2d60fde\"",
+      "last_modified": "Sun, 29 Nov 2026 01:52:44 GMT",
       "content_length": 678950,
-      "sha256": "3e4e2908d62bd546bbf6de1325dc0ab5779f43e41f15810597ec6570129bea6e",
+      "sha256": "eba409803596b25a6fc9b44fc423055c9ab87bc5a5cdc9dccd1416e79d55381e",
       "publish_score": 89.3,
       "overall_score": 82.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:22.709Z"
+      "analyzed_at": "2026-11-29T23:00:36.752Z"
     },
     {
       "static_reference": "jbda-mie-kotsu-sancoyokkaichi",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoyokkaichi/latest.zip",
-      "etag": "\"294dc301867fd579cec076c08638eee6\"",
-      "last_modified": "Sun, 22 Nov 2026 01:06:50 GMT",
+      "etag": "\"56aef789e159df6f53462c202dbbac70\"",
+      "last_modified": "Sun, 29 Nov 2026 01:39:09 GMT",
       "content_length": 438021,
-      "sha256": "caafc70d562409c8b0e38aa5b7cb91a7d2441da10d13dd48868b8588ebab6b1c",
+      "sha256": "b21d6d9c6b91723226db51f832f1ff528dee63fcb0277ba21f6d748cdec5eaf3",
       "publish_score": 89.3,
       "overall_score": 86.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:23.389Z"
+      "analyzed_at": "2026-11-29T23:00:37.706Z"
     },
     {
       "static_reference": "jbda-nagai-unyu-Nagaibus",
@@ -403,14 +403,14 @@
     {
       "static_reference": "jbda-sankobus-sankobus",
       "schedule_url": "https://files.mobilitydatabase.org/jbda-sankobus-sankobus/latest.zip",
-      "etag": "\"8b23f1109a8363ef0ab05d27cb6fec88\"",
-      "last_modified": "Sun, 22 Nov 2026 01:05:10 GMT",
-      "content_length": 5917987,
-      "sha256": "5b611ca191de4c86215eb9ba04f309a7a88fb8257dc5f5b7c8c7aa5c0b421c2f",
+      "etag": "\"6a017c36397eb30f5450fab9d2fc992a\"",
+      "last_modified": "Sun, 29 Nov 2026 01:37:04 GMT",
+      "content_length": 5917984,
+      "sha256": "8d9cd2cf39a56c5532d88e562fd7d65529e64d4a8e192cb891f26bbc4733cc9f",
       "publish_score": 92.6,
-      "overall_score": 85.2,
+      "overall_score": 85.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:29.432Z"
+      "analyzed_at": "2026-11-29T23:00:46.496Z"
     },
     {
       "static_reference": "jbda-takaokacity-koueibus",
@@ -667,26 +667,26 @@
     {
       "static_reference": "mdb-1042",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1042/latest.zip",
-      "etag": "\"820e28a71427ef0212c90c568708170d\"",
-      "last_modified": "Sat, 14 Nov 2026 01:12:40 GMT",
-      "content_length": 1251153,
-      "sha256": "2484fc41053f1e8147f1d9ac4f496191b3cfdd2cac3aee15120d0f49eec05a1f",
+      "etag": "\"bc0ee4a15e0127bc3b457c20406aeacd\"",
+      "last_modified": "Wed, 25 Nov 2026 00:20:05 GMT",
+      "content_length": 1334634,
+      "sha256": "1b403339fa793998d3f3dcc8b9b5d9a5878994138e2b494de79b500d4638258c",
       "publish_score": 100,
       "overall_score": 91.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:31:58.946Z"
+      "analyzed_at": "2026-11-29T23:00:53.694Z"
     },
     {
       "static_reference": "mdb-1044",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1044/latest.zip",
-      "etag": "\"654f8f5c691c0bd915124939d84141eb\"",
-      "last_modified": "Sun, 22 Nov 2026 01:54:51 GMT",
-      "content_length": 3504129,
-      "sha256": "0067b281d4e7d1b2281ff7e8526dd4a035ef483cc1976b82b1c4f5c7a27a2080",
+      "etag": "\"14dab6909becac3226147de435d36774\"",
+      "last_modified": "Sun, 29 Nov 2026 02:01:48 GMT",
+      "content_length": 3686263,
+      "sha256": "ea344dc5258c4206113c57330e842be9151b8880f25d97c277a663c41f34b346",
       "publish_score": 100,
-      "overall_score": 89.9,
+      "overall_score": 90.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:20:38.087Z"
+      "analyzed_at": "2026-11-29T23:00:57.186Z"
     },
     {
       "static_reference": "mdb-1060",
@@ -727,14 +727,14 @@
     {
       "static_reference": "mdb-1078",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1078/latest.zip",
-      "etag": "\"0f0b145e23cf32603d612e6df5e2c2eb\"",
-      "last_modified": "Sun, 22 Nov 2026 00:34:00 GMT",
-      "content_length": 555032469,
+      "etag": "\"bdd40d8ffec45789ed2ee272a8f24de0\"",
+      "last_modified": "Sun, 29 Nov 2026 00:50:02 GMT",
+      "content_length": 558646952,
       "publish_score": null,
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "GTFS ZIP exceeds the 536870912 byte SDK safety limit.",
-      "analyzed_at": "2026-11-22T22:20:51.577Z"
+      "analyzed_at": "2026-11-29T23:01:14.772Z"
     },
     {
       "static_reference": "mdb-1089|mdb-768|mdb-1090",
@@ -746,7 +746,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:20:51.809Z"
+      "analyzed_at": "2026-11-29T23:01:15.231Z"
     },
     {
       "static_reference": "mdb-1173",
@@ -770,43 +770,43 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:21:27.766Z"
+      "analyzed_at": "2026-11-29T23:01:16.030Z"
     },
     {
       "static_reference": "mdb-1246",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1246/latest.zip",
-      "etag": "\"63aded41bd06f5b2df6b6a91480d3512\"",
-      "last_modified": "Tue, 17 Nov 2026 01:25:05 GMT",
-      "content_length": 2915138,
-      "sha256": "959954a70da9f16a3fffb1abb6b0ea8f8100411d9e33aff7acd1552c789b3151",
+      "etag": "\"6986c55146bb013114e252d32c082298\"",
+      "last_modified": "Thu, 26 Nov 2026 00:46:36 GMT",
+      "content_length": 2915147,
+      "sha256": "70676374280f7a95650a8db0c42fd818c6dfe1bc3710c793952ec5069181cf53",
       "publish_score": 100,
-      "overall_score": 93.5,
+      "overall_score": 93.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:29.618Z"
+      "analyzed_at": "2026-11-29T23:01:19.164Z"
     },
     {
       "static_reference": "mdb-1270",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1270/latest.zip",
-      "etag": "\"c6d1cf37c8164587d1b582a862583fab\"",
-      "last_modified": "Sat, 21 Nov 2026 00:26:31 GMT",
-      "content_length": 4878218,
-      "sha256": "f84c4655e16054b865dc4f3d5e331242ecc0423af5c2fba4ac097ffc6cb0e160",
+      "etag": "\"c4283761c6a2f7013f8bab0e24c2c3c0\"",
+      "last_modified": "Sun, 29 Nov 2026 01:51:27 GMT",
+      "content_length": 4938405,
+      "sha256": "46481fad0456d0084e2f222f5c1d8a7027807c7ef3881948436cc7d5b7c1abac",
       "publish_score": 100,
       "overall_score": 93,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:32.026Z"
+      "analyzed_at": "2026-11-29T23:01:23.070Z"
     },
     {
       "static_reference": "mdb-1294",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1294/latest.zip",
-      "etag": "\"302eb7054c385bca0be67845b079d555\"",
-      "last_modified": "Fri, 20 Nov 2026 01:37:41 GMT",
-      "content_length": 47684954,
-      "sha256": "3086eb7ac096ce4f8b234bda9b5299ae1deb294c75a637cfa6a44065a8104908",
+      "etag": "\"41fff116cea9fdfd119bce3891dda359\"",
+      "last_modified": "Sun, 29 Nov 2026 00:39:55 GMT",
+      "content_length": 48436759,
+      "sha256": "48c5e6c11d7442fbb0ab06944dd26b7d7ddafc640a208f401ab3cfd4f23a3f35",
       "publish_score": 100,
-      "overall_score": 85.1,
+      "overall_score": 89,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:50.314Z"
+      "analyzed_at": "2026-11-29T23:01:48.206Z"
     },
     {
       "static_reference": "mdb-1304",
@@ -842,7 +842,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:21:50.806Z"
+      "analyzed_at": "2026-11-29T23:01:49.161Z"
     },
     {
       "static_reference": "mdb-1330",
@@ -919,14 +919,14 @@
     {
       "static_reference": "mdb-1784",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1784/latest.zip",
-      "etag": "\"710e7959426f4fc643e559cf471476d1\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:50 GMT",
-      "content_length": 48907,
-      "sha256": "872b2a32841b6e3f2c587173ec73b9c7b242ba58567695254601fb10211fca77",
+      "etag": "\"2e59b5647915620b17d5e080b9a62919\"",
+      "last_modified": "Sun, 29 Nov 2026 00:31:11 GMT",
+      "content_length": 48908,
+      "sha256": "2df24e8de410d56c8c45a7c65cb13e66bff836f369f9ba00cfbb312e57a4f49c",
       "publish_score": 100,
       "overall_score": 95,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:52.130Z"
+      "analyzed_at": "2026-11-29T23:01:50.980Z"
     },
     {
       "static_reference": "mdb-1840",
@@ -955,14 +955,14 @@
     {
       "static_reference": "mdb-190",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-190/latest.zip",
-      "etag": "\"84881e5727880099e39b1ece06bb77b1\"",
-      "last_modified": "Fri, 20 Nov 2026 00:22:07 GMT",
-      "content_length": 6936210,
-      "sha256": "8d78af1d9027c164f8b24a7d8192d2632c72dcc9a70e40ede9b7be7003b45966",
+      "etag": "\"49a81b2da0460083d779573fc0b8da04\"",
+      "last_modified": "Thu, 26 Nov 2026 00:00:18 GMT",
+      "content_length": 7154401,
+      "sha256": "bbba2826dd135997347d9b6d2d6c6fad20bf5ba99d4e60b3a9e55dafdf8558df",
       "publish_score": 100,
-      "overall_score": 89.3,
+      "overall_score": 89.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:56.567Z"
+      "analyzed_at": "2026-11-29T23:01:58.100Z"
     },
     {
       "static_reference": "mdb-1923",
@@ -991,26 +991,26 @@
     {
       "static_reference": "mdb-1979",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1979/latest.zip",
-      "etag": "\"a7bfacdcd838ebc6ac166745cb0f30bf\"",
-      "last_modified": "Sun, 22 Nov 2026 00:32:13 GMT",
-      "content_length": 310858,
-      "sha256": "8fd87e68d8299c889a6a79f613447ca444116f043fd8145853de7c5dc6048455",
+      "etag": "\"fa8777c21126041089ceb1ffe5c3580d\"",
+      "last_modified": "Sun, 29 Nov 2026 00:08:33 GMT",
+      "content_length": 310863,
+      "sha256": "72bbd84d604020dae1a123f3581e52eeb7459c6e9140c145f9b2abc3cb15a4c5",
       "publish_score": 100,
-      "overall_score": 94.2,
+      "overall_score": 94.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:57.476Z"
+      "analyzed_at": "2026-11-29T23:01:58.982Z"
     },
     {
       "static_reference": "mdb-1991",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-1991/latest.zip",
-      "etag": "\"3157fbc4740dd6c44105fdc67a64662b\"",
-      "last_modified": "Sun, 22 Nov 2026 01:40:12 GMT",
-      "content_length": 1183830,
-      "sha256": "250a89c1ccd88cebc456b3c8613a584dc494ae9631e75ffd229b49f3d0a69456",
+      "etag": "\"39d38cc5826867453ac8439311934cb1\"",
+      "last_modified": "Sun, 29 Nov 2026 01:55:34 GMT",
+      "content_length": 1183809,
+      "sha256": "7c00cdc00e12460cf5f4ed5450f9a33f6df3dfae5c33d9506ce5004937aa0f58",
       "publish_score": 100,
       "overall_score": 91.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:21:58.485Z"
+      "analyzed_at": "2026-11-29T23:02:00.568Z"
     },
     {
       "static_reference": "mdb-1996",
@@ -1051,26 +1051,26 @@
     {
       "static_reference": "mdb-2027",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2027/latest.zip",
-      "etag": "\"d304244b88a6c1e261a4e82b9830bd8c\"",
-      "last_modified": "Sat, 14 Nov 2026 01:06:28 GMT",
-      "content_length": 74528730,
-      "sha256": "f56bb6290f27e679efa8266e702beca8822f2e7264a2bd48b77974d2ae8c1d1a",
+      "etag": "\"cfefee8aa55971425846d2f032f2934e\"",
+      "last_modified": "Sat, 28 Nov 2026 01:14:08 GMT",
+      "content_length": 108332722,
+      "sha256": "03d1c67010e9a20d49cc32f27be29c41b2d54fb4e3ad11c6a42e04993389abb4",
       "publish_score": 100,
-      "overall_score": 78.2,
+      "overall_score": 78.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:34:11.781Z"
+      "analyzed_at": "2026-11-29T23:03:31.643Z"
     },
     {
       "static_reference": "mdb-205",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-205/latest.zip",
-      "etag": "\"d9e4b2b4aedd4f6a119fcac86c50a7ad\"",
-      "last_modified": "Sun, 22 Nov 2026 01:38:45 GMT",
-      "content_length": 29086225,
-      "sha256": "fd13b23f8650385deb1dae519f3cb95387e1943e22347b380ac4a296cd5adee9",
+      "etag": "\"a306c77d54d4b6a4a96fd88fed0c03c3\"",
+      "last_modified": "Sun, 29 Nov 2026 01:20:07 GMT",
+      "content_length": 26251762,
+      "sha256": "5b016485e98e419e60406e4b41214b09a9867eaf062bb1679d8a3cbfc8389e84",
       "publish_score": 100,
       "overall_score": 90.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:08.124Z"
+      "analyzed_at": "2026-11-29T23:03:42.581Z"
     },
     {
       "static_reference": "mdb-206",
@@ -1147,14 +1147,14 @@
     {
       "static_reference": "mdb-2086",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2086/latest.zip",
-      "etag": "\"dc49c2ec6a8c38669dd5d608d4917730\"",
-      "last_modified": "Sun, 22 Nov 2026 00:03:04 GMT",
-      "content_length": 574363,
-      "sha256": "f7277854061ceff2c0ccb9edc3ce01a549f652ff873407180ae5c44a49fdee29",
+      "etag": "\"cda04f845ec61b700db8f02ad24283eb\"",
+      "last_modified": "Sun, 29 Nov 2026 01:48:12 GMT",
+      "content_length": 574348,
+      "sha256": "1fc590998f747d8d35dd6d92b64db16f9ff04412aa010b8d226aaf4e451ad065",
       "publish_score": 100,
       "overall_score": 94.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:12.130Z"
+      "analyzed_at": "2026-11-29T23:03:45.204Z"
     },
     {
       "static_reference": "mdb-2088",
@@ -1171,26 +1171,26 @@
     {
       "static_reference": "mdb-2091",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2091/latest.zip",
-      "etag": "\"e56308037927921eb72e636e30d90de7\"",
-      "last_modified": "Sun, 22 Nov 2026 01:01:11 GMT",
+      "etag": "\"42414d171f6d9da58f753fe04e6b16cf\"",
+      "last_modified": "Sun, 29 Nov 2026 01:38:25 GMT",
       "content_length": 501213,
-      "sha256": "6fb1a5318e6e973b46945424e3886f8ff88b37b73748cc1eb52946a4b21ca068",
+      "sha256": "c07143413460c0706877cecd466438fb1434c73994aa703976d536d98fc68dc0",
       "publish_score": 100,
       "overall_score": 92.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:12.907Z"
+      "analyzed_at": "2026-11-29T23:03:46.363Z"
     },
     {
       "static_reference": "mdb-2092",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2092/latest.zip",
-      "etag": "\"b47f47d58f7936a7416788a75deb0f91\"",
-      "last_modified": "Sun, 22 Nov 2026 02:09:22 GMT",
-      "content_length": 103098439,
-      "sha256": "80544f8a73cefca4218555ef29700bda713123a1fa6e1d5e1b018d2caec2382f",
+      "etag": "\"241eb5e8fc00b3eee7bee6fc68d0de51\"",
+      "last_modified": "Sun, 29 Nov 2026 01:51:34 GMT",
+      "content_length": 102892533,
+      "sha256": "d95208ee6e169e3678bb29056f8bfee1a98f57c72702b5773f52939eada65ba4",
       "publish_score": 92.6,
       "overall_score": 82.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:44.757Z"
+      "analyzed_at": "2026-11-29T23:04:31.123Z"
     },
     {
       "static_reference": "mdb-2098",
@@ -1207,14 +1207,14 @@
     {
       "static_reference": "mdb-2106",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2106/latest.zip",
-      "etag": "\"121997f4c9de4f3fc3e1ffae973dde21\"",
-      "last_modified": "Thu, 08 Oct 2026 02:00:41 GMT",
-      "content_length": 378992,
-      "sha256": "80f56538c13e96c29228f6207778cde362df17a9b1cd31d5e86b3f77052a536e",
+      "etag": "\"60dbbe121ca24e695bfba4959c4f0ba9\"",
+      "last_modified": "Sat, 28 Nov 2026 00:55:14 GMT",
+      "content_length": 437938,
+      "sha256": "4e76dabcd2757ae637879837e34be29f266ba8b18fb3ef5e29593cb8adad3110",
       "publish_score": 100,
-      "overall_score": 90.7,
+      "overall_score": 90,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-10-11T20:54:03.837Z"
+      "analyzed_at": "2026-11-29T23:04:32.458Z"
     },
     {
       "static_reference": "mdb-2116",
@@ -1231,14 +1231,14 @@
     {
       "static_reference": "mdb-2119",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2119/latest.zip",
-      "etag": "\"93c5799708a4e8e74880008820852af6\"",
-      "last_modified": "Thu, 01 Jan 2026 01:54:44 GMT",
-      "content_length": 231960,
-      "sha256": "eba52b7955f0d42adc5c42ea5fb5518330c1a54fb9b725c0bc72f4031d698c9e",
+      "etag": "\"bb39830172b6a8c069ee9e51934ed9da\"",
+      "last_modified": "Fri, 27 Nov 2026 00:00:31 GMT",
+      "content_length": 305450,
+      "sha256": "3871b45533088800d8a3307d39a6f9d4a443e437bd3a969a01ade3cf592c0dc4",
       "publish_score": 100,
-      "overall_score": 89.9,
+      "overall_score": 89.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-09-08T07:46:19.002Z"
+      "analyzed_at": "2026-11-29T23:04:33.455Z"
     },
     {
       "static_reference": "mdb-2121",
@@ -1303,14 +1303,14 @@
     {
       "static_reference": "mdb-2202",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2202/latest.zip",
-      "etag": "\"6b5a337481db5e5a11e986ffc5cf275b\"",
-      "last_modified": "Sun, 22 Nov 2026 01:30:23 GMT",
-      "content_length": 34720,
-      "sha256": "3cb8a7c3f06d8327a195858806a09707e13f802b33c39a66101605cbed4a62d5",
+      "etag": "\"58d7434b1baab540acd99ef84b2afe1f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:29:36 GMT",
+      "content_length": 34721,
+      "sha256": "7235db7dfc3f24903a1924d76bde575198f0ccb50618bafe7157c2524efc41d8",
       "publish_score": 100,
       "overall_score": 91.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:47.999Z"
+      "analyzed_at": "2026-11-29T23:04:34.904Z"
     },
     {
       "static_reference": "mdb-2208",
@@ -1375,26 +1375,26 @@
     {
       "static_reference": "mdb-2244",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2244/latest.zip",
-      "etag": "\"aeb3102752572376ed3eacf7883d9ed7\"",
-      "last_modified": "Sun, 22 Nov 2026 01:52:19 GMT",
-      "content_length": 170706,
-      "sha256": "75312fff750198efc66f75d528b6d19dfc58159482264b104ada93aa50a04a4b",
+      "etag": "\"db8db46d32e7c8b988d4f00295b0becb\"",
+      "last_modified": "Sun, 29 Nov 2026 01:55:21 GMT",
+      "content_length": 170707,
+      "sha256": "2417a985d6472135125b28d7f209084dca198776fc08eace0964c24e12da4c20",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:51.458Z"
+      "analyzed_at": "2026-11-29T23:04:36.519Z"
     },
     {
       "static_reference": "mdb-2245",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2245/latest.zip",
-      "etag": "\"e3f3d0414aca8dd570237a0f937d56b2\"",
-      "last_modified": "Sun, 22 Nov 2026 01:02:06 GMT",
-      "content_length": 233485,
-      "sha256": "207e9371ab18468bd08bb422c13d14335a123d3132ccc9bc0041af21e11ff72f",
+      "etag": "\"e12fff8e1d713c2d19e5fab8154f2460\"",
+      "last_modified": "Sun, 29 Nov 2026 02:20:29 GMT",
+      "content_length": 237450,
+      "sha256": "ab00ebed1621767c23fb31e3331fa73e8fc17ed287eecd61598e603ff513f917",
       "publish_score": 100,
       "overall_score": 90.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:51.947Z"
+      "analyzed_at": "2026-11-29T23:04:36.808Z"
     },
     {
       "static_reference": "mdb-2246",
@@ -1435,14 +1435,14 @@
     {
       "static_reference": "mdb-2265",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2265/latest.zip",
-      "etag": "\"16c1854d0996c4bd31ebdc5e00c3a3be\"",
-      "last_modified": "Mon, 16 Nov 2026 01:49:53 GMT",
-      "content_length": 2878816,
-      "sha256": "0c42101ca9dd424b9ce423da6754b1deb29e8abd7b3347be1177d70e1c47ffc8",
+      "etag": "\"229a38bf841b1dc6c423878b1cb820be\"",
+      "last_modified": "Thu, 26 Nov 2026 00:13:30 GMT",
+      "content_length": 4412169,
+      "sha256": "5bdb3a5820c81915dc468665b8883d336aa5b5a9f718779ab85f36adc644c50e",
       "publish_score": 100,
-      "overall_score": 92.8,
+      "overall_score": 92.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:54.188Z"
+      "analyzed_at": "2026-11-29T23:04:41.617Z"
     },
     {
       "static_reference": "mdb-2269",
@@ -1459,14 +1459,14 @@
     {
       "static_reference": "mdb-2273",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2273/latest.zip",
-      "etag": "\"32075e4a1f8d678418b462662f571f9c\"",
-      "last_modified": "Sat, 21 Nov 2026 00:01:51 GMT",
-      "content_length": 1674388,
-      "sha256": "ba33be12a67d4367d70d190c300f410ef3a0e50358fdeeb23e79f856b9592063",
+      "etag": "\"16df7c35fca00a32862fcc10d827f195\"",
+      "last_modified": "Wed, 25 Nov 2026 00:05:07 GMT",
+      "content_length": 1671049,
+      "sha256": "9eaf6ffbfe3306d9e2dc03ab2e807057b7cf4fb9ccea58296fe138d6c6767446",
       "publish_score": 100,
-      "overall_score": 94.2,
+      "overall_score": 95.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:55.802Z"
+      "analyzed_at": "2026-11-29T23:04:43.452Z"
     },
     {
       "static_reference": "mdb-2277",
@@ -1507,50 +1507,50 @@
     {
       "static_reference": "mdb-2374",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2374/latest.zip",
-      "etag": "\"8c88bbbbccb0f03bc8152396c7b57ddf\"",
-      "last_modified": "Sun, 22 Nov 2026 02:00:54 GMT",
-      "content_length": 4218146,
-      "sha256": "d150829fa5ef7fb1ab0cbc129302afff3534f4929d2419ffd47e254f7e05d82c",
+      "etag": "\"6e162dd101830c0971ae3c09c3e1931a\"",
+      "last_modified": "Sun, 29 Nov 2026 01:07:03 GMT",
+      "content_length": 4218073,
+      "sha256": "e2b1ef07a0eb6fc6fbf071ec1b64be09352ab2297c8e8890566ac3c299a9c8b8",
       "publish_score": 100,
       "overall_score": 88,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:22:59.729Z"
+      "analyzed_at": "2026-11-29T23:04:47.252Z"
     },
     {
       "static_reference": "mdb-2379",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2379/latest.zip",
-      "etag": "\"2e45abb805e67688de2a47b594dfcef2\"",
-      "last_modified": "Sun, 22 Nov 2026 01:05:18 GMT",
+      "etag": "\"6ef99880e675b0fbdd663abd3f81d569\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:42 GMT",
       "content_length": 115080,
-      "sha256": "1f039d1ed8ae98e67081d54bc9350381437263ed1b937011a9e40d9f59c5b504",
+      "sha256": "e958b5944795acc0e68ae9cdd85c6f7b29aca66745a07cff3f79cdc4f31dbd24",
       "publish_score": 100,
       "overall_score": 94.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:00.067Z"
+      "analyzed_at": "2026-11-29T23:04:47.457Z"
     },
     {
       "static_reference": "mdb-2395",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2395/latest.zip",
-      "etag": "\"bafc5b2f2f597ce66882e61f5af03a4c\"",
-      "last_modified": "Sun, 22 Nov 2026 00:39:45 GMT",
-      "content_length": 220213,
-      "sha256": "172ecfb8b576ee982925a390c0ca19b95fba72f4d3dcab9371a09fdcb4dda54f",
+      "etag": "\"7a509cab4edfb1d0eed72f1e6980139b\"",
+      "last_modified": "Sun, 29 Nov 2026 00:05:16 GMT",
+      "content_length": 214848,
+      "sha256": "c3df64f3a39585dbb1dfd9348c36c2c0ad1d48c5d978ee55e3288452353faaac",
       "publish_score": 100,
-      "overall_score": 88,
+      "overall_score": 89.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:00.281Z"
+      "analyzed_at": "2026-11-29T23:04:47.692Z"
     },
     {
       "static_reference": "mdb-2400",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2400/latest.zip",
-      "etag": "\"a91d850a9bfc7a07974588a403b4a7de\"",
-      "last_modified": "Sun, 22 Nov 2026 00:02:57 GMT",
-      "content_length": 744683,
-      "sha256": "5772f602bdfb2aca9bf336edac354bd75dd847ac8c8eb2bc3e5cf9d9069f0e64",
+      "etag": "\"df9eb00e53e899ac1804d4d78f0f406f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:40:49 GMT",
+      "content_length": 742082,
+      "sha256": "617ce8433959beb8a483b0eb86f082e3235c1e9db6cf2f6132e3920a67aa7a9a",
       "publish_score": 100,
-      "overall_score": 94.5,
+      "overall_score": 94.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:01.118Z"
+      "analyzed_at": "2026-11-29T23:04:48.782Z"
     },
     {
       "static_reference": "mdb-2404",
@@ -1591,14 +1591,14 @@
     {
       "static_reference": "mdb-2432",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2432/latest.zip",
-      "etag": "\"333eea1d159e1db15ddcfb8e402ca0f3\"",
-      "last_modified": "Sun, 22 Nov 2026 00:52:53 GMT",
-      "content_length": 358088,
-      "sha256": "f18a263140b9b1538706cf34d22c9fd67c3ed32ac5006eb8c7ab47c56c6e21d2",
+      "etag": "\"200ba2aadde0d3a4e212cc3ef43276f4\"",
+      "last_modified": "Sun, 29 Nov 2026 00:25:08 GMT",
+      "content_length": 358089,
+      "sha256": "7adec059311c34723f0fa9172bb08cef4c35d64ba45a3d1e62b9f062a46f586d",
       "publish_score": 100,
       "overall_score": 88.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:02.262Z"
+      "analyzed_at": "2026-11-29T23:04:49.942Z"
     },
     {
       "static_reference": "mdb-2458",
@@ -1615,134 +1615,134 @@
     {
       "static_reference": "mdb-2462",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2462/latest.zip",
-      "etag": "\"91bfe975ee178e019c3ef193b9d8227b\"",
-      "last_modified": "Sun, 22 Nov 2026 01:30:07 GMT",
-      "content_length": 496478,
-      "sha256": "83367b09fa78cb60e040a922c1cb47cf486d02e25b2ea320605d7e4c3e16c02f",
+      "etag": "\"53f7494c4a091b816e8989454ab9b58f\"",
+      "last_modified": "Sun, 29 Nov 2026 00:53:52 GMT",
+      "content_length": 496455,
+      "sha256": "a6bd0a66ad2144f9db0ebb45a2c0d21beb66db0a02c46894a61e9aea678a4111",
       "publish_score": 100,
       "overall_score": 91.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:03.020Z"
+      "analyzed_at": "2026-11-29T23:04:50.514Z"
     },
     {
       "static_reference": "mdb-2463",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2463/latest.zip",
-      "etag": "\"021127cf13ced88811c391f279e6ea3d\"",
-      "last_modified": "Sun, 22 Nov 2026 00:18:30 GMT",
-      "content_length": 83974,
-      "sha256": "0290d9d943cb8b0fdf6ed2302261d9d655a43aaad026f108ede82355f6fc775a",
+      "etag": "\"2f725c5a377c3f29e1ad94bb0e30a615\"",
+      "last_modified": "Sun, 29 Nov 2026 01:33:00 GMT",
+      "content_length": 83953,
+      "sha256": "ddcdb507f5e159f7f83378033fb98e8d755d1ddb654c627c2a95baf79fbec02e",
       "publish_score": 100,
       "overall_score": 92.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:03.366Z"
+      "analyzed_at": "2026-11-29T23:04:50.687Z"
     },
     {
       "static_reference": "mdb-2464",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2464/latest.zip",
-      "etag": "\"4020a99af37a3b56728a3baf2c1f611f\"",
-      "last_modified": "Sun, 22 Nov 2026 00:29:20 GMT",
-      "content_length": 53011,
-      "sha256": "e632f6350ad74e7303c8928dba1cc47018c3e5d07e6f9a698600b678be62d135",
+      "etag": "\"4fe7ca5267987be9f5eeed331ae11996\"",
+      "last_modified": "Sun, 29 Nov 2026 01:42:53 GMT",
+      "content_length": 52975,
+      "sha256": "9c96dc10d8eab9c652ad638bb4ddb59dc39a0f3973a9ef9fd2d2419ac291a549",
       "publish_score": 100,
-      "overall_score": 95.9,
+      "overall_score": 95.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:03.545Z"
+      "analyzed_at": "2026-11-29T23:04:51.075Z"
     },
     {
       "static_reference": "mdb-2466",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2466/latest.zip",
-      "etag": "\"abef5dbc906875237263e362b113589a\"",
-      "last_modified": "Sun, 22 Nov 2026 01:55:08 GMT",
-      "content_length": 30203,
-      "sha256": "c63bf5f1013da08937c76fe69955c6ac7d6c193b74929e3660c1d55e0cd32721",
+      "etag": "\"5b88abb1bd76af6b0e2814bdbfeadfd7\"",
+      "last_modified": "Sun, 29 Nov 2026 00:26:47 GMT",
+      "content_length": 30190,
+      "sha256": "925d041255f1a75e7d8a5ac5d8277dbf1ecf0c4a6e2681cbc8654c13b1a66bed",
       "publish_score": 100,
       "overall_score": 96.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:03.802Z"
+      "analyzed_at": "2026-11-29T23:04:51.444Z"
     },
     {
       "static_reference": "mdb-2467",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2467/latest.zip",
-      "etag": "\"47ffab7bf30cb664c450f660a60f217e\"",
-      "last_modified": "Sun, 22 Nov 2026 00:00:25 GMT",
-      "content_length": 24792,
-      "sha256": "21f271bf32ade1dc2897c04a31b010f6714d4344db5ba9ab5ccf579c9157be3b",
+      "etag": "\"6ed941e469a8a56c5a0d513b7a568634\"",
+      "last_modified": "Sun, 29 Nov 2026 01:41:25 GMT",
+      "content_length": 24777,
+      "sha256": "9e5ffd6297e7807db37c9fb85e5a6af79ae86245101c7ba346ca68b757da2d02",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:04.086Z"
+      "analyzed_at": "2026-11-29T23:04:51.604Z"
     },
     {
       "static_reference": "mdb-2468",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2468/latest.zip",
-      "etag": "\"a08c5e4db24a98a516a73a70f426f2ae\"",
-      "last_modified": "Sun, 22 Nov 2026 00:20:39 GMT",
-      "content_length": 6774,
-      "sha256": "d373edc52fc188b3047dd0334ea0b66bca2a53ae2f930dd5965a6aa59f2669b0",
+      "etag": "\"2b01c4be71a4745dd60d461ea0298bb2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:57:22 GMT",
+      "content_length": 6773,
+      "sha256": "7b09a060b9d6419baf775c8e5f58132639b529edde03fba7ec77a7fc8ab3a920",
       "publish_score": 100,
       "overall_score": 96.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:04.383Z"
+      "analyzed_at": "2026-11-29T23:04:51.963Z"
     },
     {
       "static_reference": "mdb-2469",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2469/latest.zip",
-      "etag": "\"2c8188a4daebb9487a96ff4bd8920746\"",
-      "last_modified": "Sun, 22 Nov 2026 00:37:06 GMT",
-      "content_length": 14958,
-      "sha256": "b01b42093afbef6c6c1fc30766852e979c215486f334c15df4a3a782dd7e9149",
+      "etag": "\"d2943eed4aa7be5e33fb20a92ba40071\"",
+      "last_modified": "Sun, 29 Nov 2026 00:13:49 GMT",
+      "content_length": 14947,
+      "sha256": "7c806335f3eb2ac41ab5b5f0ddeb586ac25bdffeeaffd79fce873ac530dafb76",
       "publish_score": 100,
       "overall_score": 95.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:04.648Z"
+      "analyzed_at": "2026-11-29T23:04:52.119Z"
     },
     {
       "static_reference": "mdb-2470",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2470/latest.zip",
-      "etag": "\"0d8d3aa99446ab3f8439eb5d8c1346d5\"",
-      "last_modified": "Sun, 22 Nov 2026 02:02:41 GMT",
-      "content_length": 22509,
-      "sha256": "8eef56c11c9495fd67cd89df6a310620ea11327c4855a9b4e654c8ddd3f4ea35",
+      "etag": "\"6fe9269e553dc401a5cd0db0c2970647\"",
+      "last_modified": "Sun, 29 Nov 2026 01:47:49 GMT",
+      "content_length": 19660,
+      "sha256": "9f052b564d339a9f1e7cf59dec9bae0370fc81f4283691d491dc8e1ccf3dba4d",
       "publish_score": 100,
-      "overall_score": 94.5,
+      "overall_score": 95.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:04.865Z"
+      "analyzed_at": "2026-11-29T23:04:52.477Z"
     },
     {
       "static_reference": "mdb-2471",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2471/latest.zip",
-      "etag": "\"829d4d73f2f18a5b0c64d083d2df8935\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:31 GMT",
-      "content_length": 25949,
-      "sha256": "1c6220062dcc533e84cfc6684455d04eb5f653201a9631634ded62fdaf845341",
+      "etag": "\"a584d3ec4c1a983e002ff0e5e0b67782\"",
+      "last_modified": "Sun, 29 Nov 2026 00:04:57 GMT",
+      "content_length": 25926,
+      "sha256": "6b930a25f57b1351e31520eba27d39eaa56fc17f48009742cc81f390fff59364",
       "publish_score": 100,
       "overall_score": 95.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:05.171Z"
+      "analyzed_at": "2026-11-29T23:04:52.644Z"
     },
     {
       "static_reference": "mdb-2472",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2472/latest.zip",
-      "etag": "\"195b008b2acbba2ce0b7eae0399a3b5e\"",
-      "last_modified": "Sun, 22 Nov 2026 00:12:40 GMT",
-      "content_length": 11771,
-      "sha256": "264e026e308f1b7953ca31f39e7d6ea5f21885fe95f9b9e4394f2d1bf98e764f",
+      "etag": "\"b3824460f39d73b165aaa2b6c4c82e44\"",
+      "last_modified": "Sun, 29 Nov 2026 01:38:57 GMT",
+      "content_length": 11762,
+      "sha256": "83460eb154b113b2ec6a05733c74c726f2fd6f59ad30c6b6be2006fa603d95f1",
       "publish_score": 100,
       "overall_score": 98.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:05.375Z"
+      "analyzed_at": "2026-11-29T23:04:52.790Z"
     },
     {
       "static_reference": "mdb-2473",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2473/latest.zip",
-      "etag": "\"c5510b9e9876e247bf60cedbb1ba18eb\"",
-      "last_modified": "Sun, 22 Nov 2026 01:18:45 GMT",
-      "content_length": 777665,
-      "sha256": "487b3c800b2e9d15e4c887e419dbeff94a1c469f643f9dd229c22f3daa3b91a5",
+      "etag": "\"185221a41a2e03d67b0b0d9523490e61\"",
+      "last_modified": "Sun, 29 Nov 2026 00:46:21 GMT",
+      "content_length": 1733031,
+      "sha256": "8206114514c5e02b7e71e2e3b5939216972165ffc4189043a280cf513788793b",
       "publish_score": 100,
-      "overall_score": 92.4,
+      "overall_score": 91.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:05.972Z"
+      "analyzed_at": "2026-11-29T23:04:54.401Z"
     },
     {
       "static_reference": "mdb-250",
@@ -1759,254 +1759,254 @@
     {
       "static_reference": "mdb-2508",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2508/latest.zip",
-      "etag": "\"f84421d4fe6537b9e2433b8e44322191\"",
-      "last_modified": "Sun, 22 Nov 2026 01:25:05 GMT",
-      "content_length": 309625,
-      "sha256": "3a31c550604c9847eb6dea400086e69dc7b7f538da4c9ee3b8517b2bc929f7e7",
+      "etag": "\"77a2ab484a6baac10ab5aac6d9a8e27a\"",
+      "last_modified": "Sun, 29 Nov 2026 01:29:05 GMT",
+      "content_length": 309599,
+      "sha256": "09ffc502180bb71b96916be8f62d0cb227d08655e75042cb1a4fe53aa0328df7",
       "publish_score": 100,
       "overall_score": 91.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:06.465Z"
+      "analyzed_at": "2026-11-29T23:04:54.900Z"
     },
     {
       "static_reference": "mdb-2510",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2510/latest.zip",
-      "etag": "\"1d41cbcaa07a77542e25e4fe76b622ff\"",
-      "last_modified": "Sun, 22 Nov 2026 00:12:13 GMT",
-      "content_length": 970610,
-      "sha256": "67b1cf489637a2c54fabbaf1aa609354c654d7f2b5d09e886ca9e31050a12b60",
+      "etag": "\"f3bf4fa1421d62addc8f7aea37318fe2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:44:37 GMT",
+      "content_length": 970578,
+      "sha256": "556283e0242163c95549bb2510697cb330703363854bb5900ce9051a6a065464",
       "publish_score": 100,
       "overall_score": 92,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:07.108Z"
+      "analyzed_at": "2026-11-29T23:04:55.763Z"
     },
     {
       "static_reference": "mdb-2514",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2514/latest.zip",
-      "etag": "\"e42831e262d9b456ec3db5df948c9491\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:35 GMT",
-      "content_length": 139357,
-      "sha256": "9bae1b51f67a945475c142e5dc4fd68253beae9344290e64681c4809367a7180",
+      "etag": "\"5eeb542be1f485c5598ab0e9b6fdebce\"",
+      "last_modified": "Sun, 29 Nov 2026 00:24:19 GMT",
+      "content_length": 139344,
+      "sha256": "52b4a6ac98e3f2817d52ee6faed4952dd81806c713547602f7067734e1998977",
       "publish_score": 100,
       "overall_score": 92.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:07.396Z"
+      "analyzed_at": "2026-11-29T23:04:55.981Z"
     },
     {
       "static_reference": "mdb-2515",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2515/latest.zip",
-      "etag": "\"f967745e1de324479f27d4e97664f163\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:06 GMT",
-      "content_length": 29478,
-      "sha256": "eeffb0ca39a08239f412e454de40a871f792c1e0b5c7426116eab359cb11ebfe",
+      "etag": "\"aaba3430cfd1be487192bd50c7b97663\"",
+      "last_modified": "Sun, 29 Nov 2026 02:03:43 GMT",
+      "content_length": 29461,
+      "sha256": "4562134d4f0c00c869e0267e2802feea63626341c9435930e2b5618b06088474",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:07.513Z"
+      "analyzed_at": "2026-11-29T23:04:56.350Z"
     },
     {
       "static_reference": "mdb-2520",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2520/latest.zip",
-      "etag": "\"a1a8332012e4bfaf751362a2bd71a743\"",
-      "last_modified": "Sun, 22 Nov 2026 00:15:58 GMT",
-      "content_length": 141659,
-      "sha256": "03168d62cb3fed0c535fdccb7fa9eef447b60d249f5bf96d9731627d3bd96926",
+      "etag": "\"22a4c0f83657a942a52d7b55b86abec5\"",
+      "last_modified": "Sun, 29 Nov 2026 00:22:53 GMT",
+      "content_length": 141624,
+      "sha256": "cf99d89a4b5c7a4f28c512ed73d64902da1533e3f75a255524c57108307140cd",
       "publish_score": 100,
       "overall_score": 92.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:07.862Z"
+      "analyzed_at": "2026-11-29T23:04:56.577Z"
     },
     {
       "static_reference": "mdb-2524",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2524/latest.zip",
-      "etag": "\"298ea8a75adfeeb27def838a55a1af91\"",
-      "last_modified": "Sun, 22 Nov 2026 02:01:55 GMT",
-      "content_length": 174755,
-      "sha256": "cefada870a9fdafd02fc59f9fb92fde9c65763ec46d91f5595228a2312b5bfb5",
+      "etag": "\"40b51d0101f1cf32dd16b0053f42ad20\"",
+      "last_modified": "Sun, 29 Nov 2026 00:38:03 GMT",
+      "content_length": 174722,
+      "sha256": "2186aaf0ad48446973b2492e9ad702e1b7c7d5d3c5c1c3c9232b66fc561d63a4",
       "publish_score": 100,
       "overall_score": 92.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:08.208Z"
+      "analyzed_at": "2026-11-29T23:04:57.020Z"
     },
     {
       "static_reference": "mdb-2528",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2528/latest.zip",
-      "etag": "\"33d0934c7db84cce89ed97ed13443050\"",
-      "last_modified": "Sun, 22 Nov 2026 01:19:39 GMT",
-      "content_length": 273881,
-      "sha256": "6745aa0858ddb609da5c692484a2fe6f97705d5a850503cf11f761044a15db45",
+      "etag": "\"a36b0be2ff12166dcae8584315bea7ee\"",
+      "last_modified": "Sun, 29 Nov 2026 00:01:58 GMT",
+      "content_length": 273866,
+      "sha256": "4ee8fcfe499bc456b37bf34c6effdada1b1044494d5fb95ce16524a7bca17594",
       "publish_score": 100,
       "overall_score": 93.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:08.419Z"
+      "analyzed_at": "2026-11-29T23:04:57.284Z"
     },
     {
       "static_reference": "mdb-2529",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2529/latest.zip",
-      "etag": "\"b71b15bca1d3e03b6ab01a7fef9ec421\"",
-      "last_modified": "Sun, 22 Nov 2026 01:11:11 GMT",
-      "content_length": 127722,
-      "sha256": "e22c7cc47b5ade151da90a729e10213033a198439b0ab23d9b1b95f50462888e",
+      "etag": "\"316e5d2d225e4ecabd955915fc3da936\"",
+      "last_modified": "Sun, 29 Nov 2026 01:52:37 GMT",
+      "content_length": 127696,
+      "sha256": "e0518d20b595e5c06ab4f398e37101130c98d0cb84eaa053bd08acb29c1054f1",
       "publish_score": 100,
       "overall_score": 94.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:08.746Z"
+      "analyzed_at": "2026-11-29T23:04:57.698Z"
     },
     {
       "static_reference": "mdb-2532",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2532/latest.zip",
-      "etag": "\"758a4cbf577fb288bfe1bebeea39c868\"",
-      "last_modified": "Sun, 22 Nov 2026 01:44:58 GMT",
-      "content_length": 452482,
-      "sha256": "ac1df63b7f091d911b9d5f2d93e7c225c6b5ebba47d0f207cf71c351b62830ed",
+      "etag": "\"74f355cda850b94712bd01d066fb71cb\"",
+      "last_modified": "Sun, 29 Nov 2026 00:33:23 GMT",
+      "content_length": 452489,
+      "sha256": "843593db52c3c1066b894c326c8321807d911917ab613b2b83738b269db8a355",
       "publish_score": 100,
       "overall_score": 92.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:09.027Z"
+      "analyzed_at": "2026-11-29T23:04:58.287Z"
     },
     {
       "static_reference": "mdb-2536",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2536/latest.zip",
-      "etag": "\"6146618afcb79f8632f5cd64e954c7d0\"",
-      "last_modified": "Sun, 22 Nov 2026 01:02:17 GMT",
-      "content_length": 11426,
-      "sha256": "0105edcf826bcf94ac6227668042120cc57e29d358e490ef9a4797cdaecd8992",
+      "etag": "\"e83acc856f8badcede00a9a9637273ad\"",
+      "last_modified": "Sun, 29 Nov 2026 01:52:39 GMT",
+      "content_length": 11413,
+      "sha256": "0d5a98a2b539e79f39057451f5348ac60d96aa8e935b6c2d017abbece48dda5a",
       "publish_score": 100,
       "overall_score": 94.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:09.376Z"
+      "analyzed_at": "2026-11-29T23:04:58.645Z"
     },
     {
       "static_reference": "mdb-2543",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2543/latest.zip",
-      "etag": "\"4848d4f2e64ce6ffb1df88895e9e75f9\"",
-      "last_modified": "Sun, 22 Nov 2026 01:17:53 GMT",
-      "content_length": 225187,
-      "sha256": "29c72bbe3cb826909a355f34c279e3eb3dc0b780688f6b1d5476d9216f4775b2",
+      "etag": "\"7193244d34e320501dcbe108104cdc96\"",
+      "last_modified": "Sun, 29 Nov 2026 01:39:49 GMT",
+      "content_length": 225172,
+      "sha256": "b0f2bb2e58e5e3bb5ba904e246e552215f3439fcac3b06f1d22983e0f6f53f2f",
       "publish_score": 100,
       "overall_score": 93,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:09.859Z"
+      "analyzed_at": "2026-11-29T23:04:59.225Z"
     },
     {
       "static_reference": "mdb-2547",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2547/latest.zip",
-      "etag": "\"77cae9a26843621d6c0526d8769a9414\"",
-      "last_modified": "Sun, 22 Nov 2026 00:12:10 GMT",
-      "content_length": 104173,
-      "sha256": "2b27ed78ad2871136fe5eee75b42ccc78794bc286830b5c9fdb2cb9a2f441495",
+      "etag": "\"5f109f66bf1c1c2cb454136cfb4a956e\"",
+      "last_modified": "Sun, 29 Nov 2026 00:22:43 GMT",
+      "content_length": 104158,
+      "sha256": "de0a3d35f785c2eb854a4c743cd14338e1db5d13a643d27f0dc5b8b85d712eb7",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:10.140Z"
+      "analyzed_at": "2026-11-29T23:04:59.654Z"
     },
     {
       "static_reference": "mdb-2551",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2551/latest.zip",
-      "etag": "\"b252a255222545d5488e46225e52136f\"",
-      "last_modified": "Sun, 22 Nov 2026 01:02:51 GMT",
-      "content_length": 940592,
-      "sha256": "96f066dbe6866849390023298d1f8dc8d5f1d7b2c0f3eb6b4128b8ba054be575",
+      "etag": "\"6ddc9bbb24829afff6d8ad61a06eb25a\"",
+      "last_modified": "Sun, 29 Nov 2026 00:38:22 GMT",
+      "content_length": 940570,
+      "sha256": "139d9a625d97bf1d8df4d766a8fdcb63001eed6da6ae231f59c524521ac90270",
       "publish_score": 100,
       "overall_score": 92.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:10.583Z"
+      "analyzed_at": "2026-11-29T23:05:00.242Z"
     },
     {
       "static_reference": "mdb-2555",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2555/latest.zip",
-      "etag": "\"1c7772b2e27e2c125d5e8aba68936f05\"",
-      "last_modified": "Sun, 22 Nov 2026 00:18:26 GMT",
-      "content_length": 879679,
-      "sha256": "91ff7c6060ca027f0d230d019b2ea8216ef49cd0534ffb5786e7afa20a6c4657",
+      "etag": "\"c4c57b57d9a97f25fbb3489427c5bdad\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:23 GMT",
+      "content_length": 879656,
+      "sha256": "3e6f06b7928ddf153c4cb3b4be46c7a0503d297a1b341ee819447c9177fecb98",
       "publish_score": 100,
       "overall_score": 91.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:11.003Z"
+      "analyzed_at": "2026-11-29T23:05:01.003Z"
     },
     {
       "static_reference": "mdb-2563",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2563/latest.zip",
-      "etag": "\"28c11efedb8e175fd3f94ed183f313b6\"",
-      "last_modified": "Sun, 22 Nov 2026 01:05:21 GMT",
-      "content_length": 184478,
-      "sha256": "0de6b3151757238cdaa1273ec634719572f9ae687250043c5c8040fb92b53f0a",
+      "etag": "\"e72d1ce7d6676de7e10e01ff29bf6525\"",
+      "last_modified": "Sun, 29 Nov 2026 00:52:41 GMT",
+      "content_length": 145796,
+      "sha256": "b57ab0f6632fd3632e1188b1078c9716ce14b3ba2afdf7cf244b7ead71332926",
       "publish_score": 100,
       "overall_score": 93.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:11.318Z"
+      "analyzed_at": "2026-11-29T23:05:01.450Z"
     },
     {
       "static_reference": "mdb-2567",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2567/latest.zip",
-      "etag": "\"167e708cf9e972cfeaffa88024800b00\"",
-      "last_modified": "Sun, 22 Nov 2026 01:25:47 GMT",
-      "content_length": 202208,
-      "sha256": "fca19b9f4fdb78c30969e8396796126454e03c929bf71ba3f5e4798ccabec434",
+      "etag": "\"60267392d73e0d3a0a786f19edd3f1cf\"",
+      "last_modified": "Sun, 29 Nov 2026 01:40:23 GMT",
+      "content_length": 202183,
+      "sha256": "d1d658782c90e5e47d2c41b48d49e024d07ed671243bb430639773c5a76e9c1a",
       "publish_score": 100,
       "overall_score": 94.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:11.722Z"
+      "analyzed_at": "2026-11-29T23:05:01.921Z"
     },
     {
       "static_reference": "mdb-2571",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2571/latest.zip",
-      "etag": "\"a72a6d0ee7ef9b18a0d63818c44d0ec1\"",
-      "last_modified": "Sun, 22 Nov 2026 01:47:24 GMT",
-      "content_length": 14270811,
-      "sha256": "d63d583351cea4c3a5316e2435f67f2ccea1e4c34f32792d1436ef6a941397bf",
+      "etag": "\"efedca7ed5496c22bf100d361e100b5a\"",
+      "last_modified": "Sun, 29 Nov 2026 01:40:48 GMT",
+      "content_length": 14251141,
+      "sha256": "e501138d636c0bfe90c7ab1371d3119adc252d0845e3a83612324ec859172239",
       "publish_score": 100,
       "overall_score": 90.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:16.661Z"
+      "analyzed_at": "2026-11-29T23:05:09.506Z"
     },
     {
       "static_reference": "mdb-2575",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2575/latest.zip",
-      "etag": "\"1d5e6f52d902257d733ef28e7506e94e\"",
-      "last_modified": "Sun, 22 Nov 2026 00:39:48 GMT",
-      "content_length": 27510,
-      "sha256": "685176e1aeb0bf2ed90c96ad10a3f7d31098a8113e8eb1ba180ad4e64fe6d678",
+      "etag": "\"d3543321f5df27c30a799e9037b4f7a1\"",
+      "last_modified": "Sun, 29 Nov 2026 00:46:06 GMT",
+      "content_length": 27501,
+      "sha256": "889155f9c56a6d6c68c09217223674b684527d314a4215194bf029009157dc34",
       "publish_score": 100,
       "overall_score": 96.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:16.817Z"
+      "analyzed_at": "2026-11-29T23:05:09.660Z"
     },
     {
       "static_reference": "mdb-2579",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2579/latest.zip",
-      "etag": "\"4bb7035f4de8f20f66d44a86407f1580\"",
-      "last_modified": "Sun, 22 Nov 2026 00:40:19 GMT",
-      "content_length": 500209,
-      "sha256": "633be5fcb5e178a248184fa07d96e0e1d841a5762b0503f13545717c49cc5652",
+      "etag": "\"8b15d34136e2e12db1f465fe73103b8c\"",
+      "last_modified": "Sun, 29 Nov 2026 01:35:41 GMT",
+      "content_length": 500145,
+      "sha256": "1ff1814dc8ec4fad36b00ba7de98c1210a8d23391a3af82a94f64af082a12318",
       "publish_score": 100,
       "overall_score": 90.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:17.356Z"
+      "analyzed_at": "2026-11-29T23:05:10.059Z"
     },
     {
       "static_reference": "mdb-2583",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2583/latest.zip",
-      "etag": "\"320134e1b41c6358f9425db813b75fd7\"",
-      "last_modified": "Sun, 22 Nov 2026 01:24:55 GMT",
-      "content_length": 251854,
-      "sha256": "ff8e24f186d010c7fd8dada1ae97cc043706183f42b397f4e385a0651d9ade9d",
+      "etag": "\"d476b26bd00b1beea6c103f473da80e6\"",
+      "last_modified": "Sun, 29 Nov 2026 01:29:39 GMT",
+      "content_length": 169195,
+      "sha256": "3b288d6c5dd810113d5ecc8790b22a94f462a4000dc6e803e73fa9e48f86360e",
       "publish_score": 100,
-      "overall_score": 92.2,
+      "overall_score": 93.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:17.785Z"
+      "analyzed_at": "2026-11-29T23:05:10.290Z"
     },
     {
       "static_reference": "mdb-2587",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2587/latest.zip",
-      "etag": "\"9ab037fd06465ade39df83df8aeab3c7\"",
-      "last_modified": "Sun, 22 Nov 2026 01:58:00 GMT",
-      "content_length": 22211,
-      "sha256": "01d154128c55c0de84cf8ddc8b3ca37ea80ab66cdd29f6ed92d0a1376a3c81d0",
+      "etag": "\"2e92553583256f02cfedf7546239a629\"",
+      "last_modified": "Sun, 29 Nov 2026 01:26:26 GMT",
+      "content_length": 22187,
+      "sha256": "e6d91259d8618ce2aa5f1c4cc3b61b22880bc24cbff7f58f2ebc9e9ecab4bf42",
       "publish_score": 100,
       "overall_score": 94.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:17.998Z"
+      "analyzed_at": "2026-11-29T23:05:10.654Z"
     },
     {
       "static_reference": "mdb-2598|mdb-1270|mdb-1326",
@@ -2018,7 +2018,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:23:18.310Z"
+      "analyzed_at": "2026-11-29T23:05:10.921Z"
     },
     {
       "static_reference": "mdb-2598|mdb-1326|mdb-1270",
@@ -2030,7 +2030,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:23:18.543Z"
+      "analyzed_at": "2026-11-29T23:05:11.174Z"
     },
     {
       "static_reference": "mdb-2618",
@@ -2059,26 +2059,26 @@
     {
       "static_reference": "mdb-2642",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2642/latest.zip",
-      "etag": "\"3d317f09c4976d1867195104f706cfe9\"",
-      "last_modified": "Sun, 22 Nov 2026 01:38:05 GMT",
-      "content_length": 1722449,
-      "sha256": "ea14fb436637b366654864664831771dac8e2bfd1b7f1833cc730139cc7d00bb",
+      "etag": "\"289acff9b12bd255063935499c6513de\"",
+      "last_modified": "Sun, 29 Nov 2026 01:29:52 GMT",
+      "content_length": 1736480,
+      "sha256": "ac637ad8a726480724a3077d6b54a42b30096a90f9d1eac283e9e8b551cf4b88",
       "publish_score": 100,
       "overall_score": 94.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:19.753Z"
+      "analyzed_at": "2026-11-29T23:05:13.232Z"
     },
     {
       "static_reference": "mdb-2653",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2653/latest.zip",
-      "etag": "\"0ef1ee95936c89b59cb6771283f29c75\"",
-      "last_modified": "Sun, 22 Nov 2026 01:25:33 GMT",
-      "content_length": 15526147,
-      "sha256": "fb831931ba947667e7fd0f6c47564985fa0ad5621b51b2645fdad2f9ed7a21e1",
+      "etag": "\"c718d117faf4d3d48bc7c0c04bbc2fcb\"",
+      "last_modified": "Sun, 29 Nov 2026 01:31:19 GMT",
+      "content_length": 16002055,
+      "sha256": "2887588b6659a8d1f5518fa0d78f99603f62e769e19c88e89e2920f22b9d031c",
       "publish_score": 80.6,
       "overall_score": 72.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:30.539Z"
+      "analyzed_at": "2026-11-29T23:05:28.066Z"
     },
     {
       "static_reference": "mdb-266",
@@ -2107,26 +2107,26 @@
     {
       "static_reference": "mdb-2681",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2681/latest.zip",
-      "etag": "\"dc214b43f25ac03131390309ea805738\"",
-      "last_modified": "Sun, 22 Nov 2026 00:48:37 GMT",
-      "content_length": 3594277,
-      "sha256": "d609aca972d5175392ae5e02cb0ea5639804a1d8d41d941b317394ba016d0b40",
+      "etag": "\"c51ddcc1461657df55b1aad542a32bf0\"",
+      "last_modified": "Sun, 29 Nov 2026 01:49:20 GMT",
+      "content_length": 3594481,
+      "sha256": "34ddece17d21c01f056849a92a24512b1ed9889b5705f9e24079d4b8fe0ec24e",
       "publish_score": 100,
-      "overall_score": 85.3,
+      "overall_score": 77.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:32.607Z"
+      "analyzed_at": "2026-11-29T23:05:31.302Z"
     },
     {
       "static_reference": "mdb-2682",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2682/latest.zip",
-      "etag": "\"27e4e72389ddb4d4dc34ebc5b7fd6303\"",
-      "last_modified": "Wed, 18 Nov 2026 02:03:41 GMT",
-      "content_length": 4381934,
-      "sha256": "f16516cefaaa126f4c7a1b1336ac351b4e3f6d67e09705ac368c8d0cd3e1c90f",
+      "etag": "\"687b026c35951b5a5516d05ba273acad\"",
+      "last_modified": "Wed, 25 Nov 2026 00:46:48 GMT",
+      "content_length": 4383926,
+      "sha256": "8b4f410478753e078691acb9d23dbbbff716a5b53191c05ec510a3148a974317",
       "publish_score": 100,
       "overall_score": 89.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:34.761Z"
+      "analyzed_at": "2026-11-29T23:05:34.872Z"
     },
     {
       "static_reference": "mdb-2687",
@@ -2155,50 +2155,50 @@
     {
       "static_reference": "mdb-2706",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2706/latest.zip",
-      "etag": "\"149349de587479ccc072227078cb02cc\"",
-      "last_modified": "Sun, 22 Nov 2026 00:08:42 GMT",
+      "etag": "\"7832b3bb8a89e0e241e9e9ebd8e51718\"",
+      "last_modified": "Sun, 29 Nov 2026 00:46:36 GMT",
       "content_length": 166487,
-      "sha256": "c9b0ac04d75b3f2a126c659d9ac18e6c96f76abef5e4c24e9a25c05ada2ccf87",
+      "sha256": "63650b9b78b04400addfa5c2519d68b00dfc7a0e77bfde03d53566bbcec70b8f",
       "publish_score": 100,
       "overall_score": 93.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:35.592Z"
+      "analyzed_at": "2026-11-29T23:05:35.613Z"
     },
     {
       "static_reference": "mdb-2713",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2713/latest.zip",
-      "etag": "\"58a9a7b7696cf4d6bdf202a9359c4913\"",
-      "last_modified": "Sun, 22 Nov 2026 01:52:22 GMT",
-      "content_length": 3114288,
-      "sha256": "f1f2c1c58479604472fec5d81d017d9ea65dc66763b37fc5c8c1104ed84f76f3",
+      "etag": "\"4fa43e6bffdabeaf8a27f8201b856efa\"",
+      "last_modified": "Sun, 29 Nov 2026 00:22:42 GMT",
+      "content_length": 3236367,
+      "sha256": "8411cbe5039f823b70717ce6b9139e8c5df536bdbda12eb55db6cec0a8ea5202",
       "publish_score": 100,
-      "overall_score": 90.7,
+      "overall_score": 90,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:37.582Z"
+      "analyzed_at": "2026-11-29T23:05:38.588Z"
     },
     {
       "static_reference": "mdb-2739",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2739/latest.zip",
-      "etag": "\"22d14bc9abf9a5405bb2d4eb4f6412b6\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:35 GMT",
-      "content_length": 200893,
-      "sha256": "53b0b8fecfa474ec252db84af328f9601f3d76b8e8549aafc35b4afea96c9771",
+      "etag": "\"6c9256a4488468e49765fb581a552326\"",
+      "last_modified": "Sun, 29 Nov 2026 00:42:25 GMT",
+      "content_length": 200894,
+      "sha256": "7a5b3b8f89631b9400b59295d3129e25b3aebecb8b299d84076ce41f5c63c22f",
       "publish_score": 100,
       "overall_score": 85.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:38.012Z"
+      "analyzed_at": "2026-11-29T23:05:38.808Z"
     },
     {
       "static_reference": "mdb-2740",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2740/latest.zip",
-      "etag": "\"207b7c958d262850166a35486d6db4f2\"",
-      "last_modified": "Sun, 22 Nov 2026 00:17:15 GMT",
-      "content_length": 102689,
-      "sha256": "d32fb8241c69ca5cbc2cf45b793280649ac1b807abe9ce15dc4957175e105a06",
+      "etag": "\"a40f201ae50501398e2066a05812231c\"",
+      "last_modified": "Sun, 29 Nov 2026 01:22:54 GMT",
+      "content_length": 102690,
+      "sha256": "52a352546454c764d60d4bce783797f49074d28ef889419065c67456bf67b700",
       "publish_score": 100,
       "overall_score": 93.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:38.276Z"
+      "analyzed_at": "2026-11-29T23:05:38.991Z"
     },
     {
       "static_reference": "mdb-275",
@@ -2227,14 +2227,14 @@
     {
       "static_reference": "mdb-2848",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2848/latest.zip",
-      "etag": "\"326428697b9d4e1a6e456d7b8821a01f\"",
-      "last_modified": "Sun, 22 Nov 2026 00:32:06 GMT",
-      "content_length": 20053489,
-      "sha256": "9bdda7be108260c0bc992bf8cf25fdbecb09880d0f25acfa098a58dd61a16380",
+      "etag": "\"292687953f67a75f53779789be454164\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:10 GMT",
+      "content_length": 19574234,
+      "sha256": "918b25c7ab3f85d1f1ba16e09fd1197583bae1bce74041ee9ce5f1f4dc04e5cc",
       "publish_score": 100,
       "overall_score": 86,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:46.322Z"
+      "analyzed_at": "2026-11-29T23:05:48.773Z"
     },
     {
       "static_reference": "mdb-287",
@@ -2251,14 +2251,14 @@
     {
       "static_reference": "mdb-2894",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2894/latest.zip",
-      "etag": "\"cfada9f1c639e939a0868e4585dc30d5\"",
-      "last_modified": "Sun, 22 Nov 2026 00:54:19 GMT",
-      "content_length": 61048,
-      "sha256": "b338d8c793668a3c58629762897ad2f47807c04f6e6d7a1801e34dc2ee6d0e85",
+      "etag": "\"65096b1227a5d8eb2092b01cc5924737\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:54 GMT",
+      "content_length": 61052,
+      "sha256": "df7bcff7cf885aca0e73558e0d4ae37f2253edc4b39dee5ed1d57f77a12192c2",
       "publish_score": 100,
       "overall_score": 91.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:23:46.713Z"
+      "analyzed_at": "2026-11-29T23:05:49.085Z"
     },
     {
       "static_reference": "mdb-29",
@@ -2299,26 +2299,26 @@
     {
       "static_reference": "mdb-2929",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2929/latest.zip",
-      "etag": "\"9e9d2f0fcdbcf8ef5253bf0d14da3606\"",
-      "last_modified": "Sun, 22 Nov 2026 00:35:37 GMT",
-      "content_length": 46694332,
-      "sha256": "f30ba13be320808cb21a89491fdacc7a484d36430d3fae4a0c445b13c8f60fa0",
+      "etag": "\"5c622c0fc9315558ac68f2d7f1476926\"",
+      "last_modified": "Sun, 29 Nov 2026 01:31:49 GMT",
+      "content_length": 47492015,
+      "sha256": "bb0e2b2a66e25c0a3ec14a6ab7c5fbfabbd07f43fa37b51df27f8a2effa7a07c",
       "publish_score": 100,
       "overall_score": 86.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:00.187Z"
+      "analyzed_at": "2026-11-29T23:06:07.328Z"
     },
     {
       "static_reference": "mdb-2937",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-2937/latest.zip",
-      "etag": "\"80ad5fae00b3d01e639aed74fc5d4eb1\"",
-      "last_modified": "Wed, 21 Oct 2026 00:46:25 GMT",
-      "content_length": 998066,
-      "sha256": "772c6b3e13403a5c682a17e28526681f5aeca816c6500f46a58ed13d6d9eaacd",
+      "etag": "\"c551f57c229015007e304c9aa5a3dc79\"",
+      "last_modified": "Mon, 23 Nov 2026 00:50:35 GMT",
+      "content_length": 1004902,
+      "sha256": "6190d89f9e601601079d91734be93413e0c75b451f8767b0db7dbb499e30868b",
       "publish_score": 100,
-      "overall_score": 92.9,
+      "overall_score": 92.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-10-25T19:34:46.321Z"
+      "analyzed_at": "2026-11-29T23:06:07.904Z"
     },
     {
       "static_reference": "mdb-301",
@@ -2347,62 +2347,62 @@
     {
       "static_reference": "mdb-3038",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3038/latest.zip",
-      "etag": "\"385b23b3d0377d337a09cef5c37a9479\"",
-      "last_modified": "Wed, 16 Sep 2026 00:53:19 GMT",
-      "content_length": 336083,
-      "sha256": "b2c0e14d384a16614995351ac15b64acb55e96d799e14af409d199c3c9f9cb66",
+      "etag": "\"3622851cd0cbc7f7191dd2cff0c5568f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:08 GMT",
+      "content_length": 335990,
+      "sha256": "2392d5f0b38b4d29eb1f7ed80e7ad609024c7eb36f438dfb191705c317b57b11",
       "publish_score": 100,
       "overall_score": 95.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-09-20T19:23:32.573Z"
+      "analyzed_at": "2026-11-29T23:06:08.934Z"
     },
     {
       "static_reference": "mdb-3045",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3045/latest.zip",
-      "etag": "\"f257a597deb669629d27aae12ea28cd1\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:32 GMT",
-      "content_length": 682215,
-      "sha256": "0dc6e9e3665a3619f2c4b3fc8d2335984d22cf4a03c336034922e457617ef7b2",
+      "etag": "\"085b788533a994c777bf6f9e04c4608c\"",
+      "last_modified": "Sun, 29 Nov 2026 01:59:32 GMT",
+      "content_length": 815635,
+      "sha256": "8725e36dc96d96a6d1b395b23e13d2ed28d1014072e726c4396af8216496ecc3",
       "publish_score": 100,
-      "overall_score": 88.8,
+      "overall_score": 88.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:01.537Z"
+      "analyzed_at": "2026-11-29T23:06:10.121Z"
     },
     {
       "static_reference": "mdb-3052",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3052/latest.zip",
-      "etag": "\"c53d54849f79ae0ededb7d9e758620f5\"",
-      "last_modified": "Sun, 22 Nov 2026 00:08:46 GMT",
-      "content_length": 1798966,
-      "sha256": "b7db356aa322f2664f086c680bf4d9bedaef49f0b604d5d2b25ff1208da594b8",
+      "etag": "\"95ac8d3cffbc36ab35418bd1e677f671\"",
+      "last_modified": "Sun, 29 Nov 2026 01:37:24 GMT",
+      "content_length": 2465895,
+      "sha256": "a86eacbbb218bfb6aca762f9669dcac7a0e1cd0b5b8ddec5e4991125508a8877",
       "publish_score": 100,
       "overall_score": 93,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:02.454Z"
+      "analyzed_at": "2026-11-29T23:06:12.212Z"
     },
     {
       "static_reference": "mdb-307",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-307/latest.zip",
-      "etag": "\"38de391a4735e9b356f30ccf322982a6\"",
-      "last_modified": "Fri, 02 Oct 2026 01:37:27 GMT",
-      "content_length": 6766627,
-      "sha256": "8659499fee51453f15e7971ad1e743e77b1388cce8782e447f25ebf69672f195",
+      "etag": "\"ccd61ffe3671e28e93b09bd34a985143\"",
+      "last_modified": "Wed, 25 Nov 2026 00:03:52 GMT",
+      "content_length": 5322070,
+      "sha256": "188e46bb4401bf61ac3877fb6ce1d221831a376464e11e6805403c25227d8705",
       "publish_score": 100,
       "overall_score": 89.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-10-04T20:00:51.508Z"
+      "analyzed_at": "2026-11-29T23:06:15.679Z"
     },
     {
       "static_reference": "mdb-3098",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3098/latest.zip",
-      "etag": "\"8659210b4e6aa0b24269967bd84ae1a5\"",
-      "last_modified": "Sun, 22 Nov 2026 00:32:59 GMT",
-      "content_length": 27604,
-      "sha256": "f5c0ca4d8fb0839bcc13209f6a60dd1245198bd90a4920c66c3a6cd47693d7c0",
+      "etag": "\"d97877581f028ceff9462955ca870ee3\"",
+      "last_modified": "Sun, 29 Nov 2026 00:38:26 GMT",
+      "content_length": 27605,
+      "sha256": "8e125de5b535a86c4cd453fc443663e19e74fde230ee4bb764eefa7c5b6c3646",
       "publish_score": 100,
       "overall_score": 94.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:02.834Z"
+      "analyzed_at": "2026-11-29T23:06:15.833Z"
     },
     {
       "static_reference": "mdb-3149",
@@ -2426,55 +2426,55 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:24:03.242Z"
+      "analyzed_at": "2026-11-29T23:06:16.422Z"
     },
     {
       "static_reference": "mdb-3153",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3153/latest.zip",
-      "etag": "\"52cf24af15d26c4a9ad21a2360bbea9e\"",
-      "last_modified": "Tue, 17 Nov 2026 01:11:00 GMT",
-      "content_length": 1285824,
-      "sha256": "349756bcb20d16d5aa1a82b9e7f298294df44315bc34bf5672e3613b8c8dac53",
+      "etag": "\"4c04cb3719f88c18868a492c36dbccf0\"",
+      "last_modified": "Wed, 25 Nov 2026 01:31:12 GMT",
+      "content_length": 1331268,
+      "sha256": "8ad4ee5178328b3472b32219af5e11e174847934b2432c42d21c268e4270dc32",
       "publish_score": 100,
-      "overall_score": 90.5,
+      "overall_score": 90.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:04.181Z"
+      "analyzed_at": "2026-11-29T23:06:18.036Z"
     },
     {
       "static_reference": "mdb-3156",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3156/latest.zip",
-      "etag": "\"782d4f8d6344ad38bd11d6a2fb53047f\"",
-      "last_modified": "Sun, 08 Nov 2026 01:38:32 GMT",
+      "etag": "\"d35fb68ea3fcb868b9d350f3b6e55b78\"",
+      "last_modified": "Thu, 26 Nov 2026 00:10:53 GMT",
       "content_length": 3940136,
-      "sha256": "a3f869f46ebd663e7680533f310bdaef6c2d6ab9968652de1390be18beeda3f4",
+      "sha256": "302c7819add4b6ddaade29d84a8af3fbb22adf70febba0f0a6023810b054f0d7",
       "publish_score": 100,
       "overall_score": 93.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:06:11.290Z"
+      "analyzed_at": "2026-11-29T23:06:20.395Z"
     },
     {
       "static_reference": "mdb-3180",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3180/latest.zip",
-      "etag": "\"dd02521b1576134b438240d98de25661\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:19 GMT",
-      "content_length": 4699231,
-      "sha256": "7c86c350ad063c7a2fc66b5f57a5b0c6ecbdc03bc2d8fe880fd069e63de2167d",
+      "etag": "\"2da4ac333b1c5e0aacad608ba4359ef4\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:31 GMT",
+      "content_length": 4699713,
+      "sha256": "290776b8138db88956244776a362372bcf619a7dc762c2ce37f6208011fbf0dd",
       "publish_score": 100,
-      "overall_score": 89.9,
+      "overall_score": 89.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:06.269Z"
+      "analyzed_at": "2026-11-29T23:06:22.919Z"
     },
     {
       "static_reference": "mdb-3192",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3192/latest.zip",
-      "etag": "\"0c1100fcf1f9e7f581ba58c2dd9e9af2\"",
-      "last_modified": "Fri, 20 Nov 2026 01:18:14 GMT",
-      "content_length": 59150,
-      "sha256": "c28c5c98b9fd5ed9b1ea639182aa73e3ae7ec85a9ebc52c9e2caeb3cf81ba7f8",
+      "etag": "\"d42208ad461beb9d80408e41d98dcb04\"",
+      "last_modified": "Sun, 29 Nov 2026 01:21:48 GMT",
+      "content_length": 26082,
+      "sha256": "4927f53604982168290791cf403ed25daae934b8a616c08917beecb7ad27dd3f",
       "publish_score": 100,
-      "overall_score": 94,
+      "overall_score": 95.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:06.488Z"
+      "analyzed_at": "2026-11-29T23:06:23.316Z"
     },
     {
       "static_reference": "mdb-3193",
@@ -2503,14 +2503,14 @@
     {
       "static_reference": "mdb-3219",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3219/latest.zip",
-      "etag": "\"ac0220072c958c3a6eac17e4095c4c99\"",
-      "last_modified": "Sun, 22 Nov 2026 00:10:59 GMT",
-      "content_length": 186669,
-      "sha256": "ecd33cebd57d6dbd7d3ecbf40541ae7f2ec60bffea855c2dff424d34542416bb",
+      "etag": "\"9d78ffcafb1026f24eed204ce4407365\"",
+      "last_modified": "Sun, 29 Nov 2026 00:45:58 GMT",
+      "content_length": 186628,
+      "sha256": "b237487eff1e65b0480f20faca828d0a34d5e97c3406a6fbc9843bca75b81e06",
       "publish_score": 100,
       "overall_score": 93.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:07.094Z"
+      "analyzed_at": "2026-11-29T23:06:24.072Z"
     },
     {
       "static_reference": "mdb-330",
@@ -2539,14 +2539,14 @@
     {
       "static_reference": "mdb-3386",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3386/latest.zip",
-      "etag": "\"1b5c633ab5a10679ab0b6a1bf089bbb1\"",
-      "last_modified": "Thu, 19 Nov 2026 00:14:10 GMT",
-      "content_length": 32594571,
-      "sha256": "80658e882d216c266b71a3b6edb50fc88e7b67da83b8323212e4eb7f0e30462f",
+      "etag": "\"136e2cfc6851a487e3dc3cba57ca8b78\"",
+      "last_modified": "Sun, 29 Nov 2026 00:41:04 GMT",
+      "content_length": 30604507,
+      "sha256": "ac5286739c3f2eccea79f73aa47301a2bc9b9ed9fa26d005c03724276763e153",
       "publish_score": 100,
-      "overall_score": 88.7,
+      "overall_score": 88.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:22.812Z"
+      "analyzed_at": "2026-11-29T23:06:44.383Z"
     },
     {
       "static_reference": "mdb-3412",
@@ -2563,14 +2563,14 @@
     {
       "static_reference": "mdb-3460",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3460/latest.zip",
-      "etag": "\"593a90d54eb078d089f466acad8a60cb\"",
-      "last_modified": "Wed, 04 Nov 2026 00:14:37 GMT",
-      "content_length": 194373,
-      "sha256": "9aefc7058f73251cadcbccc5a8e20eb79d9beeecab56f79d7dc00b91e2eece86",
+      "etag": "\"5a1700b0ed6587372ffe520f53c6961f\"",
+      "last_modified": "Tue, 24 Nov 2026 01:17:13 GMT",
+      "content_length": 301940,
+      "sha256": "b90cb5b1ebc207304736f789cdfd3e4cc43e4c0fb27fb6ee45429909ad35992f",
       "publish_score": 100,
-      "overall_score": 94.1,
+      "overall_score": 92.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:08:19.371Z"
+      "analyzed_at": "2026-11-29T23:06:44.807Z"
     },
     {
       "static_reference": "mdb-3470",
@@ -2587,26 +2587,26 @@
     {
       "static_reference": "mdb-3482",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3482/latest.zip",
-      "etag": "\"a5cf71fd80111eaf6271b7b6d950ca37\"",
-      "last_modified": "Sun, 22 Nov 2026 00:12:37 GMT",
+      "etag": "\"94880ffbc1e70d804833b83239d75eaf\"",
+      "last_modified": "Sun, 29 Nov 2026 00:47:53 GMT",
       "content_length": 25785,
-      "sha256": "2cd9023fe83a51b08267a66cfc7f4679923f7b1ecf0518aa689601dbf00d1372",
+      "sha256": "0c01b94bfb4f9a0f7e7831b532ca26b9fa1edd735378a8aa16384e8d042941e1",
       "publish_score": 100,
       "overall_score": 95.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:23.765Z"
+      "analyzed_at": "2026-11-29T23:06:45.459Z"
     },
     {
       "static_reference": "mdb-3490",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3490/latest.zip",
-      "etag": "\"0f3786600fcf94da8abc4ddfb6452f6b\"",
-      "last_modified": "Sun, 22 Nov 2026 00:16:29 GMT",
-      "content_length": 965229,
-      "sha256": "4a99303a0f2cf63b7b63907713f71282038b459d176f2b95b1ceda0226e01aa2",
+      "etag": "\"5d0bfc7123a469f031f194477c96d3f2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:48:40 GMT",
+      "content_length": 989816,
+      "sha256": "ad63db14f2fae576946645f276c1451139db688a6b71f67d804dc69d0c7cfd4c",
       "publish_score": 100,
       "overall_score": 82.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:24.478Z"
+      "analyzed_at": "2026-11-29T23:06:46.217Z"
     },
     {
       "static_reference": "mdb-3508",
@@ -2623,14 +2623,14 @@
     {
       "static_reference": "mdb-3512",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3512/latest.zip",
-      "etag": "\"613e7f49c95184bf5727f306bfa92aca\"",
-      "last_modified": "Sun, 22 Nov 2026 00:16:04 GMT",
-      "content_length": 712289,
-      "sha256": "599d5b551c8c9d67c82bd29100a9eb8fc0ac065fec1de05c4eee2bc4c777183f",
+      "etag": "\"4d4428e4b16999be011cb85bf08da23b\"",
+      "last_modified": "Sun, 29 Nov 2026 00:50:50 GMT",
+      "content_length": 712279,
+      "sha256": "74b4e6c8d521b522ece0d54373fc5ae7f8be83bc6d89c6890c02dea89caf5d48",
       "publish_score": 92.6,
       "overall_score": 90.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:25.659Z"
+      "analyzed_at": "2026-11-29T23:06:47.162Z"
     },
     {
       "static_reference": "mdb-3534",
@@ -2647,206 +2647,230 @@
     {
       "static_reference": "mdb-3548",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3548/latest.zip",
-      "etag": "\"577b92400211124929460792d1e714ad\"",
-      "last_modified": "Sun, 22 Nov 2026 00:27:58 GMT",
-      "content_length": 2061897,
-      "sha256": "6b48879d88e69d3c474f11f19e3eddb46df9dfc1d35a8449bc525b6a7fadd732",
+      "etag": "\"353c43e95a07d7ed99688e7f78c335ac\"",
+      "last_modified": "Sun, 29 Nov 2026 00:46:07 GMT",
+      "content_length": 2061970,
+      "sha256": "8c9cb577c93ba0dbc0aacabb08fd830dc7a2a834c41f0568812b9cac092eedb9",
       "publish_score": 100,
       "overall_score": 89.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:27.204Z"
+      "analyzed_at": "2026-11-29T23:06:49.528Z"
     },
     {
       "static_reference": "mdb-3551",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3551/latest.zip",
-      "etag": "\"563d8b6b322081bfb7d0b09818b1c7d5\"",
-      "last_modified": "Sun, 22 Nov 2026 01:33:26 GMT",
-      "content_length": 5418940,
-      "sha256": "108b2f15681865c39448d16ef77e961b3695c96e048b43fde96ec19855a20d5d",
+      "etag": "\"8e936e3c0a6f27989456309095e789c6\"",
+      "last_modified": "Sun, 29 Nov 2026 01:46:58 GMT",
+      "content_length": 5497090,
+      "sha256": "1bf5a1ab226ee4f9d9b34968314621c7e82eed3eb16ec76a08622758fdef81e9",
       "publish_score": 100,
-      "overall_score": 88.4,
+      "overall_score": 88.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:24:29.341Z"
+      "analyzed_at": "2026-11-29T23:06:52.743Z"
     },
     {
       "static_reference": "mdb-3554",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3554/latest.zip",
-      "etag": "\"a6f40b935754911047d7e9a5601a4c87\"",
-      "last_modified": "Fri, 13 Nov 2026 01:21:11 GMT",
-      "content_length": 7623402,
-      "sha256": "3b53a4ed70914f69875087aba83899aa52ffa7ae49e7b24798021b903a15f952",
+      "etag": "\"8632816973189240a97c9e145a57998f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:09:49 GMT",
+      "content_length": 7682190,
+      "sha256": "2767b6758fe5aa3ce472537eaf3fac3533a4c38465058441c5825d6cb158301e",
       "publish_score": 100,
       "overall_score": 88.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:36:24.555Z"
+      "analyzed_at": "2026-11-29T23:06:55.968Z"
     },
     {
       "static_reference": "mdb-3557",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3557/latest.zip",
-      "etag": "\"e9bf073e7acd71a115690124efe4921a\"",
-      "last_modified": "Fri, 13 Nov 2026 00:48:10 GMT",
-      "content_length": 5930182,
-      "sha256": "709cebd628b494d9bfb668f8b9a39b300e4fea132c5d79c3973deec9a365b640",
+      "etag": "\"b284a8579d75c6a91d3555f049e98b3f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:06:56 GMT",
+      "content_length": 5969023,
+      "sha256": "438921c18253897f7172c0d9fd280a634392eff4bbfebfebafb9f77cd20eb28c",
       "publish_score": 100,
       "overall_score": 91.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:36:26.131Z"
+      "analyzed_at": "2026-11-29T23:06:58.480Z"
     },
     {
       "static_reference": "mdb-3560",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3560/latest.zip",
-      "etag": "\"17e1fec25ffcd1551e06254ba7e4747f\"",
-      "last_modified": "Fri, 13 Nov 2026 01:41:42 GMT",
-      "content_length": 3276545,
-      "sha256": "2be144cf1e06488fc3df61c81517f2930060737d433e6ebf93eba9c57ff247c6",
+      "etag": "\"7cab2c1ed664bb20583d65db265c9349\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:48 GMT",
+      "content_length": 3299176,
+      "sha256": "2608e572b2a2e7d56347664da846733693998ba0de90610b35d90b7b7b6384a6",
       "publish_score": 100,
       "overall_score": 92.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:36:27.060Z"
+      "analyzed_at": "2026-11-29T23:06:59.879Z"
     },
     {
       "static_reference": "mdb-3563",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3563/latest.zip",
-      "etag": "\"a19f7eae87c18262353175fb12c9447f\"",
-      "last_modified": "Sun, 22 Nov 2026 01:13:47 GMT",
-      "content_length": 187113669,
-      "sha256": "b39065f4490b4ba009219ae7fc57941d36d964bf9abc870109f36125f57fb87e",
+      "etag": "\"21f1d77c9d6c1ddfef4442ffa7a19701\"",
+      "last_modified": "Sun, 29 Nov 2026 00:50:50 GMT",
+      "content_length": 184542523,
+      "sha256": "9597ed2e1e606252e7ac0c5a264b9fcd2b2eaf7a1353e35f07a657f055cf5cff",
       "publish_score": 92.6,
-      "overall_score": 76.9,
+      "overall_score": 76.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:25:35.289Z"
+      "analyzed_at": "2026-11-29T23:08:05.941Z"
     },
     {
       "static_reference": "mdb-3566",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3566/latest.zip",
-      "etag": "\"8579a1b9abfd394f662cd67b4a9b8285\"",
-      "last_modified": "Sun, 22 Nov 2026 02:10:19 GMT",
-      "content_length": 30293888,
-      "sha256": "c2e55578b7fda613024413df137a6a6243c2751676d2b8a7c536673e8cf890bd",
+      "etag": "\"ec5355e37c051c0585e58576a609b3e2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:51:49 GMT",
+      "content_length": 29963373,
+      "sha256": "052d94b59612082edf8219ed648b68cb69f330faf84c165140850940ac833992",
       "publish_score": 100,
       "overall_score": 86.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:25:44.917Z"
+      "analyzed_at": "2026-11-29T23:08:18.936Z"
     },
     {
       "static_reference": "mdb-3569",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3569/latest.zip",
-      "etag": "\"a77783331900361672724c98e7e67934\"",
-      "last_modified": "Sun, 22 Nov 2026 00:25:00 GMT",
-      "content_length": 25548247,
-      "sha256": "c0944087af35d98112bef6e60ee63280759267c32228c5039ad31bd7941f68fd",
+      "etag": "\"1908523e1794bd7af81cb9222ecb95d9\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:58 GMT",
+      "content_length": 25548690,
+      "sha256": "e2563d762639bb8f79a6bd679d09c0f450598156af290e9fd3b5452c69a795cb",
       "publish_score": 100,
       "overall_score": 84.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:25:50.603Z"
+      "analyzed_at": "2026-11-29T23:08:26.534Z"
     },
     {
       "static_reference": "mdb-3571",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3571/latest.zip",
-      "etag": "\"1fdb3d9d58520baa9db109466eab53be\"",
-      "last_modified": "Sun, 22 Nov 2026 01:57:19 GMT",
-      "content_length": 13756582,
-      "sha256": "546d4627172fa2062a88805ca8b7171bbdbcbfe72016337b3d450ba04bbddb98",
-      "publish_score": 100,
-      "overall_score": 91.4,
+      "etag": "\"9176d911d6d0a839fd82cb815511dae1\"",
+      "last_modified": "Sun, 29 Nov 2026 01:48:36 GMT",
+      "content_length": 22879980,
+      "sha256": "a0d61eae133cc8cf6654d6a2f87efed41e9b8fcd379f4a984506629dcb8adc63",
+      "publish_score": 89.3,
+      "overall_score": 83,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:25:52.751Z"
+      "analyzed_at": "2026-11-29T23:08:31.217Z"
     },
     {
       "static_reference": "mdb-3573",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3573/latest.zip",
-      "etag": "\"9105e1c31d4f454e5b524231226746ba\"",
-      "last_modified": "Sun, 22 Nov 2026 01:05:16 GMT",
-      "content_length": 57930508,
-      "sha256": "829a2bdcdfa7f24d86167c02da47251d39c9bea7fa6bc0f5c438e7af418ea5d6",
+      "etag": "\"d1bcaf49cd0793bd501892e20bd0d6c6\"",
+      "last_modified": "Sun, 29 Nov 2026 01:23:09 GMT",
+      "content_length": 58443740,
+      "sha256": "dd2f19112728b54f2c7e90a059ef2f059f8d0440c0c32fc1d597d0b73bdeae72",
       "publish_score": 86.2,
-      "overall_score": 73.1,
+      "overall_score": 73.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:06.141Z"
+      "analyzed_at": "2026-11-29T23:08:49.565Z"
     },
     {
       "static_reference": "mdb-3576",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3576/latest.zip",
-      "etag": "\"291c605ad1bd16ec8b4cc4c54e2609f9\"",
-      "last_modified": "Sun, 22 Nov 2026 00:51:14 GMT",
-      "content_length": 6402658,
-      "sha256": "f52d5707b86317b5a9fe802ad215bf56073bf2d418a88396a7c171ae2d0ce3cf",
-      "publish_score": 92.6,
-      "overall_score": 82,
+      "etag": "\"66229cb1a6cf3ac0b4e63864d585d0c2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:37:34 GMT",
+      "content_length": 6606864,
+      "sha256": "9c712c9dbdc815a55e7da4491abcf498dfeafcc63e99f75ed173ec4919a95c35",
+      "publish_score": 100,
+      "overall_score": 85.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:09.199Z"
+      "analyzed_at": "2026-11-29T23:08:53.817Z"
     },
     {
       "static_reference": "mdb-3579",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3579/latest.zip",
-      "etag": "\"1a7f3ac1df4ec6046b87f119f040d092\"",
-      "last_modified": "Sun, 22 Nov 2026 00:10:59 GMT",
-      "content_length": 3352734,
-      "sha256": "1d74a3b0eb4c49fcc81034bbb8ed2995ee96ca6b0bedf5f8d2036cc7169ef197",
+      "etag": "\"d25e4d97aaf2c3362667d1d935b4a40f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:21:16 GMT",
+      "content_length": 3506007,
+      "sha256": "c89d7ed0b693c2529c24fb735357c877ba08fc44e255e03cd37b489836ff152d",
       "publish_score": 100,
-      "overall_score": 91.6,
+      "overall_score": 91.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:10.417Z"
+      "analyzed_at": "2026-11-29T23:08:55.402Z"
     },
     {
       "static_reference": "mdb-3582",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3582/latest.zip",
-      "etag": "\"7302a1430831729923521c32d27b4e1d\"",
-      "last_modified": "Sun, 22 Nov 2026 01:27:57 GMT",
-      "content_length": 12448599,
-      "sha256": "b1d572180460eec9a74c69a9dd6e631f1c255ef8e91655f7994be8464aa80165",
+      "etag": "\"c89477c75bd8888aef76c8a61a400748\"",
+      "last_modified": "Sun, 29 Nov 2026 00:51:57 GMT",
+      "content_length": 12438786,
+      "sha256": "f73f9a7d592bdf1be23790e32cf309b07b74cbca9e9a204c2777cb1e7a51778c",
       "publish_score": 100,
       "overall_score": 86.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:13.921Z"
+      "analyzed_at": "2026-11-29T23:09:00.041Z"
     },
     {
       "static_reference": "mdb-3584",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3584/latest.zip",
-      "etag": "\"5e52beeacc2a960b56df6c5313dcd550\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:40 GMT",
-      "content_length": 7019877,
-      "sha256": "b01311d36e8539fca2ffe99997e9b1921571a303f5fda5b72c5536a796d0b19d",
+      "etag": "\"5fba0f1c60a523bf05294a594bf929fb\"",
+      "last_modified": "Sun, 29 Nov 2026 00:34:50 GMT",
+      "content_length": 7368846,
+      "sha256": "8b6eb7481d95a2e83ed806fbcf9a380a38668f5afc55d0ca387cfa06994264a0",
       "publish_score": 100,
       "overall_score": 83.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:16.454Z"
+      "analyzed_at": "2026-11-29T23:09:03.747Z"
     },
     {
       "static_reference": "mdb-3587",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3587/latest.zip",
-      "etag": "\"434b0f7130c4e61789541369effc19d3\"",
-      "last_modified": "Sun, 22 Nov 2026 00:21:16 GMT",
-      "content_length": 20522665,
-      "sha256": "bebcf33b5f565974a7978a7a97a746919a32781c343800b2f3dd032f50f0d5b9",
+      "etag": "\"dcb209dd611f408bd2ace9b12a85105c\"",
+      "last_modified": "Sun, 29 Nov 2026 01:26:33 GMT",
+      "content_length": 13299177,
+      "sha256": "beb8b4d0f2c18c6a3f19eb0babe69c87dbe93ec4b4994220a0622710b098946a",
       "publish_score": 100,
-      "overall_score": 85,
+      "overall_score": 88.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:24.356Z"
+      "analyzed_at": "2026-11-29T23:09:10.605Z"
     },
     {
       "static_reference": "mdb-3590",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3590/latest.zip",
-      "etag": "\"9fae1cf2d7f994b83bb6ec999a56de36\"",
-      "last_modified": "Sun, 22 Nov 2026 01:13:07 GMT",
-      "content_length": 20964003,
-      "sha256": "80484ae8791f6e5f2ba15e669e7f63f6e89799fe12a979a4899bef607e81faa5",
+      "etag": "\"cf23a23f8f4d438c71da5ccead33a8fb\"",
+      "last_modified": "Sun, 29 Nov 2026 01:33:14 GMT",
+      "content_length": 20964075,
+      "sha256": "0015f99b2766ca185e7791803621d209c66fd175895ff2b98b7fbb6495253d26",
       "publish_score": 100,
       "overall_score": 83.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:32.995Z"
+      "analyzed_at": "2026-11-29T23:09:22.407Z"
     },
     {
       "static_reference": "mdb-3655",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-3655/latest.zip",
-      "etag": "\"0e70dbf341c52ee1bb02cb77a4031eb4\"",
-      "last_modified": "Sun, 22 Nov 2026 01:59:28 GMT",
+      "etag": "\"863555e1a8883daac6309e3a0d592f9e\"",
+      "last_modified": "Sun, 29 Nov 2026 00:53:53 GMT",
       "content_length": 316142,
-      "sha256": "dd30a29b398bc75c72816c60e539f51497e3062428323a5dc5c8cd7714666701",
+      "sha256": "74e590cd093072424c78540d21e54f197a2aab98beef2f2499fea631dd79c690",
       "publish_score": 100,
       "overall_score": 96,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:33.217Z"
+      "analyzed_at": "2026-11-29T23:09:22.644Z"
+    },
+    {
+      "static_reference": "mdb-3659",
+      "schedule_url": "https://files.mobilitydatabase.org/mdb-3659/latest.zip",
+      "etag": "\"1fa1709fb19131415083ce16fe6bb84e\"",
+      "last_modified": "Mon, 23 Nov 2026 16:10:55 GMT",
+      "content_length": 31068,
+      "sha256": "4949d5ab416286202f7dbdfbcad4a6bcdb6b66b9be32f24d630968b9468cbff6",
+      "publish_score": 100,
+      "overall_score": 99.3,
+      "validation_status": "COMPLETE",
+      "analyzed_at": "2026-11-29T23:09:22.934Z"
+    },
+    {
+      "static_reference": "mdb-3671",
+      "schedule_url": "https://files.mobilitydatabase.org/mdb-3671/latest.zip",
+      "etag": "\"4b5d2cfc6477a6f9516e512716a4d48a\"",
+      "last_modified": "Tue, 24 Nov 2026 21:10:02 GMT",
+      "content_length": 35743,
+      "sha256": "e27b9018c46fcea487a1e375164eac5cbd73187c05a74fe292e1b416cbd6eb9c",
+      "publish_score": 100,
+      "overall_score": 94.9,
+      "validation_status": "COMPLETE",
+      "analyzed_at": "2026-11-29T23:09:23.096Z"
     },
     {
       "static_reference": "mdb-368",
@@ -2859,6 +2883,18 @@
       "overall_score": 88.9,
       "validation_status": "COMPLETE",
       "analyzed_at": "2026-09-08T07:51:48.044Z"
+    },
+    {
+      "static_reference": "mdb-3685",
+      "schedule_url": "https://files.mobilitydatabase.org/mdb-3685/latest.zip",
+      "etag": "\"7730a58adc3a9227ec2db768d40058ce\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:46 GMT",
+      "content_length": 179788811,
+      "sha256": "c205281c6dfd82df40ce82eeb6e45a4882729d40dfefab138ca844db1f357a00",
+      "publish_score": 100,
+      "overall_score": 78.9,
+      "validation_status": "COMPLETE",
+      "analyzed_at": "2026-11-29T23:11:22.266Z"
     },
     {
       "static_reference": "mdb-38",
@@ -2899,26 +2935,26 @@
     {
       "static_reference": "mdb-400",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-400/latest.zip",
-      "etag": "\"4abb42120b5e5fd7a1a97d3bb611bb5b\"",
-      "last_modified": "Fri, 06 Nov 2026 01:41:26 GMT",
-      "content_length": 2872301,
-      "sha256": "dcb9b75507db5508b8937c6a95297cc4020a3b519d9c1990cc6f482f1bf5309d",
+      "etag": "\"3f66d204e20eed7dca51999e95215d4c\"",
+      "last_modified": "Tue, 24 Nov 2026 01:54:34 GMT",
+      "content_length": 3195149,
+      "sha256": "a139c8cbb0ec5b7739fc771de975a4d7833a2e2ba1b038c2dcee9e3805528ce3",
       "publish_score": 100,
-      "overall_score": 88.4,
+      "overall_score": 88.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:10:56.108Z"
+      "analyzed_at": "2026-11-29T23:11:24.367Z"
     },
     {
       "static_reference": "mdb-406",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-406/latest.zip",
-      "etag": "\"93b8d9ff433e54be6ab53f13c6027752\"",
-      "last_modified": "Wed, 16 Sep 2026 01:50:21 GMT",
-      "content_length": 17908042,
-      "sha256": "921125499282b25d511bfbc3545fb8e859647d5bc3eb1d249ccb9f502fabfa53",
+      "etag": "\"36f027a087c36ecfa3ff898d4b4f2477\"",
+      "last_modified": "Tue, 24 Nov 2026 00:19:44 GMT",
+      "content_length": 13569512,
+      "sha256": "a973fff0a740af63b3980d575843964c8a9811efd224b3ecb4e4b3b4761a0ed5",
       "publish_score": 100,
-      "overall_score": 84.9,
+      "overall_score": 84.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-09-20T19:25:11.583Z"
+      "analyzed_at": "2026-11-29T23:11:32.268Z"
     },
     {
       "static_reference": "mdb-409",
@@ -2935,38 +2971,38 @@
     {
       "static_reference": "mdb-437",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-437/latest.zip",
-      "etag": "\"825466f10f37be4d5a938192f151809e\"",
-      "last_modified": "Fri, 20 Nov 2026 01:36:57 GMT",
-      "content_length": 19815915,
-      "sha256": "04cd2571fed0494c0c0dd2e30fa770140fd87ad7b6eb3c40265426c3c43d0772",
+      "etag": "\"a925e218c67dc7ed62bc8f94f2c942f7\"",
+      "last_modified": "Sat, 28 Nov 2026 00:14:55 GMT",
+      "content_length": 19260088,
+      "sha256": "10b653ec53ade63049ec8606451edc4a864c2216a8e3f76fc5c59d907909faf2",
       "publish_score": 100,
-      "overall_score": 76.7,
+      "overall_score": 76.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:43.145Z"
+      "analyzed_at": "2026-11-29T23:11:45.321Z"
     },
     {
       "static_reference": "mdb-468",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-468/latest.zip",
-      "etag": "\"ea9cee95163eb0d19f6b3af08912b44a\"",
-      "last_modified": "Sun, 22 Nov 2026 01:17:35 GMT",
-      "content_length": 263035,
-      "sha256": "7313b7f76d82a3003940b64d2802344313832c837ee34831f636aa7789e2b308",
+      "etag": "\"589cc43592d1bdf814e33b55fd46f85a\"",
+      "last_modified": "Thu, 26 Nov 2026 00:12:12 GMT",
+      "content_length": 262946,
+      "sha256": "0924df305551c292e52f70177e6de0c952d241838493908288c5e774a713029c",
       "publish_score": 100,
-      "overall_score": 91.3,
+      "overall_score": 91.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:43.394Z"
+      "analyzed_at": "2026-11-29T23:11:45.778Z"
     },
     {
       "static_reference": "mdb-482",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-482/latest.zip",
-      "etag": "\"d4dc415d7745e713abe3b3ee1ca6fdf2\"",
-      "last_modified": "Wed, 18 Nov 2026 01:54:49 GMT",
-      "content_length": 1311712,
-      "sha256": "568a1fc9b91d91b8097b13ace59d0821f349ba1629a7606ec60720bacb73819f",
+      "etag": "\"a3fd1bb6b946079e5b55c721b4319dc6\"",
+      "last_modified": "Fri, 27 Nov 2026 01:07:47 GMT",
+      "content_length": 1312616,
+      "sha256": "f4ca52d00963127277a907ec35784137dc3429ea1e3b2664e6bdb74fd8dd5ec8",
       "publish_score": 100,
-      "overall_score": 95.1,
-      "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:43.943Z"
+      "overall_score": 92,
+      "validation_status": "PARTIAL",
+      "analyzed_at": "2026-11-29T23:11:46.719Z"
     },
     {
       "static_reference": "mdb-483",
@@ -3019,14 +3055,14 @@
     {
       "static_reference": "mdb-507",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-507/latest.zip",
-      "etag": "\"816a5d63bbe4427a0999afdf72d22c99\"",
-      "last_modified": "Sat, 21 Nov 2026 01:33:57 GMT",
-      "content_length": 1712595,
-      "sha256": "5de90b2c01219a6a4b144c88c9133de891379a18a2dfbb30d0579185091de253",
+      "etag": "\"3ccea7730b057624f72fc5a1fdd0c9eb\"",
+      "last_modified": "Thu, 26 Nov 2026 00:26:57 GMT",
+      "content_length": 1692161,
+      "sha256": "f5be46bb1783234761c46502cad06b210ed2493c57f6c97088fa46ca68181e3a",
       "publish_score": 100,
-      "overall_score": 95.4,
+      "overall_score": 95.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:26:58.771Z"
+      "analyzed_at": "2026-11-29T23:11:48.976Z"
     },
     {
       "static_reference": "mdb-510",
@@ -3055,14 +3091,14 @@
     {
       "static_reference": "mdb-524",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-524/latest.zip",
-      "etag": "\"ea0fcf6260f2248ba826d60c05cac9ce\"",
-      "last_modified": "Sat, 21 Nov 2026 00:11:37 GMT",
-      "content_length": 3951319,
-      "sha256": "809ec7aed2c6a0726f14f02343925daad54e4a1147c4a4811f9a0d84df67d785",
+      "etag": "\"a1e0461a9e854026821605d6be858ee0\"",
+      "last_modified": "Fri, 27 Nov 2026 00:43:26 GMT",
+      "content_length": 3979272,
+      "sha256": "876cc3f32c3ae0a44e169e06f4fdf3eca4e95046524ac785c08e08ba22429323",
       "publish_score": 100,
       "overall_score": 92.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:01.786Z"
+      "analyzed_at": "2026-11-29T23:11:52.667Z"
     },
     {
       "static_reference": "mdb-535",
@@ -3139,38 +3175,38 @@
     {
       "static_reference": "mdb-651",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-651/latest.zip",
-      "etag": "\"f963b2511225d64487698ab9c2339d2d\"",
-      "last_modified": "Sat, 21 Nov 2026 00:04:07 GMT",
-      "content_length": 272255,
-      "sha256": "25c535e4944e1efac76640e45870dc45fa8089ae2168b547ca71ec14988531e6",
+      "etag": "\"57723f9028474158a5082bc4283ea1c3\"",
+      "last_modified": "Sun, 29 Nov 2026 01:44:08 GMT",
+      "content_length": 265517,
+      "sha256": "0fad7f25f0efe3e9b0d2c7d796f89845c9998e58ff6c90508b33140227cc2705",
       "publish_score": 100,
-      "overall_score": 93.4,
+      "overall_score": 93.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:03.852Z"
+      "analyzed_at": "2026-11-29T23:11:54.340Z"
     },
     {
       "static_reference": "mdb-652",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-652/latest.zip",
-      "etag": "\"f3fb97af66e5dc44ceea64ffbcfc6a83\"",
-      "last_modified": "Sat, 21 Nov 2026 00:33:37 GMT",
-      "content_length": 43856,
-      "sha256": "510a9b5f909e8125e74f9657569ab6109d03fe57762976f0653316fec8844c73",
+      "etag": "\"36a9a24232b92c48413200df4a8bf782\"",
+      "last_modified": "Sun, 29 Nov 2026 00:27:05 GMT",
+      "content_length": 44618,
+      "sha256": "e9019efbcc29059cd9b07a04aa0442d18dc7f5e0d0a235db755758974985625a",
       "publish_score": 100,
-      "overall_score": 97.3,
+      "overall_score": 97.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:04.088Z"
+      "analyzed_at": "2026-11-29T23:11:54.915Z"
     },
     {
       "static_reference": "mdb-660",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-660/latest.zip",
-      "etag": "\"eb0aaad3618bc54c27db924044d97368\"",
-      "last_modified": "Sat, 21 Nov 2026 00:26:40 GMT",
-      "content_length": 17244139,
-      "sha256": "3654fe8d64c05fca7dd66763b5783ac793dad38551369289f29085add82b24b9",
+      "etag": "\"f500de8bcdfe150ef43056f0596d58f8\"",
+      "last_modified": "Fri, 27 Nov 2026 00:13:24 GMT",
+      "content_length": 17249488,
+      "sha256": "a1883c14e6cbbb98fe4b0048dcfbda9832790956cb7a6d4cffe5021bd2b11e38",
       "publish_score": 100,
-      "overall_score": 84.4,
+      "overall_score": 84.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:10.113Z"
+      "analyzed_at": "2026-11-29T23:12:03.584Z"
     },
     {
       "static_reference": "mdb-668",
@@ -3187,38 +3223,38 @@
     {
       "static_reference": "mdb-673",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-673/latest.zip",
-      "etag": "\"f759cda52d23c59c648a96d803c7efc3\"",
-      "last_modified": "Sat, 21 Nov 2026 00:44:19 GMT",
-      "content_length": 17165,
-      "sha256": "729421ab03b9aa3bfbbb5fc1f4b6ba30396bc40098cea869db02f1b81a205240",
+      "etag": "\"9bf346c2e07324cda684cfee82fac9a0\"",
+      "last_modified": "Sun, 29 Nov 2026 00:22:51 GMT",
+      "content_length": 17241,
+      "sha256": "a01bcb1bc245364d51347cabfe62b5dcc4e39da7499860e922ef1a43a273be73",
       "publish_score": 100,
-      "overall_score": 96.2,
+      "overall_score": 95.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:10.533Z"
+      "analyzed_at": "2026-11-29T23:12:04.013Z"
     },
     {
       "static_reference": "mdb-674",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-674/latest.zip",
-      "etag": "\"bfa7a4122a671bb30cbe19e992e09c5d\"",
-      "last_modified": "Sat, 21 Nov 2026 00:17:04 GMT",
-      "content_length": 889587,
-      "sha256": "296303a83f8dec04656c6e61d81e743b2ab12d8d38f42202c11ad1e96dd73e64",
+      "etag": "\"588c97b6e700095dda6f6dc521346f6b\"",
+      "last_modified": "Sun, 29 Nov 2026 00:13:55 GMT",
+      "content_length": 679569,
+      "sha256": "76f698be90953145a549a984099d0596d5308153cb1cefada0702131dbd9268f",
       "publish_score": 100,
-      "overall_score": 93.2,
+      "overall_score": 94.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:11.294Z"
+      "analyzed_at": "2026-11-29T23:12:05.164Z"
     },
     {
       "static_reference": "mdb-675",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-675/latest.zip",
-      "etag": "\"890fca57d4998ed857a07c30ce275903\"",
-      "last_modified": "Sat, 21 Nov 2026 00:06:40 GMT",
-      "content_length": 17575,
-      "sha256": "d60e36eb34cbdce7df7788da33a4d002e53bf545af6894ee75cad2c6babd31d5",
+      "etag": "\"65762d693da60a6a3f182a5077b906ca\"",
+      "last_modified": "Sun, 29 Nov 2026 01:45:27 GMT",
+      "content_length": 17510,
+      "sha256": "e45045d226efcf007d2ff95987fd142708a0880b6af2462410b2637c8abf3d1d",
       "publish_score": 100,
-      "overall_score": 96.4,
+      "overall_score": 95.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:11.521Z"
+      "analyzed_at": "2026-11-29T23:12:05.478Z"
     },
     {
       "static_reference": "mdb-693",
@@ -3235,26 +3271,26 @@
     {
       "static_reference": "mdb-710",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-710/latest.zip",
-      "etag": "\"0f426b2af755a25044e74d94401466c6\"",
-      "last_modified": "Sun, 22 Nov 2026 00:13:02 GMT",
-      "content_length": 20883,
-      "sha256": "ca6815ca8a43b58ae5363b5c8d32508c39722be7652a73986651a6b496202945",
+      "etag": "\"1513e9c69a9d988f189a13a57dae7ca8\"",
+      "last_modified": "Sun, 29 Nov 2026 01:11:55 GMT",
+      "content_length": 20873,
+      "sha256": "b17d29620df4585a2c8e7bab82a3c344a4f82ce8f163240ea1d282a07828aaf7",
       "publish_score": 100,
       "overall_score": 95.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:11.958Z"
+      "analyzed_at": "2026-11-29T23:12:05.991Z"
     },
     {
       "static_reference": "mdb-726",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-726/latest.zip",
-      "etag": "\"e76c89eb5aa972e1bba16e7917d26c14\"",
-      "last_modified": "Fri, 20 Nov 2026 02:17:04 GMT",
-      "content_length": 6969204,
-      "sha256": "415be922ecff81fd45e80a077a977e5f740ff6680128757f038e8e0280cdbca1",
+      "etag": "\"74dd149033bd3000e3e99fea7bc724d6\"",
+      "last_modified": "Tue, 24 Nov 2026 00:48:55 GMT",
+      "content_length": 6974796,
+      "sha256": "5f7c292ddabfbebb034e126d582d5bc9e1636c38733333b067fb472aa9ca4d0b",
       "publish_score": 100,
-      "overall_score": 91.8,
+      "overall_score": 92,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:14.607Z"
+      "analyzed_at": "2026-11-29T23:12:09.964Z"
     },
     {
       "static_reference": "mdb-730",
@@ -3283,26 +3319,26 @@
     {
       "static_reference": "mdb-761",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-761/latest.zip",
-      "etag": "\"a7a9f595a17c37a1c87672d2185297f0\"",
-      "last_modified": "Sun, 22 Nov 2026 00:02:14 GMT",
-      "content_length": 88423,
-      "sha256": "38d7a813343569b0fedd02a600db99e3fe48eaf124af418de7753f7a331ed420",
+      "etag": "\"d2b2da3b6ab7e897083e2e35a7a68d98\"",
+      "last_modified": "Sun, 29 Nov 2026 01:32:11 GMT",
+      "content_length": 88410,
+      "sha256": "1f74f9a34ab98c98dd7c43ced8d5443c8aaca0c1b5dc3295d28ab0eb8c337d8a",
       "publish_score": 100,
       "overall_score": 93.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:22.302Z"
+      "analyzed_at": "2026-11-29T23:12:10.647Z"
     },
     {
       "static_reference": "mdb-767",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-767/latest.zip",
-      "etag": "\"8299660d567a8872a133fb53c1cc689a\"",
-      "last_modified": "Sun, 22 Nov 2026 00:11:07 GMT",
-      "content_length": 46917415,
-      "sha256": "fda11167018a7bb8a38a9f03f748080924b54b4d539ca76afd163c256fe702e3",
+      "etag": "\"d5f10c5c26ff6f0bdf402cd176247f55\"",
+      "last_modified": "Sun, 29 Nov 2026 00:50:38 GMT",
+      "content_length": 45661691,
+      "sha256": "66ad5fb43c039c900e8d8a7610f80ea72219e7b5a652f8a71c73694ebbd2d78e",
       "publish_score": 92.6,
-      "overall_score": 77.2,
+      "overall_score": 77.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:36.685Z"
+      "analyzed_at": "2026-11-29T23:12:30.340Z"
     },
     {
       "static_reference": "mdb-782|mdb-3234|mdb-3233",
@@ -3314,19 +3350,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:27:37.034Z"
+      "analyzed_at": "2026-11-29T23:12:30.586Z"
     },
     {
       "static_reference": "mdb-793",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-793/latest.zip",
-      "etag": "\"8db88dcfa6602c4f2d7fcc6b9feef4ec\"",
-      "last_modified": "Sun, 22 Nov 2026 00:32:29 GMT",
-      "content_length": 17577521,
-      "sha256": "a85b3f0dc3ccb4c55241b6ecce39eb991d3e4a7fb1d22f2c8a190eb824c640c9",
+      "etag": "\"349a55a836d3d0173df11a8936806911\"",
+      "last_modified": "Sun, 29 Nov 2026 00:53:05 GMT",
+      "content_length": 17596965,
+      "sha256": "a0e3844ea2ffe32ff8ed69b08d66ced6ca833428a77abfbf3bd399ee5d0fc774",
       "publish_score": 92.6,
-      "overall_score": 90.9,
+      "overall_score": 91.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:27:44.925Z"
+      "analyzed_at": "2026-11-29T23:12:41.192Z"
     },
     {
       "static_reference": "mdb-803",
@@ -3338,7 +3374,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:27:45.146Z"
+      "analyzed_at": "2026-11-29T23:12:41.442Z"
     },
     {
       "static_reference": "mdb-86",
@@ -3355,26 +3391,26 @@
     {
       "static_reference": "mdb-865",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-865/latest.zip",
-      "etag": "\"c82138203b346498b001883c412908ea\"",
-      "last_modified": "Sun, 22 Nov 2026 00:33:21 GMT",
-      "content_length": 91096014,
-      "sha256": "70f93697e54f883528b13d5fe15b192e7b753847cd1a453239f772049a2e69c5",
+      "etag": "\"50141db693d24c816bcc31fa1e5da1ff\"",
+      "last_modified": "Sun, 29 Nov 2026 00:23:23 GMT",
+      "content_length": 93362435,
+      "sha256": "d9cf767a145aa6f975b6edf442469839f9222d70944f513862c3b7fa5a736ee4",
       "publish_score": 78.1,
       "overall_score": 73.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:28:52.082Z"
+      "analyzed_at": "2026-11-29T23:14:17.868Z"
     },
     {
       "static_reference": "mdb-892",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-892/latest.zip",
-      "etag": "\"bfe5b39bda6d1b5b62d51264d3ad8cef\"",
-      "last_modified": "Sun, 22 Nov 2026 01:57:24 GMT",
-      "content_length": 8079492,
-      "sha256": "71b318247559f2aa9496522945582c95621134fbb5345c2bda6f86d33637cb34",
+      "etag": "\"f06ccb5cbe114e31654e343b35055a0f\"",
+      "last_modified": "Sun, 29 Nov 2026 01:06:50 GMT",
+      "content_length": 8135794,
+      "sha256": "373460346cfdd097d78393bd3cc863265b9e1f9d9cdf37216f24963f451c69e2",
       "publish_score": 100,
-      "overall_score": 77,
+      "overall_score": 76.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:28:56.174Z"
+      "analyzed_at": "2026-11-29T23:14:23.388Z"
     },
     {
       "static_reference": "mdb-90",
@@ -3403,62 +3439,62 @@
     {
       "static_reference": "mdb-98",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-98/latest.zip",
-      "etag": "\"9cbdf2c6606c4f8ef5a3aea5bafa4e60\"",
-      "last_modified": "Mon, 14 Sep 2026 01:50:26 GMT",
-      "content_length": 5324874,
-      "sha256": "ee2e56ab62bdcf75a27878168c66a544803f63b45d56e8a9f4dadd200f1d03b1",
+      "etag": "\"e016c0430a5dc0230e8908e8dac96624\"",
+      "last_modified": "Tue, 24 Nov 2026 00:50:01 GMT",
+      "content_length": 4335474,
+      "sha256": "a3d31227c97da06fd3904a1a84e21578855e8aa2427c1d0b2a7cf0a1e3a64e2f",
       "publish_score": 100,
-      "overall_score": 91.6,
+      "overall_score": 92.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-09-20T19:27:53.177Z"
+      "analyzed_at": "2026-11-29T23:14:27.303Z"
     },
     {
       "static_reference": "mdb-981",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-981/latest.zip",
-      "etag": "\"c94c6b537524dc01f0f62c59d5303695\"",
-      "last_modified": "Tue, 10 Nov 2026 01:26:54 GMT",
-      "content_length": 4098400,
-      "sha256": "bd2c49af2c46ab924e0f3bc8a749c11a15bb6f319872005d4d2d7d66a60fdfa3",
+      "etag": "\"9abae58b8beec35ae54288fcee6bc206\"",
+      "last_modified": "Sat, 28 Nov 2026 00:50:22 GMT",
+      "content_length": 5203532,
+      "sha256": "d2994bc158fb8936749223e1061538a4e66becd874ae91d37914c1d9c6c5158a",
       "publish_score": 100,
-      "overall_score": 91.5,
+      "overall_score": 91,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:39:46.612Z"
+      "analyzed_at": "2026-11-29T23:14:31.075Z"
     },
     {
       "static_reference": "mdb-982",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-982/latest.zip",
-      "etag": "\"3795f97c36f06bd64373f1eb355e3a30\"",
-      "last_modified": "Fri, 20 Nov 2026 01:05:04 GMT",
-      "content_length": 11409893,
-      "sha256": "78e44cb514e736935c0a7d9395fa1000d4adde3bfd3833489b981aa440b58b15",
+      "etag": "\"3ba7000706884c5673fbc597aebac786\"",
+      "last_modified": "Fri, 27 Nov 2026 00:39:00 GMT",
+      "content_length": 13599557,
+      "sha256": "dad8b71cd30a43bfb1e0312a3598005cbc98bfde9b88d988b969a365c0d57dbb",
       "publish_score": 100,
-      "overall_score": 87.8,
+      "overall_score": 87.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:03.285Z"
+      "analyzed_at": "2026-11-29T23:14:40.637Z"
     },
     {
       "static_reference": "mdb-994",
       "schedule_url": "https://files.mobilitydatabase.org/mdb-994/latest.zip",
-      "etag": "\"5ef15e29886d2704615df8c23eee3a82\"",
-      "last_modified": "Sun, 22 Nov 2026 01:17:00 GMT",
+      "etag": "\"df6bc9f3913e04a18b9098577772a504\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:50 GMT",
       "content_length": 77643,
-      "sha256": "f9f4b6d4c3a021b197bfa0a845436123f87b6d87bbe68323e3718b8c1dc0ade4",
+      "sha256": "31b04a13f1a4f78049bb71ebafb4ef0f867b10a554276cb819b15af14fe48247",
       "publish_score": 100,
       "overall_score": 95.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:03.465Z"
+      "analyzed_at": "2026-11-29T23:14:40.830Z"
     },
     {
       "static_reference": "ntd-50060",
       "schedule_url": "https://files.mobilitydatabase.org/ntd-50060/latest.zip",
-      "etag": "\"5e87a6316ee9928043c5596b17b27c3a\"",
-      "last_modified": "Wed, 18 Nov 2026 02:01:45 GMT",
-      "content_length": 2511201,
-      "sha256": "6b276b69463c1e63037c1f6da69722f41ff92c3d09742045adbf4591f57c4b7f",
+      "etag": "\"8d1c8125fd44dfba03053a2340f38c89\"",
+      "last_modified": "Wed, 25 Nov 2026 00:47:02 GMT",
+      "content_length": 2734196,
+      "sha256": "f97ed710efa53b6326da7c401bd7eaf3065f749015836226ce93bba28e1aac93",
       "publish_score": 100,
       "overall_score": 83,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:04.999Z"
+      "analyzed_at": "2026-11-29T23:14:42.421Z"
     },
     {
       "static_reference": "ntd-50145",
@@ -3763,62 +3799,62 @@
     {
       "static_reference": "tdg-10230",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-10230/latest.zip",
-      "etag": "\"05082190747c50b54d91806a855d0b22\"",
-      "last_modified": "Sun, 22 Nov 2026 00:18:45 GMT",
+      "etag": "\"218b1ed073faea9681bd111a7f485571\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:50 GMT",
       "content_length": 14291,
-      "sha256": "844e58d034d13e033670780a655f679ffd7d50c8b2ecffc9e7013d3bae9f3d6e",
+      "sha256": "f8f713b70a8f560d46251b9353ed7904dc7a78de680c8363941db31e831e4941",
       "publish_score": 100,
       "overall_score": 98.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:07.047Z"
+      "analyzed_at": "2026-11-29T23:14:44.087Z"
     },
     {
       "static_reference": "tdg-11681",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-11681/latest.zip",
-      "etag": "\"837f155970ab80cc68dec31da6a3b72f\"",
-      "last_modified": "Mon, 16 Nov 2026 02:09:34 GMT",
-      "content_length": 32077430,
-      "sha256": "6e07dd3c3a76e297cfae3cea20adbe716f9a79250f38a67945388d3504066f1c",
+      "etag": "\"4814dcd211ef92644076f488ce12be00\"",
+      "last_modified": "Tue, 24 Nov 2026 00:18:49 GMT",
+      "content_length": 33378713,
+      "sha256": "63d76c6a7f919066088380dc5141d2fa00b36b11161720ce61f087289ff5f74e",
       "publish_score": 100,
       "overall_score": 82.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:16.635Z"
+      "analyzed_at": "2026-11-29T23:14:57.745Z"
     },
     {
       "static_reference": "tdg-11725",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-11725/latest.zip",
-      "etag": "\"1005d5e8d45dcd821201a932e5770f5c\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:04 GMT",
+      "etag": "\"9e26058da680343dbef76619bda8dd03\"",
+      "last_modified": "Sun, 29 Nov 2026 00:42:20 GMT",
       "content_length": 102771,
-      "sha256": "4ba937a7889c55f6737b5acd43493d62e87ef75d4c9466c92d852d4c84caa95e",
+      "sha256": "633e2cd95e5f775286acac7e16b8e47b265653c763a890336856e77a8e1c1553",
       "publish_score": 100,
       "overall_score": 94.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:16.885Z"
+      "analyzed_at": "2026-11-29T23:14:58.281Z"
     },
     {
       "static_reference": "tdg-12601",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-12601/latest.zip",
-      "etag": "\"a004615608585cedc7c46a24270f2c9b\"",
-      "last_modified": "Sun, 22 Nov 2026 01:12:36 GMT",
+      "etag": "\"173f038964115884859a78d62eb0ec50\"",
+      "last_modified": "Sun, 29 Nov 2026 00:38:30 GMT",
       "content_length": 743107,
-      "sha256": "e735fdcf51172b013696e619ca2a6db24290b539c23e5b169579373fbda3e526",
+      "sha256": "fb8fb611f3004e762f0808ecb98c5142611254cee73665756a594731f29cc516",
       "publish_score": 100,
       "overall_score": 91.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:17.452Z"
+      "analyzed_at": "2026-11-29T23:14:58.949Z"
     },
     {
       "static_reference": "tdg-12608",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-12608/latest.zip",
-      "etag": "\"986e08595cc690a15ad59ab22446028a\"",
-      "last_modified": "Sun, 22 Nov 2026 01:51:20 GMT",
+      "etag": "\"d6095a3951db241234971f9b74fead6e\"",
+      "last_modified": "Sun, 29 Nov 2026 01:39:55 GMT",
       "content_length": 24053,
-      "sha256": "b6b665e149ad0eb80f747b7c950ca25096ccd4d8ae962b7e7518305b2d6474ff",
+      "sha256": "9e65aa2efa750e33e700faefaea0065c322991eb7de091671ee305dbac0728da",
       "publish_score": 100,
       "overall_score": 97.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:17.724Z"
+      "analyzed_at": "2026-11-29T23:14:59.257Z"
     },
     {
       "static_reference": "tdg-12616",
@@ -3847,14 +3883,14 @@
     {
       "static_reference": "tdg-34265",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-34265/latest.zip",
-      "etag": "\"d8053b4bd1f7c6ba6071b20894471b41\"",
-      "last_modified": "Sun, 22 Nov 2026 01:39:19 GMT",
+      "etag": "\"1374db94e34652193eccc20960e654ca\"",
+      "last_modified": "Sat, 28 Nov 2026 01:14:20 GMT",
       "content_length": 164195,
-      "sha256": "53a6a53b7a5ec151db8cd490da399155f00180b40e0026279c56d6ac1d156ea6",
+      "sha256": "cf4de9986d7cb22a8eeccc341eb4d7c59e62e951bde556bc82ee233e32b6c9d5",
       "publish_score": 100,
       "overall_score": 94.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:18.463Z"
+      "analyzed_at": "2026-11-29T23:14:59.852Z"
     },
     {
       "static_reference": "tdg-39595|tdg-39599|tdg-39593|tdg-39603|tdg-39602|tdg-80736|tdg-39597|tdg-39601|tdg-39591|tdg-39592|tdg-39596|tdg-39589|tdg-81969|tdg-39594|tdg-39598",
@@ -3866,7 +3902,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:18.680Z"
+      "analyzed_at": "2026-11-29T23:15:00.103Z"
     },
     {
       "static_reference": "tdg-39595|tdg-39599|tdg-39603|tdg-39602|tdg-80736|tdg-39597|tdg-39601|tdg-39591|tdg-39592|tdg-39596|tdg-39589|tdg-81969|tdg-39594|tdg-39598|tdg-39593",
@@ -3895,14 +3931,14 @@
     {
       "static_reference": "tdg-40287",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-40287/latest.zip",
-      "etag": "\"f9bfc719c29c19370cadf3a1b6f540ad\"",
-      "last_modified": "Fri, 20 Nov 2026 00:13:54 GMT",
-      "content_length": 28422195,
-      "sha256": "1e17a7944a7a22854e08970bb332684fd4db1a1b3e9df9f89e96525a178af41a",
+      "etag": "\"3971b3a8272130850ad72c651febeada\"",
+      "last_modified": "Fri, 27 Nov 2026 02:03:52 GMT",
+      "content_length": 28480177,
+      "sha256": "2737fb7824a2ec7b68d93dc4bda28d34bbb267488048b99f2321baa951fe9418",
       "publish_score": 100,
-      "overall_score": 85.7,
+      "overall_score": 86.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:23.499Z"
+      "analyzed_at": "2026-11-29T23:15:07.139Z"
     },
     {
       "static_reference": "tdg-43186",
@@ -3943,26 +3979,26 @@
     {
       "static_reference": "tdg-64163",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-64163/latest.zip",
-      "etag": "\"28a81d001478f7267dc68393ca09bd5d\"",
-      "last_modified": "Sun, 22 Nov 2026 00:42:23 GMT",
+      "etag": "\"49165935d9efab0af0d3357a8a64dad5\"",
+      "last_modified": "Sun, 29 Nov 2026 01:51:45 GMT",
       "content_length": 322070,
-      "sha256": "c07d9bb03c8f79d3ce1a590e8576a0ba973b3dcf3088fd7617e3ca8ceb363f6d",
+      "sha256": "ed5a3eea0023db45fad7472d6cdf50cb9bfa1bb124e41cdd370467d83f4ca02b",
       "publish_score": 100,
       "overall_score": 93.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:26.057Z"
+      "analyzed_at": "2026-11-29T23:15:08.385Z"
     },
     {
       "static_reference": "tdg-64973",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-64973/latest.zip",
-      "etag": "\"ea5780582ff37be10b0663229b8610f1\"",
-      "last_modified": "Sun, 22 Nov 2026 00:39:44 GMT",
-      "content_length": 5303816,
-      "sha256": "282e49a68e930bfa8f6772356ac930e126620b0187cb31439caf8f3c037075ea",
+      "etag": "\"acb8fbd675ff28e5b719d8b1377860c7\"",
+      "last_modified": "Sun, 29 Nov 2026 01:48:45 GMT",
+      "content_length": 4105286,
+      "sha256": "5779896f0531b061ee07c4f885b97069c863726a1b2e44ea0e2d542e4d28d353",
       "publish_score": 100,
-      "overall_score": 80.9,
+      "overall_score": 81,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:28.773Z"
+      "analyzed_at": "2026-11-29T23:15:11.489Z"
     },
     {
       "static_reference": "tdg-64973|tdg-84182",
@@ -3974,19 +4010,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:29.108Z"
+      "analyzed_at": "2026-11-29T23:15:11.751Z"
     },
     {
       "static_reference": "tdg-75062",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-75062/latest.zip",
-      "etag": "\"764eb5a04bdff1ad0ea4e1e05256ddb2\"",
-      "last_modified": "Tue, 03 Nov 2026 01:37:02 GMT",
-      "content_length": 328238,
-      "sha256": "070d6b1d6fbc879b53fd38b948719fa6bc4d304c9fe03a322245438459f4d434",
+      "etag": "\"53fb5a6948ca9f8061878587a4930b1f\"",
+      "last_modified": "Tue, 24 Nov 2026 00:44:58 GMT",
+      "content_length": 328222,
+      "sha256": "38ff7d3a01adb104eedad378418fae7c238a138e7ebd54ac04ba6db3f1b9c594",
       "publish_score": 100,
-      "overall_score": 89.8,
+      "overall_score": 89.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:14:15.851Z"
+      "analyzed_at": "2026-11-29T23:15:12.356Z"
     },
     {
       "static_reference": "tdg-78387",
@@ -4015,14 +4051,14 @@
     {
       "static_reference": "tdg-79014",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-79014/latest.zip",
-      "etag": "\"75c5270986e98760f628719ae9f849fe\"",
-      "last_modified": "Sun, 22 Nov 2026 01:36:11 GMT",
+      "etag": "\"d688a51f24197f82254787c2c6581d6e\"",
+      "last_modified": "Sun, 29 Nov 2026 02:01:00 GMT",
       "content_length": 492756,
-      "sha256": "57f968f97abe1e9cc3e46bdf0b95c6b4e32ed22aac7434e54c78bdc0045d871e",
+      "sha256": "6d0edd784a23ef47ce8599dc013dfb0e07444653cafe88c66ed79943857ef5c7",
       "publish_score": 86.2,
       "overall_score": 86.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:29.967Z"
+      "analyzed_at": "2026-11-29T23:15:13.537Z"
     },
     {
       "static_reference": "tdg-79151",
@@ -4075,14 +4111,14 @@
     {
       "static_reference": "tdg-79560",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-79560/latest.zip",
-      "etag": "\"34cbb1f1b6e6c13a5a4d1336cb26ab35\"",
-      "last_modified": "Fri, 20 Nov 2026 00:36:04 GMT",
-      "content_length": 4386293,
-      "sha256": "820d3a8683ca178a036a5ab0f6b4dfe4f9a4b5ebbc4394903c141d0bbf787347",
+      "etag": "\"0314544fdc6dd3c7bf11c15953154eff\"",
+      "last_modified": "Fri, 27 Nov 2026 02:05:10 GMT",
+      "content_length": 4421389,
+      "sha256": "79b0da771f91399e0120a6919a8885dc25aff8446e082c58d3b9d8d31543dc93",
       "publish_score": 100,
       "overall_score": 87.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:33.820Z"
+      "analyzed_at": "2026-11-29T23:15:18.149Z"
     },
     {
       "static_reference": "tdg-79576",
@@ -4106,7 +4142,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:34.326Z"
+      "analyzed_at": "2026-11-29T23:15:18.750Z"
     },
     {
       "static_reference": "tdg-79810",
@@ -4123,26 +4159,26 @@
     {
       "static_reference": "tdg-79831",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-79831/latest.zip",
-      "etag": "\"58d7fca1765f86739369d2f945c13f7a\"",
-      "last_modified": "Fri, 06 Nov 2026 00:00:22 GMT",
-      "content_length": 2683577,
-      "sha256": "62b2406919e0d25eb5611935177b2f124c0f37673dd3bf79fcb68df4057dcda2",
+      "etag": "\"944c1e6300cb6a8c3d686ca1420258ae\"",
+      "last_modified": "Wed, 25 Nov 2026 01:54:48 GMT",
+      "content_length": 2683235,
+      "sha256": "bad042b7fe04037b89e5dfa9486fa8824419cb4f2b7a9c854ad6e79addd4b05c",
       "publish_score": 100,
       "overall_score": 85.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:14:23.408Z"
+      "analyzed_at": "2026-11-29T23:15:21.150Z"
     },
     {
       "static_reference": "tdg-79847",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-79847/latest.zip",
-      "etag": "\"413a15b0ca64ca765a2787b3cff39520\"",
-      "last_modified": "Tue, 27 Oct 2026 00:45:48 GMT",
-      "content_length": 2459063,
-      "sha256": "b0c3b94348e73195e3f42a96d8f13effd5f530177bf8407218df07f5734a38b9",
+      "etag": "\"78f0d91b93535d49c86cfe807aced594\"",
+      "last_modified": "Tue, 24 Nov 2026 01:55:51 GMT",
+      "content_length": 2368284,
+      "sha256": "b432a120e40c4382c78377d68fe44feb828bcb7a3bca2c8858931c79d0900957",
       "publish_score": 92.6,
-      "overall_score": 80.7,
+      "overall_score": 81.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-01T21:14:37.358Z"
+      "analyzed_at": "2026-11-29T23:15:23.083Z"
     },
     {
       "static_reference": "tdg-79859",
@@ -4166,7 +4202,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:34.930Z"
+      "analyzed_at": "2026-11-29T23:15:23.331Z"
     },
     {
       "static_reference": "tdg-79898",
@@ -4183,26 +4219,26 @@
     {
       "static_reference": "tdg-79992",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-79992/latest.zip",
-      "etag": "\"bee852cce564daf6729390917f99ef42\"",
-      "last_modified": "Sun, 22 Nov 2026 00:40:23 GMT",
+      "etag": "\"4ed55d1ed171b36f92c06335df10df42\"",
+      "last_modified": "Sun, 29 Nov 2026 01:54:26 GMT",
       "content_length": 83850,
-      "sha256": "640381955bdc34120ee9c7012c63f9e6846ee2c402f1ffba68d30758c0dc3c9b",
+      "sha256": "3337a8b30b4f1c20e6ae214c2a55a939f814c8acae0e3dbda59d02fce79594c0",
       "publish_score": 100,
       "overall_score": 97.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:35.466Z"
+      "analyzed_at": "2026-11-29T23:15:23.916Z"
     },
     {
       "static_reference": "tdg-80036",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-80036/latest.zip",
-      "etag": "\"352ed7f57e74b59ac3ca2fe79d95b25f\"",
-      "last_modified": "Wed, 18 Nov 2026 01:15:47 GMT",
-      "content_length": 4421102,
-      "sha256": "092c2dc4ff3a0bc2aa0dce16e1e333ba2b62a0e70e815240df9af17cc73b215f",
+      "etag": "\"5e0551600220f8b1b6f6ddc99f3d8935\"",
+      "last_modified": "Sat, 28 Nov 2026 01:34:22 GMT",
+      "content_length": 4788404,
+      "sha256": "82157bff08f12ecf08697f4a62a6b47804d93c7e3dbdb928af8399cbe9d69d81",
       "publish_score": 100,
       "overall_score": 87.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:37.777Z"
+      "analyzed_at": "2026-11-29T23:15:27.435Z"
     },
     {
       "static_reference": "tdg-80245",
@@ -4219,14 +4255,14 @@
     {
       "static_reference": "tdg-80586",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-80586/latest.zip",
-      "etag": "\"63f5ebec0a9637d9961e85a05560cb8e\"",
-      "last_modified": "Fri, 30 Oct 2026 01:13:05 GMT",
-      "content_length": 394989,
-      "sha256": "022ddb5a4825cdefd8cd864bfb229d7b02f7e5a93ab47311ea47c4da18d0e30f",
+      "etag": "\"8017d1a13e9b733e77931330429034d8\"",
+      "last_modified": "Wed, 25 Nov 2026 01:28:50 GMT",
+      "content_length": 395032,
+      "sha256": "4874013032b9124d020c44fd930a340192b196170e4018635f066e1c8776fa53",
       "publish_score": 100,
-      "overall_score": 93,
+      "overall_score": 92.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-01T21:14:41.518Z"
+      "analyzed_at": "2026-11-29T23:15:28.097Z"
     },
     {
       "static_reference": "tdg-80587",
@@ -4267,38 +4303,38 @@
     {
       "static_reference": "tdg-80694",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-80694/latest.zip",
-      "etag": "\"acbbf5f06f5c07bee5f5988ad2c570a7\"",
-      "last_modified": "Sat, 21 Nov 2026 02:07:18 GMT",
-      "content_length": 8882715,
-      "sha256": "eb3b78e05d46e78c34b70a107e0667b2f07b0d915e474939694080b419ff7e8b",
+      "etag": "\"cde0f240635af8c21b85c841f08a1adc\"",
+      "last_modified": "Fri, 27 Nov 2026 00:40:31 GMT",
+      "content_length": 8802376,
+      "sha256": "47bf9fd673aae17b3a3d36282c2462dc37049bc031dff4b7cb559123f673a62e",
       "publish_score": 100,
-      "overall_score": 78.5,
+      "overall_score": 78.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:45.569Z"
+      "analyzed_at": "2026-11-29T23:15:36.810Z"
     },
     {
       "static_reference": "tdg-80701",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-80701/latest.zip",
-      "etag": "\"3ad144c0b08c32d83d029c10bae2005d\"",
-      "last_modified": "Tue, 03 Nov 2026 01:43:52 GMT",
-      "content_length": 4676388,
-      "sha256": "ccdb8b78784451f24d9ddb64e4ef6fd36110390530db1b2208a32cc8feaaead1",
+      "etag": "\"0e0213a98b9b0e6e74682fa7a5ab2900\"",
+      "last_modified": "Wed, 25 Nov 2026 02:02:34 GMT",
+      "content_length": 4874708,
+      "sha256": "9c71b48e90536a603c6d3d5d10909ad8c5f2bd9d900c59176fc8f239255ec6b4",
       "publish_score": 100,
-      "overall_score": 84.4,
+      "overall_score": 84.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:14:39.873Z"
+      "analyzed_at": "2026-11-29T23:15:39.489Z"
     },
     {
       "static_reference": "tdg-80934",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-80934/latest.zip",
-      "etag": "\"0dd84847db64863a079041d461d26a67\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:06 GMT",
+      "etag": "\"27a53adbd8bc9a9d851858ecb526c301\"",
+      "last_modified": "Sun, 29 Nov 2026 00:54:27 GMT",
       "content_length": 1145505,
-      "sha256": "72aedc05267d1feb0c6dca1fbcecd69bf7a37ea60bc5c2bf57de5287dce1b835",
+      "sha256": "ea7b196396b8e20208268df4209fc00172c3a6c7cd7e4eda9127b28939e24da3",
       "publish_score": 100,
       "overall_score": 92.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:46.463Z"
+      "analyzed_at": "2026-11-29T23:15:40.221Z"
     },
     {
       "static_reference": "tdg-80973|tdg-83746",
@@ -4310,7 +4346,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:46.718Z"
+      "analyzed_at": "2026-11-29T23:15:40.485Z"
     },
     {
       "static_reference": "tdg-81023",
@@ -4327,14 +4363,14 @@
     {
       "static_reference": "tdg-81026",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81026/latest.zip",
-      "etag": "\"85e8dacfe7f84df6f63f5743e7196e1c\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:20 GMT",
-      "content_length": 24297613,
-      "sha256": "1a1eef884062e73c72fd11799c848f23bd07f16a32eb8fa45d41e0929d65ea40",
+      "etag": "\"d8ef89bbed4a1a73b73f305421bb4855\"",
+      "last_modified": "Sun, 29 Nov 2026 00:18:11 GMT",
+      "content_length": 24284310,
+      "sha256": "ca04568ecc32201915655c9f84eb91ee0423a1332d5c94405685745de4eab4d7",
       "publish_score": 100,
       "overall_score": 81.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:51.658Z"
+      "analyzed_at": "2026-11-29T23:15:47.843Z"
     },
     {
       "static_reference": "tdg-81034",
@@ -4382,19 +4418,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:52.898Z"
+      "analyzed_at": "2026-11-29T23:15:48.521Z"
     },
     {
       "static_reference": "tdg-81058",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81058/latest.zip",
-      "etag": "\"30fa6285b6745b58466803a61826f9dd\"",
-      "last_modified": "Sat, 21 Nov 2026 01:56:59 GMT",
-      "content_length": 52046,
-      "sha256": "b65772a9b290fa43baf74715205ac7ef417398488cbfd5d9f0c0dd28db2b1e3d",
+      "etag": "\"36d4741e16e0aae4dca6e0b059df8bad\"",
+      "last_modified": "Mon, 23 Nov 2026 01:02:12 GMT",
+      "content_length": 52040,
+      "sha256": "90034ceba329ce8db27d435a57ec6950e801f5e5fcd56a046540765a9d3ea060",
       "publish_score": 100,
-      "overall_score": 97.2,
+      "overall_score": 96.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:53.187Z"
+      "analyzed_at": "2026-11-29T23:15:48.763Z"
     },
     {
       "static_reference": "tdg-81066",
@@ -4418,7 +4454,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:54.109Z"
+      "analyzed_at": "2026-11-29T23:15:49.144Z"
     },
     {
       "static_reference": "tdg-81072|tdg-81645",
@@ -4430,7 +4466,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:54.318Z"
+      "analyzed_at": "2026-11-29T23:15:49.390Z"
     },
     {
       "static_reference": "tdg-81074",
@@ -4454,7 +4490,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:55.087Z"
+      "analyzed_at": "2026-11-29T23:15:49.759Z"
     },
     {
       "static_reference": "tdg-81146",
@@ -4507,14 +4543,14 @@
     {
       "static_reference": "tdg-81252",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81252/latest.zip",
-      "etag": "\"7529619ad392a8f3ee72299d5c76deb9\"",
-      "last_modified": "Sun, 22 Nov 2026 01:34:08 GMT",
+      "etag": "\"002aafa304a224696a539e690d1acdb0\"",
+      "last_modified": "Sun, 29 Nov 2026 01:38:52 GMT",
       "content_length": 23176,
-      "sha256": "e0cf498461230abf563d07f3e22fea143ec2cadb0899d005e38e5381bb445670",
+      "sha256": "b965fc47128d69025121773fe864cf2946828ec2c46603fc6c7cf7c84a423304",
       "publish_score": 100,
       "overall_score": 92,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:29:56.759Z"
+      "analyzed_at": "2026-11-29T23:15:51.037Z"
     },
     {
       "static_reference": "tdg-81255",
@@ -4550,7 +4586,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:57.426Z"
+      "analyzed_at": "2026-11-29T23:15:51.968Z"
     },
     {
       "static_reference": "tdg-81461|tdg-81464|tdg-81463|tdg-81462|tdg-83729|tdg-83728",
@@ -4562,7 +4598,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:57.699Z"
+      "analyzed_at": "2026-11-29T23:15:52.209Z"
     },
     {
       "static_reference": "tdg-81547",
@@ -4579,14 +4615,14 @@
     {
       "static_reference": "tdg-81575",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81575/latest.zip",
-      "etag": "\"a92ccaf4011871df43ebb0441cd605b1\"",
-      "last_modified": "Thu, 05 Nov 2026 00:57:31 GMT",
-      "content_length": 515737,
-      "sha256": "1d396074f810ff3d8fa1255a323122a0b64a84be67c2ea6e71b6ad989ff66ed9",
+      "etag": "\"ecf2cf2356c04c94fe0892c3967fc6d7\"",
+      "last_modified": "Wed, 25 Nov 2026 01:11:01 GMT",
+      "content_length": 515195,
+      "sha256": "8eec5aa4b40052c6debe38ff5b0c2e874c086ecd3bf2ebe8263460ece14a4f22",
       "publish_score": 100,
       "overall_score": 96,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:14:56.344Z"
+      "analyzed_at": "2026-11-29T23:15:52.910Z"
     },
     {
       "static_reference": "tdg-81643",
@@ -4610,7 +4646,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:58.412Z"
+      "analyzed_at": "2026-11-29T23:15:53.496Z"
     },
     {
       "static_reference": "tdg-81649|tdg-81519",
@@ -4622,19 +4658,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:29:58.628Z"
+      "analyzed_at": "2026-11-29T23:15:53.729Z"
     },
     {
       "static_reference": "tdg-81678",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81678/latest.zip",
-      "etag": "\"34ecb9ca1ebe3b34658eb6a6f7721722\"",
-      "last_modified": "Sun, 22 Nov 2026 00:00:55 GMT",
-      "content_length": 11183441,
-      "sha256": "1a3ad6a161bbf680188335c88ed94cd72835710fb3fb16b98c3c169ca62e7c23",
+      "etag": "\"8d13c91435dd40249953ccf6b31832e5\"",
+      "last_modified": "Sun, 29 Nov 2026 01:23:25 GMT",
+      "content_length": 13358291,
+      "sha256": "116ac5a69b941db21944ee484cdfc3583755dbd0498217c164a4574162ab76da",
       "publish_score": 100,
-      "overall_score": 88.8,
+      "overall_score": 88.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:03.417Z"
+      "analyzed_at": "2026-11-29T23:16:02.659Z"
     },
     {
       "static_reference": "tdg-81754|tdg-83773",
@@ -4646,7 +4682,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:30:03.628Z"
+      "analyzed_at": "2026-11-29T23:16:02.919Z"
     },
     {
       "static_reference": "tdg-81770",
@@ -4675,26 +4711,26 @@
     {
       "static_reference": "tdg-81995",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-81995/latest.zip",
-      "etag": "\"8e59288a58fc77b4b798570247e5602c\"",
-      "last_modified": "Sat, 21 Nov 2026 00:03:33 GMT",
-      "content_length": 9805250,
-      "sha256": "9fc3f7fa04d88d26471ab6af92ea8b37195f3311039284e8d13c452c90888c9e",
+      "etag": "\"699abbb8df8ea31cb5227e603bfddfa0\"",
+      "last_modified": "Sat, 28 Nov 2026 01:22:36 GMT",
+      "content_length": 9835286,
+      "sha256": "ba8f47b71e83dc16775f58f81f61704b55dae9e30a2e18c0cea937204ce895e2",
       "publish_score": 100,
       "overall_score": 84.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:08.881Z"
+      "analyzed_at": "2026-11-29T23:16:09.973Z"
     },
     {
       "static_reference": "tdg-8201",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-8201/latest.zip",
-      "etag": "\"74b57fcf7c2af769dd9dc6ae9970a132\"",
-      "last_modified": "Sun, 22 Nov 2026 01:29:14 GMT",
+      "etag": "\"fa6983828471e62562e8ed41874e8382\"",
+      "last_modified": "Sun, 29 Nov 2026 01:20:38 GMT",
       "content_length": 36796,
-      "sha256": "476a287f616208df82c9fe2c01465fd391f07812827e6d2c14dabfeef262a761",
+      "sha256": "473a2ba344e7901d4a62ac62a92b45fe4005111f065d9fa04088746f9cd79696",
       "publish_score": 100,
-      "overall_score": 96,
+      "overall_score": 95.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:09.202Z"
+      "analyzed_at": "2026-11-29T23:16:10.270Z"
     },
     {
       "static_reference": "tdg-82094",
@@ -4711,26 +4747,26 @@
     {
       "static_reference": "tdg-82136",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82136/latest.zip",
-      "etag": "\"5ad064e1d28ddc51bd19782dbb216405\"",
-      "last_modified": "Sun, 22 Nov 2026 00:36:36 GMT",
-      "content_length": 13261877,
-      "sha256": "a55435812d86ee5fff5b1247858dccd447492794e220e6bb0ad189aec87b7129",
+      "etag": "\"bfbb111a2f85a97d67859a823f892e50\"",
+      "last_modified": "Sun, 29 Nov 2026 00:04:59 GMT",
+      "content_length": 13301656,
+      "sha256": "d085e664833a5831bac42484b8d9d30a765805497e7279d871170de16f98090c",
       "publish_score": 100,
-      "overall_score": 82,
+      "overall_score": 82.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:13.584Z"
+      "analyzed_at": "2026-11-29T23:16:16.283Z"
     },
     {
       "static_reference": "tdg-82137",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82137/latest.zip",
-      "etag": "\"17e2672579aff6f8e861e7239f1c87f9\"",
-      "last_modified": "Sun, 22 Nov 2026 00:01:20 GMT",
-      "content_length": 7952548,
-      "sha256": "6347e47152ccefb0e3610b8892f3b8faefdd425bf403082df73e8fa6efca9c21",
+      "etag": "\"855d9cdeeb0efec6e728853fa40ad634\"",
+      "last_modified": "Sun, 29 Nov 2026 01:35:12 GMT",
+      "content_length": 7966239,
+      "sha256": "847ab63f9abf5311a3ab2debccfc26793e8a0832b4da74d3c66edd45fce31225",
       "publish_score": 100,
-      "overall_score": 80.3,
+      "overall_score": 80.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:16.286Z"
+      "analyzed_at": "2026-11-29T23:16:19.440Z"
     },
     {
       "static_reference": "tdg-82150",
@@ -4759,14 +4795,14 @@
     {
       "static_reference": "tdg-82199",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82199/latest.zip",
-      "etag": "\"9405390907d0cc2aff1df41129df8c90\"",
-      "last_modified": "Sun, 22 Nov 2026 01:38:16 GMT",
-      "content_length": 660772,
-      "sha256": "f7baa1d9eccfa8b1f8d759d94f17933482e64c5e05490cbd15710f6af9f99572",
+      "etag": "\"5e174180d0e93e5c5dc417e89ab9b683\"",
+      "last_modified": "Sun, 29 Nov 2026 01:46:26 GMT",
+      "content_length": 641114,
+      "sha256": "d5688cddcf5fda8c64de0be7d7deec233ab72dc9db0b7194011367c6fec8c9a9",
       "publish_score": 100,
-      "overall_score": 91.6,
+      "overall_score": 89.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:17.259Z"
+      "analyzed_at": "2026-11-29T23:16:21.284Z"
     },
     {
       "static_reference": "tdg-82272",
@@ -4783,14 +4819,14 @@
     {
       "static_reference": "tdg-82285",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82285/latest.zip",
-      "etag": "\"6274f0e6fb8b0d15380007fe2704f9a0\"",
-      "last_modified": "Sun, 22 Nov 2026 01:02:12 GMT",
-      "content_length": 7264789,
-      "sha256": "81ca5a5c995c0a5dc3ede306a8fd5456a4e26e79611469208bd638e2edcc2ec4",
+      "etag": "\"4103d54df24a8a8852061f888d0f06ed\"",
+      "last_modified": "Sun, 29 Nov 2026 01:46:52 GMT",
+      "content_length": 7526087,
+      "sha256": "d005a06bb92e311341bbf6fff514eb0c66ae59cde360a0c4511a6e137c46359c",
       "publish_score": 100,
-      "overall_score": 84.3,
+      "overall_score": 84.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:21.446Z"
+      "analyzed_at": "2026-11-29T23:16:25.744Z"
     },
     {
       "static_reference": "tdg-82294",
@@ -4819,26 +4855,26 @@
     {
       "static_reference": "tdg-82386",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82386/latest.zip",
-      "etag": "\"39cff8923b90dd18f1bc63d26ad2796e\"",
-      "last_modified": "Sat, 21 Nov 2026 00:17:22 GMT",
-      "content_length": 9210,
-      "sha256": "194085002a187808ef099250ed1ccc3e423eb44699b4c06dc836f3df7725508d",
+      "etag": "\"c8ad6a132f7c80da0965cca3fd88e1c3\"",
+      "last_modified": "Sun, 29 Nov 2026 00:48:08 GMT",
+      "content_length": 7849,
+      "sha256": "edca3db221b365b2eaef6a98befa4f6a6ff94df4735cf7c0c17f54b60b30bcf7",
       "publish_score": 100,
-      "overall_score": 90.7,
+      "overall_score": 90.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:21.957Z"
+      "analyzed_at": "2026-11-29T23:16:26.490Z"
     },
     {
       "static_reference": "tdg-82619",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82619/latest.zip",
-      "etag": "\"9fa9ac0cd25a5d531fe858861ffd2aa5\"",
-      "last_modified": "Sun, 22 Nov 2026 02:04:33 GMT",
+      "etag": "\"3560f469a2acc38611095cb726abfd99\"",
+      "last_modified": "Sun, 29 Nov 2026 00:08:29 GMT",
       "content_length": 36121,
-      "sha256": "748227591820ece11938eb835aebf5b41bebc967eee69669e00e86374540e246",
+      "sha256": "d0853694b565beb80af196a1a6daea46e81c8d29a4685210acec537842973e6c",
       "publish_score": 100,
       "overall_score": 95.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:22.230Z"
+      "analyzed_at": "2026-11-29T23:16:26.817Z"
     },
     {
       "static_reference": "tdg-82661",
@@ -4903,14 +4939,14 @@
     {
       "static_reference": "tdg-82832",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-82832/latest.zip",
-      "etag": "\"ecc3eab4c1bf5c5ab70420d6ba013d06\"",
-      "last_modified": "Sun, 22 Nov 2026 01:55:20 GMT",
-      "content_length": 293766,
-      "sha256": "20933bee6d190c33f0f66aabd8a53d0d3a0baeacb86e33a78330b1955a529152",
+      "etag": "\"1cbfea55d25a4cd80758e547683de9f5\"",
+      "last_modified": "Sun, 29 Nov 2026 00:26:58 GMT",
+      "content_length": 296860,
+      "sha256": "a144f81a1a7769b8864ca743e5d9d23389cfebae358f8e7564dfe3af74c174f2",
       "publish_score": 100,
-      "overall_score": 91.5,
+      "overall_score": 90.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:23.587Z"
+      "analyzed_at": "2026-11-29T23:16:28.655Z"
     },
     {
       "static_reference": "tdg-82874",
@@ -4939,14 +4975,14 @@
     {
       "static_reference": "tdg-83024",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83024/latest.zip",
-      "etag": "\"7d754af46d7b607acca1e71403c07179\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:35 GMT",
-      "content_length": 19224237,
-      "sha256": "684ab2186301fce9c27395e3149030d8a53ad0f88b08618f0958bc2a05fee549",
+      "etag": "\"c688f6355c202e5e7e6e1ebd57c9786b\"",
+      "last_modified": "Sun, 29 Nov 2026 01:53:57 GMT",
+      "content_length": 19575614,
+      "sha256": "ad599a076a0c5fe0a4b04dc6df899d33b0c476217a7796ed811fe1a4917d3711",
       "publish_score": 100,
-      "overall_score": 84.2,
+      "overall_score": 84.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:34.433Z"
+      "analyzed_at": "2026-11-29T23:16:41.613Z"
     },
     {
       "static_reference": "tdg-83042",
@@ -4975,14 +5011,14 @@
     {
       "static_reference": "tdg-83178",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83178/latest.zip",
-      "etag": "\"e406c77225a3374555c7d49766387623\"",
-      "last_modified": "Sun, 22 Nov 2026 00:23:19 GMT",
-      "content_length": 8289932,
-      "sha256": "fd40a47491c81b78af976d0a978044ba047f93b78683e2600f1c88537327dda1",
+      "etag": "\"99bc837e5f2d19b04ea56396c1d0cd99\"",
+      "last_modified": "Sun, 29 Nov 2026 00:52:31 GMT",
+      "content_length": 10999990,
+      "sha256": "74c031e090ad15d02d26bd6c527117ae798bdd6db7ee6533abfc9df217a9a8c3",
       "publish_score": 100,
-      "overall_score": 83.3,
+      "overall_score": 83,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:38.585Z"
+      "analyzed_at": "2026-11-29T23:16:48.976Z"
     },
     {
       "static_reference": "tdg-83189",
@@ -5011,26 +5047,26 @@
     {
       "static_reference": "tdg-83202",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83202/latest.zip",
-      "etag": "\"f85f66ede62f1eca0eaa0e44cd118611\"",
-      "last_modified": "Sun, 22 Nov 2026 00:35:45 GMT",
-      "content_length": 13083896,
-      "sha256": "16cb317385d831e37452bd4eed7633c82c48a04e341a15364d6613450f589ee7",
+      "etag": "\"70273dc60108eedb9c0e942bf5bb4a23\"",
+      "last_modified": "Sun, 29 Nov 2026 01:52:26 GMT",
+      "content_length": 13712095,
+      "sha256": "1643ba527c95b42ec4b008eaaa2ca092835f0b53efe569c01599e61cbbb79048",
       "publish_score": 59.5,
-      "overall_score": 68,
+      "overall_score": 67.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:42.251Z"
+      "analyzed_at": "2026-11-29T23:16:54.671Z"
     },
     {
       "static_reference": "tdg-83300",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83300/latest.zip",
-      "etag": "\"7fd2b29b7ce4c57b57448b8ae03f88f5\"",
-      "last_modified": "Wed, 30 Sep 2026 00:00:27 GMT",
-      "content_length": 136415,
-      "sha256": "8622e20cc386394bbe028eaf1b8e1815ef1d7291be0bdc06d17af3e04ed69f36",
+      "etag": "\"3c189aff204d1d4ebc59ab61ae6e9264\"",
+      "last_modified": "Thu, 26 Nov 2026 01:42:18 GMT",
+      "content_length": 127787,
+      "sha256": "c390847e8b2fae96cdfc37e5d46c82160c214f87583cf21f3af905c94da6a9d6",
       "publish_score": 100,
-      "overall_score": 94.1,
+      "overall_score": 94.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-10-04T20:05:15.280Z"
+      "analyzed_at": "2026-11-29T23:16:54.989Z"
     },
     {
       "static_reference": "tdg-83304|tdg-81705|tdg-83781",
@@ -5054,19 +5090,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:30:42.682Z"
+      "analyzed_at": "2026-11-29T23:16:55.254Z"
     },
     {
       "static_reference": "tdg-83368",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83368/latest.zip",
-      "etag": "\"fae88171c08f727a0c70259b2e7f00c3\"",
-      "last_modified": "Sat, 21 Nov 2026 01:58:24 GMT",
-      "content_length": 990734,
-      "sha256": "45cf481fb4a8e2a1ab161c39e8b46ecd0d9147e4e1b7c906df266c57d06b6b46",
+      "etag": "\"a25972873d7b78542bc719cea4a58924\"",
+      "last_modified": "Fri, 27 Nov 2026 00:40:04 GMT",
+      "content_length": 1076119,
+      "sha256": "6b016e03580d7335911c284ac85b7b5823fc70cf5f778285531daafabb4c1bd7",
       "publish_score": 100,
-      "overall_score": 87.3,
+      "overall_score": 88.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:43.476Z"
+      "analyzed_at": "2026-11-29T23:16:56.651Z"
     },
     {
       "static_reference": "tdg-83372",
@@ -5083,86 +5119,86 @@
     {
       "static_reference": "tdg-83389",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83389/latest.zip",
-      "etag": "\"22c8a45bdafdffcb07399ee344ba120b\"",
-      "last_modified": "Tue, 17 Nov 2026 01:14:48 GMT",
-      "content_length": 2560524,
-      "sha256": "0d2fb170b5bd899b3eef0120b741a1f89e7eae2f41312bfb6b29ae05c5a2faba",
+      "etag": "\"4e728496d2c8f09f15258db2cf175b50\"",
+      "last_modified": "Tue, 24 Nov 2026 01:12:00 GMT",
+      "content_length": 2560070,
+      "sha256": "77af940f041885755f0e9fcb7eb4687abae0c9392933d320ed6a82cfc511b9fe",
       "publish_score": 100,
       "overall_score": 88.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:45.293Z"
+      "analyzed_at": "2026-11-29T23:16:58.809Z"
     },
     {
       "static_reference": "tdg-83394",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83394/latest.zip",
-      "etag": "\"e32c106a8c608637518933cf918f3661\"",
-      "last_modified": "Sun, 22 Nov 2026 01:29:42 GMT",
+      "etag": "\"3800500d99708b55b675bcab933e4eff\"",
+      "last_modified": "Sun, 29 Nov 2026 00:39:21 GMT",
       "content_length": 274456,
-      "sha256": "1ac7824921c55e973e9bf344d06bf28c17a059098a81fdae16adca85c6fc24af",
+      "sha256": "c4084e3c2e17c7eb8ce57519a30275692d633c85a47c0107540da9eff77d02ec",
       "publish_score": 100,
       "overall_score": 89.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:45.846Z"
+      "analyzed_at": "2026-11-29T23:16:59.789Z"
     },
     {
       "static_reference": "tdg-83408",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83408/latest.zip",
-      "etag": "\"6cf05ffde0f4cb9e61e197db22583941\"",
-      "last_modified": "Wed, 11 Nov 2026 01:09:13 GMT",
-      "content_length": 2034636,
-      "sha256": "b1b88edbba07d1a4c81fcb55715e0af1cc9de5f885071c9fb448103455678282",
+      "etag": "\"f721a840e5e5160e606edb2e9f4c2d1b\"",
+      "last_modified": "Sat, 28 Nov 2026 00:16:21 GMT",
+      "content_length": 2055722,
+      "sha256": "111d22cf67000cf431e1161508cab5091021b3dad1a616d13595d04a67923baf",
       "publish_score": 100,
-      "overall_score": 88,
+      "overall_score": 89.7,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:41:15.213Z"
+      "analyzed_at": "2026-11-29T23:17:01.290Z"
     },
     {
       "static_reference": "tdg-83448",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83448/latest.zip",
-      "etag": "\"0b77d4cb54b6f20a0710fad3e96c93b9\"",
-      "last_modified": "Tue, 17 Nov 2026 01:06:47 GMT",
-      "content_length": 170728,
-      "sha256": "bf7c71c3f13aa6878b2099fb00478a381b7c1f2cb67fa3f1f120b7f58eb71890",
+      "etag": "\"ac77dba9f2ade4e2dd0e7ed59de2dd7d\"",
+      "last_modified": "Fri, 27 Nov 2026 02:03:07 GMT",
+      "content_length": 177543,
+      "sha256": "288c06076e311d3bfa869c2411cdd762696a6680126e99b85cd3f7ba030d5fcc",
       "publish_score": 92.6,
       "overall_score": 89.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:46.615Z"
+      "analyzed_at": "2026-11-29T23:17:01.767Z"
     },
     {
       "static_reference": "tdg-83467",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83467/latest.zip",
-      "etag": "\"87364b726cb0aee970b138a5d3c54050\"",
-      "last_modified": "Sun, 22 Nov 2026 02:06:52 GMT",
+      "etag": "\"801979be8f5bbfa84e3365caa5b93adf\"",
+      "last_modified": "Sun, 29 Nov 2026 01:55:15 GMT",
       "content_length": 93795,
-      "sha256": "222f6d34aac820c2491ea306d66e66cb9406d147852c6c90288a1ccf5ce6ead0",
+      "sha256": "010fb49a5f30e254f7ad5317fabd38777bd07f9234d20bf3ecf52c1452457ee7",
       "publish_score": 100,
       "overall_score": 94.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:46.902Z"
+      "analyzed_at": "2026-11-29T23:17:02.097Z"
     },
     {
       "static_reference": "tdg-83509",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83509/latest.zip",
-      "etag": "\"6335f5550626d6c9007da50200ba4e39\"",
-      "last_modified": "Sun, 22 Nov 2026 01:19:54 GMT",
+      "etag": "\"4e6c1b00d1ac7d37f2f9a3365386f6e6\"",
+      "last_modified": "Sun, 29 Nov 2026 00:54:21 GMT",
       "content_length": 47350,
-      "sha256": "71340e10732976d18b4021ebf9297b7e161db4581104f569bc9c0f9e9e979434",
+      "sha256": "eb785d003894fff266185602e97ae32676ca05ee752497913c5c32b23bc91eeb",
       "publish_score": 100,
       "overall_score": 96.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:47.138Z"
+      "analyzed_at": "2026-11-29T23:17:02.386Z"
     },
     {
       "static_reference": "tdg-83526",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83526/latest.zip",
-      "etag": "\"65182ebb7e09bf6b8a1f7cd9ea785c8b\"",
-      "last_modified": "Fri, 20 Nov 2026 00:22:44 GMT",
-      "content_length": 1365766,
-      "sha256": "6b03b524c1eb805526ff184bab592955f5f92d2eba2fb056efb214604c666c23",
+      "etag": "\"175702ecf28229d585ae33db2cd99ace\"",
+      "last_modified": "Fri, 27 Nov 2026 00:07:45 GMT",
+      "content_length": 1365730,
+      "sha256": "3f218992dba7b3ce8c060752cc76b5189623731e3b98dfa52976922f808d3058",
       "publish_score": 92.6,
-      "overall_score": 89.3,
+      "overall_score": 88.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:48.031Z"
+      "analyzed_at": "2026-11-29T23:17:03.705Z"
     },
     {
       "static_reference": "tdg-83529",
@@ -5179,14 +5215,14 @@
     {
       "static_reference": "tdg-83530",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83530/latest.zip",
-      "etag": "\"be7a73bc9cda2567b60dd3babafba283\"",
-      "last_modified": "Sun, 22 Nov 2026 01:40:25 GMT",
-      "content_length": 14703435,
-      "sha256": "0d2d30e4509922486ad759dc5e95634e7423e33395bf40807478098358f4c1ea",
+      "etag": "\"612b6fa25a203745d574e683e395f2df\"",
+      "last_modified": "Sun, 29 Nov 2026 00:53:47 GMT",
+      "content_length": 14758534,
+      "sha256": "ec204574a9479ab956d870f55bb5c85bc0c4be5de06141463138549dd3be9fe4",
       "publish_score": 100,
       "overall_score": 83.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:53.157Z"
+      "analyzed_at": "2026-11-29T23:17:10.740Z"
     },
     {
       "static_reference": "tdg-83627",
@@ -5215,14 +5251,14 @@
     {
       "static_reference": "tdg-83643",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83643/latest.zip",
-      "etag": "\"f434665453decb6f08e412d74b2b4ae1\"",
-      "last_modified": "Sun, 22 Nov 2026 01:57:31 GMT",
+      "etag": "\"34c34f5d400698ee6e05c545c2bb8e88\"",
+      "last_modified": "Sun, 29 Nov 2026 01:34:08 GMT",
       "content_length": 19124136,
-      "sha256": "4b4b37625e89212f6eaed3b43dada2ac5dad4260bc336a6f4f907487b2a4d1c0",
+      "sha256": "61a4395a11feb9b566b882948f3608199793fb58ccd90676583997265dac3340",
       "publish_score": 100,
       "overall_score": 83.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:30:58.072Z"
+      "analyzed_at": "2026-11-29T23:17:17.618Z"
     },
     {
       "static_reference": "tdg-83735|tdg-82900|tdg-83734",
@@ -5246,19 +5282,19 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:30:58.299Z"
+      "analyzed_at": "2026-11-29T23:17:18.073Z"
     },
     {
       "static_reference": "tdg-83751",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83751/latest.zip",
-      "etag": "\"6a0234fcbb5f0c8ce71bc40c08ad820f\"",
-      "last_modified": "Sun, 22 Nov 2026 01:24:35 GMT",
-      "content_length": 18990643,
-      "sha256": "b799c771cead7cc83968cbd5d732e6df441c2f4e8a5802e138385cc67dba2fd8",
+      "etag": "\"f1a88cfde964ca3144dd5c42fc2d0c86\"",
+      "last_modified": "Sun, 29 Nov 2026 01:36:50 GMT",
+      "content_length": 11795027,
+      "sha256": "2ab0903ce46a41de3d4290138b782d3c8005f66e0feabb5541ae07cdc1fb708c",
       "publish_score": 100,
       "overall_score": 89.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:10.510Z"
+      "analyzed_at": "2026-11-29T23:17:26.768Z"
     },
     {
       "static_reference": "tdg-83773|tdg-81754",
@@ -5270,7 +5306,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:31:10.727Z"
+      "analyzed_at": "2026-11-29T23:17:27.012Z"
     },
     {
       "static_reference": "tdg-83775|tdg-84161",
@@ -5282,7 +5318,7 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:31:10.944Z"
+      "analyzed_at": "2026-11-29T23:17:27.256Z"
     },
     {
       "static_reference": "tdg-83782",
@@ -5299,14 +5335,14 @@
     {
       "static_reference": "tdg-83783",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83783/latest.zip",
-      "etag": "\"2ff77e7b8f5125a4e9ece25e6da27654\"",
-      "last_modified": "Sun, 22 Nov 2026 00:51:55 GMT",
+      "etag": "\"47a915cb0f588ed05618f8bff28954f0\"",
+      "last_modified": "Sun, 29 Nov 2026 02:06:38 GMT",
       "content_length": 249318,
-      "sha256": "35249146eb0e25c9b1f090c550f07684c5a50166ba80e4622aead490e74badc3",
+      "sha256": "8b06137893735d2aa597d02dc7cc7c8887daefb5708ecdc3c17951813170cddd",
       "publish_score": 100,
       "overall_score": 92.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:11.603Z"
+      "analyzed_at": "2026-11-29T23:17:28.070Z"
     },
     {
       "static_reference": "tdg-83783|tdg-84160",
@@ -5335,14 +5371,14 @@
     {
       "static_reference": "tdg-83839",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83839/latest.zip",
-      "etag": "\"29355e93437f77f19d1f32068ffbc2d2\"",
-      "last_modified": "Sun, 22 Nov 2026 00:53:49 GMT",
+      "etag": "\"a5a3224a2196ad6889a74043666b2943\"",
+      "last_modified": "Sun, 29 Nov 2026 02:02:09 GMT",
       "content_length": 344560,
-      "sha256": "eb15b147acc95bf82606d282976fb90b984b5a689a3358d8e1c0b5084b7dc2db",
+      "sha256": "650f47aab5a241df0114c7f67914a7c1d2095ab7a20012df7e064ac98b004180",
       "publish_score": 100,
       "overall_score": 92.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:11.974Z"
+      "analyzed_at": "2026-11-29T23:17:28.532Z"
     },
     {
       "static_reference": "tdg-83852",
@@ -5359,14 +5395,14 @@
     {
       "static_reference": "tdg-83859",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83859/latest.zip",
-      "etag": "\"5c44a6c4caed90f018338c933c64a2f4\"",
-      "last_modified": "Sun, 22 Nov 2026 02:01:03 GMT",
+      "etag": "\"92a5436026edf31a35d0b4eeacfbf018\"",
+      "last_modified": "Sun, 29 Nov 2026 01:36:48 GMT",
       "content_length": 77296,
-      "sha256": "0d3eb687e738d1426a974ac9888d2b1b04fd32a2d3b7d3f4fa895c28fb4e43ea",
+      "sha256": "0e686791a6140246a67045d02c2e68721baf1bbe15f7891c5105a37c1bab7c53",
       "publish_score": 100,
       "overall_score": 95,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:12.425Z"
+      "analyzed_at": "2026-11-29T23:17:29.295Z"
     },
     {
       "static_reference": "tdg-83922|tdg-83921",
@@ -5378,67 +5414,67 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:31:12.656Z"
+      "analyzed_at": "2026-11-29T23:17:29.543Z"
     },
     {
       "static_reference": "tdg-83990",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-83990/latest.zip",
-      "etag": "\"2521d1253a954c9b21371d2d06a65515\"",
-      "last_modified": "Sun, 22 Nov 2026 01:16:56 GMT",
-      "content_length": 5483038,
-      "sha256": "2d27a8ceba19b3a165b78df57aa43c4169ed53509aca22238859a8107dd38ab3",
+      "etag": "\"7aae2bab8fae3dff6d32830ca16f3864\"",
+      "last_modified": "Sun, 29 Nov 2026 01:38:18 GMT",
+      "content_length": 5535689,
+      "sha256": "e0ec2bae1fe57f119d5039bd9d52a256ee96a0bdb142a316b3173f012d0ffa0f",
       "publish_score": 100,
-      "overall_score": 87.3,
+      "overall_score": 87.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:14.924Z"
+      "analyzed_at": "2026-11-29T23:17:32.770Z"
     },
     {
       "static_reference": "tdg-84037",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84037/latest.zip",
-      "etag": "\"a1c55b63d1365cc959160eab4bc650d5\"",
-      "last_modified": "Sun, 22 Nov 2026 00:55:37 GMT",
-      "content_length": 1640255,
-      "sha256": "26ca67005d37e09db32baea71f12f1937abc08bf895f5baaa6217ed4bf99aeeb",
+      "etag": "\"f9a54dd3352c3ce114415dc76afe48df\"",
+      "last_modified": "Sun, 29 Nov 2026 01:22:43 GMT",
+      "content_length": 1640223,
+      "sha256": "178779675cdc3cbce34c162d34210a27439f5bd8bb9bc6997c9c308a755438a7",
       "publish_score": 100,
       "overall_score": 92.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:15.883Z"
+      "analyzed_at": "2026-11-29T23:17:34.323Z"
     },
     {
       "static_reference": "tdg-84068",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84068/latest.zip",
-      "etag": "\"7c27a94559987eee40df2a10adb094e6\"",
-      "last_modified": "Sun, 22 Nov 2026 01:41:59 GMT",
+      "etag": "\"79eb8976deb06e97d8247284ad4e8286\"",
+      "last_modified": "Sun, 29 Nov 2026 00:51:24 GMT",
       "content_length": 393795,
-      "sha256": "7916e2f980956021f96f6fb20e9fd6616673e254f7fce78db685032b704e87e2",
+      "sha256": "875c6a331cd41b1945af7fb1881047db5b88a1309bdd892d634cab746fcbdd3a",
       "publish_score": 92.6,
       "overall_score": 93.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:16.201Z"
+      "analyzed_at": "2026-11-29T23:17:34.734Z"
     },
     {
       "static_reference": "tdg-84087",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84087/latest.zip",
-      "etag": "\"acb246ab23f3d2d2bbe79b47170bd751\"",
-      "last_modified": "Sun, 22 Nov 2026 01:42:36 GMT",
+      "etag": "\"6372eb907b06ad9b9c968beb4b2cf29d\"",
+      "last_modified": "Sun, 29 Nov 2026 01:50:25 GMT",
       "content_length": 62310,
-      "sha256": "8b5563db73fe3592509d57d48ab27575b03a00159e6deae6c90f40db26871107",
+      "sha256": "3a2f651b386738aeeebbea5020dc30b531ad4bf6ac4124bea7ff0a647ec687d5",
       "publish_score": 100,
       "overall_score": 96.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:16.587Z"
+      "analyzed_at": "2026-11-29T23:17:35.029Z"
     },
     {
       "static_reference": "tdg-84089",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84089/latest.zip",
-      "etag": "\"24b417eb3b92f626bb4c1e7dde8654fa\"",
-      "last_modified": "Sun, 22 Nov 2026 01:29:09 GMT",
+      "etag": "\"9163feb1a0ffb0117ec5a0cd8543afbe\"",
+      "last_modified": "Sat, 28 Nov 2026 01:51:37 GMT",
       "content_length": 32652,
-      "sha256": "5ad2933fd465faa2bfd5b52eab46d3abbd5baa266b7851d185241ef27a039d76",
+      "sha256": "e0a2f47b47d98868b868e71e2411d6f9e69aa1649f6bd3b3760362a2b44bff31",
       "publish_score": 100,
       "overall_score": 96,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:16.880Z"
+      "analyzed_at": "2026-11-29T23:17:35.514Z"
     },
     {
       "static_reference": "tdg-84115",
@@ -5467,62 +5503,62 @@
     {
       "static_reference": "tdg-84137",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84137/latest.zip",
-      "etag": "\"16cf25feeb172dc088e01f00d23b9b5b\"",
-      "last_modified": "Sat, 07 Nov 2026 00:25:17 GMT",
-      "content_length": 352145,
-      "sha256": "eb888d9db7a3de1996de48b1e03795b7dea96976d0aa79e48e02a1585901d4af",
-      "publish_score": 100,
-      "overall_score": 93.3,
+      "etag": "\"c3f58bbc5f75004198f00b54f726ad5b\"",
+      "last_modified": "Sun, 29 Nov 2026 01:09:14 GMT",
+      "content_length": 177365,
+      "sha256": "aca0a71055ebb111020a2eb6ad94e70d2c1154f6278871c85c326951188a2431",
+      "publish_score": 92.6,
+      "overall_score": 86.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-08T21:16:44.432Z"
+      "analyzed_at": "2026-11-29T23:17:36.440Z"
     },
     {
       "static_reference": "tdg-84176",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84176/latest.zip",
-      "etag": "\"e4d155a9b874f9c8d64dbab5b66f35a4\"",
-      "last_modified": "Sun, 22 Nov 2026 00:14:45 GMT",
+      "etag": "\"5867bd6bab1506717572ca1acd42ef72\"",
+      "last_modified": "Sun, 29 Nov 2026 01:32:44 GMT",
       "content_length": 56548,
-      "sha256": "aa5da50facc79fb5b267c568f453bdfe4ed87f86c5d0de62330e4d1022086f33",
+      "sha256": "580eec6ff1f94d4c4f265e4e0b557992171970da2d1dad8737cc2ed22a34dd43",
       "publish_score": 100,
       "overall_score": 94,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:18.508Z"
+      "analyzed_at": "2026-11-29T23:17:37.008Z"
     },
     {
       "static_reference": "tdg-84190",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84190/latest.zip",
-      "etag": "\"b32bebdfd1e44869b162f369517f30e7\"",
-      "last_modified": "Sun, 22 Nov 2026 01:25:53 GMT",
+      "etag": "\"0bb1becac8e938d78191025616ad06bd\"",
+      "last_modified": "Sun, 29 Nov 2026 00:05:09 GMT",
       "content_length": 39796,
-      "sha256": "1e29558ceebf48ad058f4713f8a36ae7e459161fe860569274d81695a6e73454",
+      "sha256": "f421f2d5519682ffc37d989f377116793bcdfeefe5f43a7c485a503cdffc57d7",
       "publish_score": 100,
       "overall_score": 96.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:18.737Z"
+      "analyzed_at": "2026-11-29T23:17:37.297Z"
     },
     {
       "static_reference": "tdg-84199",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84199/latest.zip",
-      "etag": "\"748ca5a7af3d17ebea02a8c5e7644223\"",
-      "last_modified": "Sun, 22 Nov 2026 00:03:09 GMT",
-      "content_length": 7345563,
-      "sha256": "1481e0e48f17cb4566c272cc3ae6279e98159cebe38b0c4f739ac33be044faa9",
+      "etag": "\"dec298e300765ce3570852cdc07ca792\"",
+      "last_modified": "Sun, 29 Nov 2026 01:51:24 GMT",
+      "content_length": 7138287,
+      "sha256": "7a79ab0fea651ea4e7e3f56349e5ec7cc034b98742d58631c0cee53843a16861",
       "publish_score": 100,
-      "overall_score": 90.5,
+      "overall_score": 90.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:21.833Z"
+      "analyzed_at": "2026-11-29T23:17:41.854Z"
     },
     {
       "static_reference": "tdg-84228",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-84228/latest.zip",
-      "etag": "\"022177b8e4e6dfcc86de58acb2edd935\"",
-      "last_modified": "Sun, 22 Nov 2026 00:12:44 GMT",
+      "etag": "\"ee99f8913eef30d8b53f63013c6c7ee1\"",
+      "last_modified": "Sun, 29 Nov 2026 01:10:31 GMT",
       "content_length": 272021,
-      "sha256": "9a283ea820018d3895c52c530d618774374587867292987ac9f691dd622c3895",
+      "sha256": "7c36e73092616e34bf451d27e1ad0fee2f5515ff2145f1d7843d058c09e2f40e",
       "publish_score": 100,
       "overall_score": 93.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:22.186Z"
+      "analyzed_at": "2026-11-29T23:17:42.509Z"
     },
     {
       "static_reference": "tdg-84254|tdg-84269",
@@ -5534,43 +5570,43 @@
       "overall_score": null,
       "validation_status": "ERROR",
       "error": "403 Forbidden",
-      "analyzed_at": "2026-11-22T22:31:22.406Z"
+      "analyzed_at": "2026-11-29T23:17:42.751Z"
     },
     {
       "static_reference": "tdg-8487",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-8487/latest.zip",
-      "etag": "\"f3cd30bff8cd9aa9b694075b2beeec63\"",
-      "last_modified": "Sun, 22 Nov 2026 00:03:25 GMT",
+      "etag": "\"e4dd55acfd1697631d0a4b6e60dd1acd\"",
+      "last_modified": "Sun, 29 Nov 2026 00:50:10 GMT",
       "content_length": 213219,
-      "sha256": "c2b976d830d3cf54ce0342c8648a48466c40bde971d8835cba29d65b916182ac",
+      "sha256": "f341473165a088646a08bd33435ce2b2ab654c581908e2dc8a4f6752bc757335",
       "publish_score": 100,
       "overall_score": 95,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:22.755Z"
+      "analyzed_at": "2026-11-29T23:17:43.115Z"
     },
     {
       "static_reference": "tdg-8597",
       "schedule_url": "https://files.mobilitydatabase.org/tdg-8597/latest.zip",
-      "etag": "\"db7a2a51acd4f646d1c3d83eef5c4981\"",
-      "last_modified": "Sun, 22 Nov 2026 00:40:41 GMT",
+      "etag": "\"a840969b3f4e29ad05797520b8da0253\"",
+      "last_modified": "Sun, 29 Nov 2026 00:53:23 GMT",
       "content_length": 7307,
-      "sha256": "b3d04cdf380a9d28d7e9935ef30b1c99306db4b8e5973dda61adce8223eb89e2",
+      "sha256": "5634e8ccd3bf37ab7ce95ea43def4c870d30c1599ae0f74489c1a3fa3fccdfff",
       "publish_score": 100,
       "overall_score": 97.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:22.967Z"
+      "analyzed_at": "2026-11-29T23:17:43.355Z"
     },
     {
       "static_reference": "tld-1071",
       "schedule_url": "https://files.mobilitydatabase.org/tld-1071/latest.zip",
-      "etag": "\"91d940c3d6f895709f8825425d941874\"",
-      "last_modified": "Sat, 21 Nov 2026 00:48:07 GMT",
-      "content_length": 9990864,
-      "sha256": "6ae00a898a759d33f6fa03ae4853a6fa602d7efdb6aefcb2f8868658db2f8515",
+      "etag": "\"b56e4865cab7bae6399434da6ad8d1eb\"",
+      "last_modified": "Fri, 27 Nov 2026 00:09:32 GMT",
+      "content_length": 9990853,
+      "sha256": "04f86825d5056f003afc61a0849c8b7cea51de7b6c964e8f185958c4012851ee",
       "publish_score": 100,
-      "overall_score": 87.3,
+      "overall_score": 87.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:27.135Z"
+      "analyzed_at": "2026-11-29T23:17:49.732Z"
     },
     {
       "static_reference": "tld-1301",
@@ -5599,14 +5635,14 @@
     {
       "static_reference": "tld-170",
       "schedule_url": "https://files.mobilitydatabase.org/tld-170/latest.zip",
-      "etag": "\"9b5d7deddd722a44bf47f0b2cfacba60\"",
-      "last_modified": "Sun, 22 Nov 2026 01:16:51 GMT",
-      "content_length": 366492,
-      "sha256": "e5ef728538cafb69e4ad8a1d9e09a5a3ee48833ecc7c718638ca7241163e6647",
+      "etag": "\"e736d7df477518d8899e16bda9be6297\"",
+      "last_modified": "Sun, 29 Nov 2026 01:23:53 GMT",
+      "content_length": 364886,
+      "sha256": "16e8cc9d1c69c6c32eaa1eaade2886ebb2db9d6c5ec0a3f2f1960407727872a6",
       "publish_score": 100,
       "overall_score": 90.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:27.969Z"
+      "analyzed_at": "2026-11-29T23:17:50.539Z"
     },
     {
       "static_reference": "tld-1717",
@@ -5647,14 +5683,14 @@
     {
       "static_reference": "tld-2276",
       "schedule_url": "https://files.mobilitydatabase.org/tld-2276/latest.zip",
-      "etag": "\"80dde6fb2c108f71c41865d8c0119bc5\"",
-      "last_modified": "Sun, 22 Nov 2026 00:20:34 GMT",
-      "content_length": 203122,
-      "sha256": "dea2387ad9bbe362512c9a7035185497615833430b2e6b16895da8665cf0ca90",
+      "etag": "\"3d0eda541f1a118c8e60c69d1228a554\"",
+      "last_modified": "Sun, 29 Nov 2026 01:57:29 GMT",
+      "content_length": 203123,
+      "sha256": "cf53166b51ca416be1bf67ce4068c167e354b8180efbc2b712e33fe0d901501f",
       "publish_score": 100,
       "overall_score": 92.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:30.191Z"
+      "analyzed_at": "2026-11-29T23:17:51.623Z"
     },
     {
       "static_reference": "tld-235",
@@ -5767,14 +5803,14 @@
     {
       "static_reference": "tld-4385",
       "schedule_url": "https://files.mobilitydatabase.org/tld-4385/latest.zip",
-      "etag": "\"38a45776d92216ed3621b3bbc2349c90\"",
-      "last_modified": "Sun, 22 Nov 2026 00:49:45 GMT",
-      "content_length": 1026449,
-      "sha256": "dc96377dd744ccc9e0b943b8fb0129c5062a8505c64bb9bb6c83bf63f9798ce7",
+      "etag": "\"ae28aa8b3ecbd8741ab1183a48e24211\"",
+      "last_modified": "Sun, 29 Nov 2026 01:47:21 GMT",
+      "content_length": 1026450,
+      "sha256": "8b48251e7a1b07a21e93676671ef1d339391ed852f00f71850e31d18a2e8b73f",
       "publish_score": 100,
       "overall_score": 88.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:32.164Z"
+      "analyzed_at": "2026-11-29T23:17:54.960Z"
     },
     {
       "static_reference": "tld-4436",
@@ -5947,26 +5983,26 @@
     {
       "static_reference": "tld-4690",
       "schedule_url": "https://files.mobilitydatabase.org/tld-4690/latest.zip",
-      "etag": "\"3ae3aa205a1683f4d5b7a223f595705d\"",
-      "last_modified": "Sun, 22 Nov 2026 00:20:37 GMT",
+      "etag": "\"0f7489c71aa2512fda8e923478fc04eb\"",
+      "last_modified": "Sun, 29 Nov 2026 01:27:42 GMT",
       "content_length": 448441,
-      "sha256": "ddc2d8641e0e936564fa87fcdaca73996a9e8a75d73d32a045230d845bf40bee",
+      "sha256": "df1b2c5b8b5b8aae951fc07d6660efc9ee4e3ebb8282fac2bb458e85cc7f4685",
       "publish_score": 92.6,
       "overall_score": 88.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:36.165Z"
+      "analyzed_at": "2026-11-29T23:17:59.471Z"
     },
     {
       "static_reference": "tld-4761",
       "schedule_url": "https://files.mobilitydatabase.org/tld-4761/latest.zip",
-      "etag": "\"f49737e5fd7b1210d17d2cbff66571bf\"",
-      "last_modified": "Sun, 22 Nov 2026 00:27:57 GMT",
+      "etag": "\"0d4cfe9a9c25671eafdf8614506b9fb7\"",
+      "last_modified": "Sun, 29 Nov 2026 01:33:12 GMT",
       "content_length": 189396,
-      "sha256": "5639bf944c318347dd3ed26bbbd68cb0d857b389d1c5e87aba6c5984043fcf4b",
+      "sha256": "3a09b82126ada73ab376a6833049c70efcbd723bdc01d3b4ae29b4efe106bf82",
       "publish_score": 100,
       "overall_score": 95.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:36.762Z"
+      "analyzed_at": "2026-11-29T23:17:59.730Z"
     },
     {
       "static_reference": "tld-4777",
@@ -5995,14 +6031,14 @@
     {
       "static_reference": "tld-490",
       "schedule_url": "https://files.mobilitydatabase.org/tld-490/latest.zip",
-      "etag": "\"42f6bd133bac14b7aec1e0783a791708\"",
-      "last_modified": "Sun, 22 Nov 2026 01:44:32 GMT",
-      "content_length": 724423,
-      "sha256": "f1e49a741e72db62f9fddb11922be202d710852b0deac50250d7f5ab1e486576",
+      "etag": "\"228848ee187b73c1c7e63460ce4cfc60\"",
+      "last_modified": "Sun, 29 Nov 2026 00:33:50 GMT",
+      "content_length": 724581,
+      "sha256": "2b2478076a868b32ee20f4739b760e3994c2120089d5b5a76cbda595ee6d2e50",
       "publish_score": 100,
       "overall_score": 93.2,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:37.638Z"
+      "analyzed_at": "2026-11-29T23:18:00.969Z"
     },
     {
       "static_reference": "tld-5503",
@@ -6031,122 +6067,122 @@
     {
       "static_reference": "tld-5630",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5630/latest.zip",
-      "etag": "\"d36c23d7cd80a368baa01295767fff9d\"",
-      "last_modified": "Sun, 22 Nov 2026 01:58:50 GMT",
+      "etag": "\"eea182ea7f6bdb4e1614aafdd00d4a59\"",
+      "last_modified": "Sun, 29 Nov 2026 00:47:57 GMT",
       "content_length": 230720,
-      "sha256": "359b5d1c741226622cc34ae434ca7d05bcd77e2d08ad1c61e961617182dffbf8",
+      "sha256": "3d122aab64782bf46d8095b65abb7fb8800ef4b6df45f71dd40607a4844d9c20",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:38.325Z"
+      "analyzed_at": "2026-11-29T23:18:02.664Z"
     },
     {
       "static_reference": "tld-5722",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5722/latest.zip",
-      "etag": "\"8c042ca7accdd475046bac04c5ed4108\"",
-      "last_modified": "Sun, 22 Nov 2026 00:16:11 GMT",
+      "etag": "\"69e4eb7161109f68712650af804ab440\"",
+      "last_modified": "Sun, 29 Nov 2026 01:50:22 GMT",
       "content_length": 122538,
-      "sha256": "152c990b9ef06c8ed92334f71b3175ce7ef26b83d81100b5b0b2046d5b909faf",
+      "sha256": "123091b9d25cf3aeff59e023b0386ccb7c8f44c1a16a99c950de285dd02f5157",
       "publish_score": 100,
       "overall_score": 96,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:38.663Z"
+      "analyzed_at": "2026-11-29T23:18:03.477Z"
     },
     {
       "static_reference": "tld-5863",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5863/latest.zip",
-      "etag": "\"c767cb26cec01d922a872fa345030e12\"",
-      "last_modified": "Sun, 22 Nov 2026 01:05:11 GMT",
-      "content_length": 73216,
-      "sha256": "9b9c62f7c9ff608a5816d2d3ab212b4f147937c36da11ebd59dd5b31939a3dd6",
+      "etag": "\"e3ef15300f0f2fd8285415192debcf24\"",
+      "last_modified": "Sun, 29 Nov 2026 00:38:07 GMT",
+      "content_length": 73217,
+      "sha256": "2edbb6775da3955269ae104881c86196ef0647a955986e02d542072989d15a06",
       "publish_score": 100,
       "overall_score": 90.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:39.072Z"
+      "analyzed_at": "2026-11-29T23:18:03.880Z"
     },
     {
       "static_reference": "tld-5864",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5864/latest.zip",
-      "etag": "\"7d3163b4ca772f4580d220e92e738920\"",
-      "last_modified": "Sun, 22 Nov 2026 00:02:28 GMT",
-      "content_length": 75977,
-      "sha256": "97378aac51dfda81d1b0d4cfcd7d5783f3d8da3c602afaf87b2f6760b090e337",
+      "etag": "\"945d14935e85ab05fa7b711a75664c5c\"",
+      "last_modified": "Sun, 29 Nov 2026 02:11:30 GMT",
+      "content_length": 75978,
+      "sha256": "ec1d6beb79388561c680e211fb22b120bcad7059df37e6a3f62048e1f8e0eeb0",
       "publish_score": 100,
       "overall_score": 90.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:39.358Z"
+      "analyzed_at": "2026-11-29T23:18:04.070Z"
     },
     {
       "static_reference": "tld-5869",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5869/latest.zip",
-      "etag": "\"d48f17b5aef34bab460f0c0ab78943ba\"",
-      "last_modified": "Sun, 22 Nov 2026 00:27:18 GMT",
+      "etag": "\"af8db4bbe78f8c08512479515c1f5a67\"",
+      "last_modified": "Sun, 29 Nov 2026 00:37:30 GMT",
       "content_length": 53916,
-      "sha256": "79c2eded9f886e168de52106fd70843299fb280250e98dd97347f0161fb0e583",
+      "sha256": "dd69fe8d56e67bf6842b1bcc451f623b48b5cedf2e755ab68a95b90ddd6b085e",
       "publish_score": 100,
-      "overall_score": 92.2,
+      "overall_score": 91.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:39.738Z"
+      "analyzed_at": "2026-11-29T23:18:04.743Z"
     },
     {
       "static_reference": "tld-5893",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5893/latest.zip",
-      "etag": "\"d528a40c510d0d5651e46377044e8e81\"",
-      "last_modified": "Sun, 22 Nov 2026 00:16:04 GMT",
-      "content_length": 176626,
-      "sha256": "ece8ddeda2791527dfd0c484bc43b8bb8f1a4968f609e572482774fe2b30bf1c",
+      "etag": "\"f67372c995316583be8d36886f56a52d\"",
+      "last_modified": "Sun, 29 Nov 2026 02:11:21 GMT",
+      "content_length": 176627,
+      "sha256": "bdbf9f10f68e6232d5c6b3a9231d7545d4fb1983284169cf165d7709dc4629cb",
       "publish_score": 100,
       "overall_score": 94.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:40.061Z"
+      "analyzed_at": "2026-11-29T23:18:05.207Z"
     },
     {
       "static_reference": "tld-5895",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5895/latest.zip",
-      "etag": "\"5b34151185b5a0ddf083410b229afe8f\"",
-      "last_modified": "Thu, 12 Nov 2026 01:27:57 GMT",
-      "content_length": 933755,
-      "sha256": "65923f7a42d6f953613653e7267e6b5eb1724e66ba313b1882ff066671a169b9",
+      "etag": "\"87cb3910fd7bf47a712542f5ce7f36f2\"",
+      "last_modified": "Thu, 26 Nov 2026 00:11:31 GMT",
+      "content_length": 938711,
+      "sha256": "f68978a62260a2e41ce6f703758c36e09e513eb0b444c41e13cb6d039dc6c6c7",
       "publish_score": 100,
-      "overall_score": 96.2,
+      "overall_score": 95.9,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-15T21:42:05.466Z"
+      "analyzed_at": "2026-11-29T23:18:05.910Z"
     },
     {
       "static_reference": "tld-5899",
       "schedule_url": "https://files.mobilitydatabase.org/tld-5899/latest.zip",
-      "etag": "\"66d4c4dfcc1f2a7c009bbfbaada67dfc\"",
-      "last_modified": "Fri, 20 Nov 2026 00:05:02 GMT",
+      "etag": "\"d5f966e481dbaf2e8a242396ba091b5a\"",
+      "last_modified": "Sat, 28 Nov 2026 00:13:10 GMT",
       "content_length": 126833,
-      "sha256": "e5e6610805279598ee36cedf3e6a69f4d9bd24519cddcc5c98e0030e678e8e7b",
+      "sha256": "c078b4d298646e293c56d20d66941f3842981386f864639c5a1dd8343d2be6af",
       "publish_score": 100,
       "overall_score": 91.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:40.551Z"
+      "analyzed_at": "2026-11-29T23:18:06.093Z"
     },
     {
       "static_reference": "tld-6095",
       "schedule_url": "https://files.mobilitydatabase.org/tld-6095/latest.zip",
-      "etag": "\"e0e725c88d38ce6417c7a394e3ba07d3\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:04 GMT",
-      "content_length": 81088,
-      "sha256": "6d15d08f3cacb742819c807f3a8808245582bf5bef59fed95b7962a8b8dbe2b5",
+      "etag": "\"22302648320a334cd089ce6bbe5f487e\"",
+      "last_modified": "Sun, 29 Nov 2026 00:34:39 GMT",
+      "content_length": 81089,
+      "sha256": "2f286465fae7b5fb1fd19fbe57a3b25f0b9cc1547d406ab6d7923529bbada8f1",
       "publish_score": 100,
       "overall_score": 93.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:40.918Z"
+      "analyzed_at": "2026-11-29T23:18:06.273Z"
     },
     {
       "static_reference": "tld-61",
       "schedule_url": "https://files.mobilitydatabase.org/tld-61/latest.zip",
-      "etag": "\"8f61d78f82d564d5b6f9231a9a3892fe\"",
-      "last_modified": "Sun, 22 Nov 2026 01:20:40 GMT",
-      "content_length": 25718,
-      "sha256": "78e90f7e951b4ab44d793dad9fdc741d769d2f18643188f647d92d8d311ce573",
+      "etag": "\"5657ab44ebb15e6f610c6cda955ff54d\"",
+      "last_modified": "Sun, 29 Nov 2026 01:46:45 GMT",
+      "content_length": 25708,
+      "sha256": "093c5ecce8a5fed0ecb113959d37a360159315de2d7cf3c4162daac9207bff02",
       "publish_score": 100,
       "overall_score": 94.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:41.134Z"
+      "analyzed_at": "2026-11-29T23:18:06.428Z"
     },
     {
       "static_reference": "tld-6675",
@@ -6175,50 +6211,50 @@
     {
       "static_reference": "tld-6713",
       "schedule_url": "https://files.mobilitydatabase.org/tld-6713/latest.zip",
-      "etag": "\"e23f05cc81384ce5e44f731f07fab333\"",
-      "last_modified": "Sun, 22 Nov 2026 01:06:11 GMT",
-      "content_length": 134797,
-      "sha256": "e3691f91662e0973035380c3cae7d1fb1df9bfae4e5332a09758b151eebb56d8",
+      "etag": "\"2b3c4f0bb2782dab38969f214ad58b90\"",
+      "last_modified": "Sun, 29 Nov 2026 02:06:42 GMT",
+      "content_length": 135168,
+      "sha256": "2d81580da9e0b54dca3747df7173a22105836ca3989b98e572b0b5c119e09794",
       "publish_score": 100,
-      "overall_score": 92.9,
+      "overall_score": 91.8,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:41.716Z"
+      "analyzed_at": "2026-11-29T23:18:07.143Z"
     },
     {
       "static_reference": "tld-6724",
       "schedule_url": "https://files.mobilitydatabase.org/tld-6724/latest.zip",
-      "etag": "\"b088f2e08515fe99af6b137c5ad7ca93\"",
-      "last_modified": "Sun, 22 Nov 2026 01:20:18 GMT",
-      "content_length": 38156,
-      "sha256": "eeeb4b9ba49682ecf04369c7e4a75c2dfbb82ed222d20eccc8ba1d4d493894d3",
+      "etag": "\"5b2a1dded8286be5aa29a505546c81b2\"",
+      "last_modified": "Sun, 29 Nov 2026 01:32:49 GMT",
+      "content_length": 38157,
+      "sha256": "667fe056eb9fd86818ac83e6d0fc17d0b81691d6a4c8cbacd0b0be493d83ee04",
       "publish_score": 100,
       "overall_score": 93.3,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:41.865Z"
+      "analyzed_at": "2026-11-29T23:18:07.538Z"
     },
     {
       "static_reference": "tld-6735",
       "schedule_url": "https://files.mobilitydatabase.org/tld-6735/latest.zip",
-      "etag": "\"0b1f481e2db05434c539c695a102c101\"",
-      "last_modified": "Sun, 22 Nov 2026 00:26:27 GMT",
-      "content_length": 94556,
-      "sha256": "cfa8ec3447a2f4922d24c23ee34b3db13df374d32951029fa3c25b51d447d1fe",
+      "etag": "\"603b9a8c1a784fee604fd9989b9716d4\"",
+      "last_modified": "Sun, 29 Nov 2026 01:05:51 GMT",
+      "content_length": 94557,
+      "sha256": "7f9f83f11f4738bd701185678ea6ab5015f70b5f66e0a3fa79d845a3cae0ffba",
       "publish_score": 92.6,
       "overall_score": 89.5,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:42.323Z"
+      "analyzed_at": "2026-11-29T23:18:07.738Z"
     },
     {
       "static_reference": "tld-674",
       "schedule_url": "https://files.mobilitydatabase.org/tld-674/latest.zip",
-      "etag": "\"b8c7b8a99bdcec81fd649e8a31ae7206\"",
-      "last_modified": "Tue, 17 Nov 2026 00:45:28 GMT",
-      "content_length": 1003963,
-      "sha256": "6352b13463000f6423625b67adff70a1be7200923cfae173ee3332258d4ade4c",
+      "etag": "\"40273b36b64d9e181e3ced7c8c54be9d\"",
+      "last_modified": "Tue, 24 Nov 2026 01:45:46 GMT",
+      "content_length": 1004137,
+      "sha256": "d8668d5ac2cf3a491b631721bd7767dc2ec92e28a30db08cce35d89a7d6d0982",
       "publish_score": 100,
-      "overall_score": 93.9,
+      "overall_score": 93.6,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:43.332Z"
+      "analyzed_at": "2026-11-29T23:18:08.581Z"
     },
     {
       "static_reference": "tld-6773",
@@ -6235,14 +6271,14 @@
     {
       "static_reference": "tld-6785",
       "schedule_url": "https://files.mobilitydatabase.org/tld-6785/latest.zip",
-      "etag": "\"34e8116ac0aafdeffeee0055996863c8\"",
-      "last_modified": "Sat, 21 Nov 2026 00:22:30 GMT",
-      "content_length": 1040082,
-      "sha256": "b4fa7493eca6269abd88ef085cf1c187fdb6adc81b00c7b6f5f20a060d1cef09",
+      "etag": "\"c8ef8b5552a4415435e2d285f5dd1cb7\"",
+      "last_modified": "Tue, 24 Nov 2026 00:32:22 GMT",
+      "content_length": 1037989,
+      "sha256": "cef4eb615c2bee7d5e4cb2966d022287db44197f43f116a0781d7c67e46413b8",
       "publish_score": 100,
-      "overall_score": 94.8,
+      "overall_score": 95.4,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-11-22T22:31:44.312Z"
+      "analyzed_at": "2026-11-29T23:18:09.444Z"
     },
     {
       "static_reference": "tld-6861",
@@ -6295,14 +6331,14 @@
     {
       "static_reference": "tld-7025",
       "schedule_url": "https://files.mobilitydatabase.org/tld-7025/latest.zip",
-      "etag": "\"5684d20a1974a450d6fe677efbc88e25\"",
-      "last_modified": "Wed, 26 Nov 2025 01:31:48 GMT",
-      "content_length": 68777,
-      "sha256": "599f64f88cae6c49e264f2de89fb7bedfd28fe3152c090bd72d47eda55ed2bbf",
+      "etag": "\"df858237c3a586d7e12509f8e1895e04\"",
+      "last_modified": "Wed, 25 Nov 2026 01:34:25 GMT",
+      "content_length": 65887,
+      "sha256": "6470305deaf431b01cfe863a99828f583763cf743817217988002a6fb0ccf2c4",
       "publish_score": 100,
-      "overall_score": 97.2,
+      "overall_score": 98.1,
       "validation_status": "COMPLETE",
-      "analyzed_at": "2026-09-08T07:59:48.107Z"
+      "analyzed_at": "2026-11-29T23:18:10.682Z"
     },
     {
       "static_reference": "tld-7027",
